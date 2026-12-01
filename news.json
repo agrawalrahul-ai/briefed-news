@@ -1,218 +1,228 @@
 {
-  "updatedAt": "2026-12-01T00:31:21.465Z",
+  "updatedAt": "2026-12-01T12:31:23.741Z",
   "categories": {
     "world": [
       {
-        "title": "Saudi crown prince faces 'biggest challenge' yet as war imperils his lofty dreams",
-        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/world/saudi-crown-prince-faces-biggest-challenge-yet-as-war-imperils-his-lofty-dreams-article-14091885.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261013114445_saudi-crown-prince.jpg",
-        "publishedAt": "2026-11-30T11:45:42Z",
+        "title": "Eisenkot says Israel unity talks with Netanyahu break down",
+        "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/incoming/abg65z/article71763565.ece/alternates/LANDSCAPE_1200/2026-11-30T134631Z_292020638_RC2CYOABG57M_RTRMADP_3_ISRAEL-POLITICS.JPG",
+        "publishedAt": "2026-12-01T00:16:30Z",
         "category": "world",
-        "summary": "Saudi Crown Prince Mohammed bin Salman faces significant challenges as attacks by Iran-backed rebels disrupt Riyadh's financial district. The violence has compelled schools and businesses to revert to remote operations and resulted in the cancellation of major events, including the kingdom's flagship investment conference. These developments threaten the Crown Prince's ambitious economic and social reform plans for Saudi Arabia.",
-        "wordCount": 59
+        "summary": "Gadi Eisenkot announced on November 30, 2026, that negotiations for a unity government with Israeli Prime Minister Benjamin Netanyahu have collapsed. This development occurs as Netanyahu engages in political maneuvering and rallies outside parliament amid ongoing tensions related to the war on Hamas. Eisenkot is positioning himself to challenge Netanyahu's leadership in the coming days.",
+        "wordCount": 55
       },
       {
-        "title": "Saudi crown prince faces 'biggest challenge' yet as war imperils his lofty dreams",
-        "url": "https://www.moneycontrol.com/world/saudi-crown-prince-faces-biggest-challenge-yet-as-war-imperils-his-lofty-dreams-article-14091885.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261013114445_saudi-crown-prince.jpg",
-        "publishedAt": "2026-11-30T11:45:42Z",
+        "title": "US judge pauses execution of Nidal Hasan, who killed 13 people in 2009 Fort Hood attack",
+        "url": "https://timesofindia.indiatimes.com/world/us/us-judge-pauses-execution-of-nidal-hasan-who-killed-13-people-in-2009-fort-hood-attack/articleshow/136310427.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136310451,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-01T00:13:00Z",
         "category": "world",
-        "summary": "Saudi Crown Prince Mohammed bin Salman is confronting significant challenges as attacks by Iran-backed rebels disrupt Riyadh's financial district, prompting schools and businesses to revert to remote operations. Major events, including the kingdom's flagship investment conference, have been canceled. This escalation in conflict poses a serious security threat, undermining the ambitious transformation plans the Crown Prince has championed.",
-        "wordCount": 58
-      },
-      {
-        "title": "Rachin plays a shot to remember in the howling Hagley wind",
-        "url": "https://www.cricinfo.com/story/rachin-ravindra-plays-a-shot-to-remember-in-the-howling-hagley-wind-1564763",
-        "source": "Cricinfo",
-        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/425900/425952.6.jpg",
-        "publishedAt": "2026-11-30T11:19:00Z",
-        "category": "world",
-        "summary": "Rachin showcased an impressive on-drive during day four of the Christchurch Test, drawing comparisons to the iconic Sachin Tendulkar's technique. The performance occurred amid challenging windy conditions at Hagley. Commentator Karthik Krishnaswamy highlighted Rachin's batting style, noting that he is a pleasure to watch when executing drives. The match continues to attract attention for its competitive play.",
+        "summary": "A federal judge in the United States has temporarily paused the execution of Nidal Hasan, the former Army psychiatrist convicted of killing 13 people and injuring 31 during the 2009 Fort Hood shooting. The decision was made on Monday, though specific reasons for the pause were not disclosed. Hasan has been on death row since his conviction.",
         "wordCount": 57
+      },
+      {
+        "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+        "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dfcb8-1796078776.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-01T00:05:31Z",
+        "category": "world",
+        "summary": "A federal judge has temporarily halted the execution of Nidal Hasan, convicted of killing 13 people in the 2009 Fort Hood attack. US District Judge Anthony Mattivi's decision allows Hasan to file a habeas corpus petition, claiming \"unlawful command influence\" in the execution's approval. This pause provides Hasan an opportunity to challenge the legal proceedings surrounding his case.",
+        "wordCount": 58
       }
     ],
     "business": [
       {
-        "title": "India’s industrial growth jumps to 13.2% in October as all 23 manufacturing industries expand",
-        "url": "https://www.moneycontrol.com/news/business/economy/india-s-industrial-growth-jumps-to-13-2-in-october-as-all-23-manufacturing-industries-expand-14091992.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2024/06/20240625120503_tvs-electronics.jpg",
-        "publishedAt": "2026-11-30T11:12:37Z",
+        "title": "Stocks in news: Tata Group, HDFC Bank, Tech Mahindra, RBL Bank, Delta Corp and NCC",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-group-hdfc-bank-tech-mahindra-rbl-bank-delta-corp-and-ncc/articleshow/136310459.cms?from=mdr",
+        "source": "The Economic Times",
+        "image": "https://img.etimg.com/thumb/msid-136310477,width-1200,height-900,imgsize-134310,overlay-etmarkets/articleshow.jpg",
+        "publishedAt": "2026-12-01T00:19:51Z",
         "category": "business",
-        "summary": "India's industrial production growth surged to 13.2% in October, up from 6.3% in September. This increase was supported by a broad expansion across all 23 manufacturing sectors, with capital goods and consumer durables each exceeding 20% growth. The rise is attributed to a favorable base effect, indicating a strong recovery in industrial activity during the month.",
+        "summary": "Indian equity markets rebounded on December 1, with the Nifty 50 rising 543 points, or 2.12%, to close at 26,150. The Tata Group announced plans to list its holding company and invest in Air India. Tech Mahindra received approval for a subsidiary merger effective January 1, 2027, while Grasim Industries increased its stake in Aditya Birla Capital.",
+        "wordCount": 57
+      },
+      {
+        "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+        "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_wsioqsdehf.jpg",
+        "publishedAt": "2026-12-01T00:00:00Z",
+        "category": "business",
+        "summary": "Meteorological winter in the Northern Hemisphere starts Tuesday, with an El Niño pattern expected to maintain above-average temperatures in parts of the US through early December. This warmer weather could impact natural gas demand, as milder conditions may reduce heating needs. Consequently, the outlook for natural gas prices may be affected, posing challenges for market participants.",
         "wordCount": 56
       },
       {
-        "title": "Royal Enfield To Commence Himalayan 750 Deliveries",
-        "url": "https://www.bikewale.com/news/royal-enfield-to-commence-deliveries-of-himalayan-750/",
-        "source": "BikeWale",
-        "image": "https://imgd.aeplcdn.com/642x336/n/cw/ec/232418/himalayan-750-riding.png?isig=0&q=80",
-        "publishedAt": "2026-11-30T11:06:20Z",
+        "title": "Tata Sons board clears public listing 5-1, Noel lone dissenter",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-board-clears-public-listing-5-1-noel-lone-dissenter/articleshow/136310046.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136310063,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-11-30T23:29:00Z",
         "category": "business",
-        "summary": "Royal Enfield has announced the commencement of deliveries for its Himalayan 750 motorcycle, recently unveiled at the Motoverse 2026 event in Goa on November 27. Customers who expressed interest during the event will receive priority for the first deliveries. The Himalayan 750 is positioned as the brand's flagship adventure motorcycle in the middleweight segment.",
+        "summary": "Tata Sons' board has approved a public listing with a vote of 5-1, facilitated by chairman N Chandrasekaran's casting vote. Noel Tata, chairman of Tata Trusts, was the sole dissenter. This decision marks a significant step for the 158-year-old holding company, indicating a shift towards greater transparency and potential access to public capital markets.",
         "wordCount": 54
-      },
-      {
-        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-        "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-        "source": "CNBC",
-        "image": "https://image.cnbcfm.com/api/v1/image/108560539-1796022717058-gettyimages-2303586857-AFP_D48P7FZ.jpeg?v=1796022756&w=1920&h=1080",
-        "publishedAt": "2026-11-30T10:37:34Z",
-        "category": "business",
-        "summary": "India's economy grew by 7.9% in the second quarter, surpassing expectations of 7.6% growth according to a Reuters poll. This robust economic performance provides the Reserve Bank of India with the opportunity to increase interest rates as it addresses rising inflation, which has been on the rise for 12 consecutive months, impacting monetary policy decisions.",
-        "wordCount": 55
       }
     ],
     "technology": [
       {
-        "title": "Galaxy S27 Ultra: Leaker reveals new design detail that all renders got wrong",
-        "url": "https://www.notebookcheck.net/Galaxy-S27-Ultra-Leaker-reveals-new-design-detail-that-all-renders-got-wrong.1463240.0.html",
-        "source": "Notebookcheck",
-        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Galaxy-S27-Ultra-seems-to-take-heavy-inspiration-from-the-back-design-of-the-latest-Apple-iPhones.jpg",
-        "publishedAt": "2026-11-30T12:01:00Z",
+        "title": "Amazon CTO Unveils 2027 Tech Forecast: \"Every System Will Defend Itself\"",
+        "url": "https://finance.biggo.com/news/5bb6ffda-cb7a-4cee-91bb-774bc6b2a58f",
+        "source": "BigGo Finance",
+        "image": "https://img.biggo.com/LCnM890gcfgrmooNhhgXl6eIuuWL0rgXVS4e-PzLBIk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzViYjZmZmRhLWNiN2EtNGNlZS05MWJiLTc3NGJjNmIyYTU4Zl8xNzk2MDc2NzU4X2RlZmF1bHQuanBn.jpg",
+        "publishedAt": "2026-11-30T22:05:00Z",
         "category": "technology",
-        "summary": "The Samsung Galaxy S27 Ultra is anticipated to showcase a new design, with recent leaks indicating a potential error in online renders. According to leaker Ice Universe, not all camera system elements will protrude from the back. The updated back camera layout is expected to feature four elements, following the removal of a telephoto shooter and laser autofocus module.",
-        "wordCount": 59
+        "summary": "Amazon CTO Werner Vogels presented five technology forecasts for 2027 during the AWS re:Invent 2026 conference. Key predictions include advancements in self-defending systems, enhanced automation, and improved data privacy measures. These developments are expected to significantly influence the technology landscape, emphasizing security and efficiency. The forecasts aim to prepare businesses for upcoming changes in the tech industry.",
+        "wordCount": 57
       },
       {
-        "title": "UKG adds AI agents for payroll checks and HR requests",
-        "url": "https://uctoday.com/in-brief/ukg-adds-ai-agents-for-payroll-checks-and-hr-requests",
-        "source": "UC Today",
-        "image": "https://uctoday.com/brand/in-brief-og.png",
-        "publishedAt": "2026-11-30T11:40:59Z",
+        "title": "Weekly Recap: GTA VI breaks PlayStation record and Sony launches ECM-AX10",
+        "url": "https://www.tradingview.com/news/tradingview:549fdd975e58a:0-weekly-recap-gta-vi-breaks-playstation-record-and-sony-launches-ecm-ax10/",
+        "source": "TradingView",
+        "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+        "publishedAt": "2026-11-30T22:00:00Z",
         "category": "technology",
-        "summary": "UKG has introduced five AI agents in its November quarterly release for UKG Pro Pay, enhancing payroll processing by auditing results, identifying anomalies, and explaining pay variances. Additionally, EON Reality launched the Field IQ phone app for frontline procedures, now accessible on iPhone, Android, and web platforms, expanding its functionality beyond previous versions that focused on AR glasses.",
+        "summary": "Sony Group Corporation announced that Grand Theft Auto VI attracted over 39 million unique players on PlayStation during its first week, establishing a new record for the platform's largest launch and concurrent player count. Additionally, Sony launched the ECM-AX10, further expanding its product offerings. The gaming and technology sectors continue to see significant developments and consumer engagement.",
+        "wordCount": 57
+      },
+      {
+        "title": "Nintendo Switch 2 Zelda bundle at lowest price in Cyber Monday sales",
+        "url": "https://www.radiotimes.com/technology/cyber-monday/nintendo-switch-2-zelda/",
+        "source": "Radio Times",
+        "image": "https://images.production.immediate.co.uk/volatile/sites/3/2026/11/the-legend-of-zelda-ocarina-of-time-remake-review-4bae2c7.jpg?resize=1200%2C630",
+        "publishedAt": "2026-11-30T20:32:34Z",
+        "category": "technology",
+        "summary": "The Nintendo Switch 2 and Legend of Zelda: Ocarina of Time are available at a reduced price during Cyber Monday sales, now £30 less than the recent price increase to £419.99 in the UK. This discount marks a significant opportunity for consumers looking to purchase the console and game bundle at a more affordable rate this holiday season.",
         "wordCount": 58
-      },
-      {
-        "title": "GTA 6 update fixes crashes, Xbox issues, and major bugs",
-        "url": "https://www.notebookcheck.net/GTA-6-update-fixes-crashes-Xbox-issues-and-major-bugs.1463251.0.html",
-        "source": "Notebookcheck",
-        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Grand-Theft-Auto-6.jpg",
-        "publishedAt": "2026-11-30T11:35:00Z",
-        "category": "technology",
-        "summary": "Rockstar Games has released Grand Theft Auto 6 Title Update 930.087.001, also known as version 01.003.000 on PS5 and 1.0.3.0 on Xbox Series X|S. The update addresses crashes, story blockers, Xbox resume frame rates, and visual bugs. This patch, launched on November 30, 2026, is the second post-launch update following version 01.002.00.",
-        "wordCount": 52
       }
     ],
     "sports": [
       {
-        "title": "'Prepared to boycott': Malaysia threatens to pull out of 2028 Thomas and Uber Cup in India over BWF format change",
-        "url": "https://timesofindia.indiatimes.com/sports/badminton/prepared-to-boycott-malaysia-threatens-to-pull-out-of-2028-thomas-and-uber-cup-in-india-over-bwf-format-change/articleshow/136295574.cms",
+        "title": "A Pakistani man was returning home on a motorcycle when he caught a cricket ball one-handed during a local match; his split-second reflexes went viral and earned him Rs 10,000 reward; it even caught B",
+        "url": "https://timesofindia.indiatimes.com/life-style/people/a-pakistani-man-was-returning-home-on-a-motorcycle-when-he-caught-a-cricket-ball-one-handed-during-a-local-match-his-split-second-reflexes-went-viral-and-earned-him-rs-10000-reward-it-even-caught-brett-lees-attention/articleshow/136288955.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136295799,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-11-30T12:26:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136289118,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-01T00:22:00Z",
         "category": "sports",
-        "summary": "Malaysia has threatened to boycott the 2028 Thomas and Uber Cup Finals in New Delhi if the Badminton World Federation (BWF) does not reverse its recent format changes. The Badminton Association of Malaysia (BAM) expressed strong dissatisfaction with the new rules, stating that they could impact the country's participation in the prestigious tournament scheduled for 2028.",
+        "summary": "A Pakistani man, Mehran Khan, gained viral fame after catching a cricket ball one-handed while riding a motorcycle home. His impressive reflexes during a local match earned him a reward of Rs 10,000. The incident, which showcased his extraordinary luck and skill, has garnered significant attention, highlighting the unexpected moments that can occur in everyday life.",
         "wordCount": 56
       },
       {
-        "title": "'Go away': Devdutt Padikkal stands his ground as Nathan Smith's sledge heats up India-NZ 2nd Test - Watch",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/go-away-devdutt-padikkal-stands-his-ground-as-nathan-smiths-sledge-heats-up-india-nz-2nd-test-watch/articleshow/136293408.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136293750,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-11-30T11:24:00Z",
+        "title": "Real Madrid’s 1-2 Defeat to Alavés: Mourinho’s Worries Realised in Bernabéu Slip-Up",
+        "url": "https://www.managingmadrid.com/managing-madrid-editorials/116055/real-madrid-1-2-alaves-mourinho-defeat-analysis",
+        "source": "Managing Madrid",
+        "image": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/11/gettyimages-2307293671.jpg?quality=90&strip=all&crop=0%2C10.738075310399%2C100%2C78.523849379201&w=1200",
+        "publishedAt": "2026-11-30T23:45:56Z",
         "category": "sports",
-        "summary": "India's fourth-innings chase of a 418-run target against New Zealand featured notable tension on Day 4 of the second Test at Hagley Oval. Devdutt Padikkal stood firm amid Nathan Smith's aggressive sledging. The match showcased intense competition as both teams vied for victory, highlighting the pressure and drama inherent in high-stakes cricket.",
-        "wordCount": 52
+        "summary": "Real Madrid suffered a 1-2 defeat to Alavés at the Bernabéu, marked by defensive errors and poor finishing. José Mourinho acknowledged the team's effort but emphasized the need to avoid such situations in the future. He expressed concerns about the team's performance, indicating that consistent lapses could jeopardize their success. The loss resulted in a disappointing setback for Los Blancos.",
+        "wordCount": 60
+      },
+      {
+        "title": "KL Rahul and Devdutt Padikkal achieve rare feat last accomplished by Virat Kohli and Ajinkya Rahane in 2018",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/kl-rahul-and-devdutt-padikkal-achieve-rare-feat-last-accomplished-by-virat-kohli-and-ajinkya-rahane-in-2018/articleshow/136310182.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136310241,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-11-30T23:44:00Z",
+        "category": "sports",
+        "summary": "KL Rahul and Devdutt Padikkal have matched a rare Indian batting record previously set by Virat Kohli and Ajinkya Rahane in 2018. Their partnership occurred during the fourth innings of the second Test against New Zealand. This achievement highlights their significant contribution to the team's performance and marks a notable moment in Indian cricket history.",
+        "wordCount": 55
       }
     ],
     "health": [
       {
-        "title": "Can Smartwatches Help Predict Arthritis Flares: Here's What Study Finds",
-        "url": "https://www.ndtv.com/health/fitness/can-smartwatches-help-predict-arthritis-flares-heres-what-study-finds-12397018",
-        "source": "NDTV",
-        "image": "https://i.ndtvimg.com/i/2016-03/wearable-tech-smart-watch-istock_650x400_71459050283.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-11-30T12:14:02Z",
+        "title": "World AIDS Day 2026: bridging the gap between innovation and access",
+        "url": "https://www.pharmaceutical-technology.com/analyst-comment/world-aids-day-2026-access/",
+        "source": "Pharmaceutical Technology",
+        "image": "https://www.pharmaceutical-technology.com/wp-content/uploads/sites/24/2026/11/shutterstock_2264325945.jpg",
+        "publishedAt": "2026-11-30T19:12:55Z",
         "category": "health",
-        "summary": "A recent study indicates that smartwatches, when combined with artificial intelligence, may help predict rheumatoid arthritis flares by identifying patterns in wearable measurements. This technology could enable individuals to receive warnings weeks in advance of worsening symptoms. The research highlights the potential for personalized treatment and monitoring of this complex autoimmune condition through innovative wearable technology.",
-        "wordCount": 56
-      },
-      {
-        "title": "How engineered medical gloves cut bacterial transmission by 99%",
-        "url": "https://medicalbuyer.co.in/how-engineered-medical-gloves-cut-bacterial-transmission-by-99/",
-        "source": "Medical Buyer",
-        "image": "https://medicalbuyer.co.in/wp-content/uploads/2026/11/How-engineered-medical-gloves-cut-bacterial-transmission-by-99.jpg",
-        "publishedAt": "2026-11-30T11:48:45Z",
-        "category": "health",
-        "summary": "Engineered medical gloves have been developed to significantly reduce bacterial transmission in clinical settings. Despite health workers adhering to strict sanitary protocols, infections can still spread between patients, often via contaminated surfaces. These innovative gloves have demonstrated a 99% reduction in microbial transfer, addressing the ongoing challenge of antimicrobial resistance and enhancing safety in healthcare environments.",
-        "wordCount": 56
-      },
-      {
-        "title": "Schizophrenia was never just a brain disease",
-        "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
-        "source": "Psyche",
-        "image": "https://images.aeonmedia.co/images/bbd1f3c8-5c14-4ac8-b568-0cc05fd83af7/sz-final-par91029.jpg?top=183&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
-        "publishedAt": "2026-11-30T11:00:00Z",
-        "category": "health",
-        "summary": "Schizophrenia has traditionally been viewed as a purely biological brain disease, but its history suggests that social factors also play a crucial role. The condition is often associated with severe symptoms like hallucinations and delusions, leading to stigma and misunderstanding. A comprehensive understanding of schizophrenia requires examining both biological and social influences on individuals affected by the disorder.",
+        "summary": "World AIDS Day 2026 highlights the progress in HIV therapies while emphasizing ongoing barriers to healthcare access. These challenges threaten the World Health Organization's goal of eliminating AIDS as a public health threat by 2030. The day serves as a reminder of the need for innovation and equitable access to ensure effective treatment reaches all affected individuals globally.",
         "wordCount": 58
+      },
+      {
+        "title": "Unpredictable water supply linked to child diarrhea in India",
+        "url": "https://ua.news/en/dovkolo-svitu/v-indiyi-neperedbachuvanu-podachu-vodi-poviazali-z-diareieiu-u-ditei-news-medical",
+        "source": "UA.NEWS",
+        "image": "https://cdn-cabinet.ua.news/uploads/images/unpredictable_water_supply_childhood_dia_1796060721094.webp",
+        "publishedAt": "2026-11-30T18:01:28Z",
+        "category": "health",
+        "summary": "In Karnataka, India, an unpredictable tap water supply was associated with a 47% increased risk of diarrhea in children. Research indicated that children were more susceptible to health issues when water access was irregular. Conversely, scheduled intermittent water supply yielded health outcomes comparable to those of continuous access, suggesting that consistency in water supply is crucial for child health.",
+        "wordCount": 59
+      },
+      {
+        "title": "Tobacco plants can make widely used cancer medicine",
+        "url": "https://www.futurity.org/tobacco-plants-cancer-medicine-taxol-3355012/",
+        "source": "Futurity",
+        "image": "https://www.futurity.org/wp/wp-content/uploads/2026/11/tobacco-plants-cancer-drug-taxol-1600.jpg",
+        "publishedAt": "2026-11-30T17:51:39Z",
+        "category": "health",
+        "summary": "Researchers have discovered a crucial blueprint for producing taxol, a widely used cancer drug, using tobacco plants. This breakthrough could enable cheaper and large-scale production of the medication, addressing the increasing demand as cancer diagnoses rise. The findings may significantly impact the pharmaceutical industry, potentially improving access to this essential treatment for patients worldwide.",
+        "wordCount": 54
       }
     ],
     "science": [
       {
-        "title": "How Indian scientist Surhud More uses distant galaxies to map hidden dark matter",
-        "url": "https://www.indiatoday.in/education-today/news/story/surhud-more-how-an-indian-astrophysicist-is-mapping-dark-matter-across-the-universe-3050369-2026-11-30",
-        "source": "India Today",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/surhud-more-how-an-indian-astrophysicist-is-mapping-dark-matter-across-the-universe-300520873-16x9_0.png?VersionId=0ne6XxQuyo789m3u9MgNdh6fiY3QxuTP",
-        "publishedAt": "2026-11-30T11:12:34Z",
+        "title": "SpaceX Launches Northrop's Cargo Ship Into Orbit, the \"Cygnus XL\" Named After Apollo 13 Commander Lovell",
+        "url": "https://finance.biggo.com/news/00e51235-8e99-4731-ba2e-a1fa5fd70aea",
+        "source": "BigGo Finance",
+        "image": "https://img.biggo.com/HuujftshOeOSPagfdWuE9GbUAM3hPtLEruKcr0gH9g4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzAwZTUxMjM1LThlOTktNDczMS1iYTJlLWExZmE1ZmQ3MGFlYV8xNzk2MDgxNDY3X2RlZmF1bHQud2VicA.jpg",
+        "publishedAt": "2026-11-30T23:25:00Z",
         "category": "science",
-        "summary": "Surhud More, an IUCAA professor and IIT Bombay alumnus, explores dark matter using gravitational lensing and distant galaxy observations. His research focuses on the invisible matter that constitutes approximately 85% of the universe. For his significant contributions to physics, More has been awarded the 2025 Vigyan Yuva–Shanti Swarup Bhatnagar Award, recognizing his impact in international astronomy projects.",
-        "wordCount": 57
+        "summary": "SpaceX successfully launched Northrop Grumman's uncrewed Cygnus XL cargo ship aboard a Falcon 9 rocket from Cape Canaveral Space Force Station in Florida. The launch occurred at 12:47 a.m. Japan time on November 30, 2026, which corresponds to 10:47 a.m. EST on November 29. The mission successfully placed the cargo ship into its designated orbit.",
+        "wordCount": 55
       },
       {
-        "title": "A death spiral observed in the Andromeda Galaxy",
-        "url": "https://universemagazine.com/en/a-flare-a-million-times-brighter-than-the-sun-occurred-in-a-neighboring-galaxy/",
-        "source": "Universe Space Tech",
-        "image": "https://universemagazine.com/wp-content/uploads/2025/06/andromeda.jpg",
-        "publishedAt": "2026-11-30T10:07:36Z",
+        "title": "Faraway Object Beckons From The Very Infant Universe",
+        "url": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+        "source": "Universe Today",
+        "image": "https://www.universetoday.com/article_images/Giant-quasar-and-little-red-dots-c-NASA-ESA-CSA-J.-Matthee-ISTA-etc._V1_20250710_140711_20261130_212806.webp",
+        "publishedAt": "2026-11-30T21:38:00Z",
         "category": "science",
-        "summary": "Astronomers detected a bright flash in the Andromeda Galaxy in October 2025, marking the end of a stellar merger. A red giant star engulfed its smaller companion, resulting in a flare that was a million times brighter than the Sun. This event highlights the dynamic processes occurring in galaxies and enhances understanding of stellar evolution and interactions.",
-        "wordCount": 57
-      },
-      {
-        "title": "When hunt for neutrinos went deep into Karnataka gold mines",
-        "url": "https://timesofindia.indiatimes.com/toi-plus/science/when-hunt-for-neutrinos-went-deep-into-karnataka-gold-mines/articleshow/136287750.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136290532,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-11-30T10:01:00Z",
-        "category": "science",
-        "summary": "The 2026 Nobel Prize in Physics honors Belgian physicist Francis Halzen for his contributions to the IceCube detector and the discovery of high-energy neutrinos. This recognition highlights the significance of neutrino research, including early experiments conducted in Kolar gold mines, India, dating back to the 1960s, which played a crucial role in advancing the understanding of these elusive particles.",
+        "summary": "Astronomers have identified the most distant Little Red Dot (LRD), a supermassive black hole located in an infant galaxy. This discovery dates back to a time when the Universe was only 500 million years old, suggesting the formation of such a massive black hole occurred much earlier than previously thought. This finding challenges existing theories about black hole development.",
         "wordCount": 59
+      },
+      {
+        "title": "Canadian astronaut becomes a father 402 kilometres above Earth",
+        "url": "https://medya.press/en/canadian-astronaut-becomes-a-father-402-kilometres-above-earth/",
+        "source": "MedyaPress",
+        "image": "https://medya.press/wp-content/uploads/2026/11/canadian-astronaut-becomes-a-father-402-kilometres-above-earth-UdAPQTHc.webp",
+        "publishedAt": "2026-11-30T19:42:06Z",
+        "category": "science",
+        "summary": "Canadian astronaut Colonel Joshua Kutryk has welcomed his third child while aboard the International Space Station, approximately 402 kilometres above Earth. His wife, Heather, gave birth during his mission. Kutryk is currently serving on the ISS, contributing to scientific research and experiments. This unique experience marks a significant personal milestone for the astronaut while he is in space.",
+        "wordCount": 58
       }
     ],
     "entertainment": [
       {
-        "title": "Even I couldn't mimic myself this well: Piyush Mishra marvels at Sunil Grover's act",
-        "url": "https://www.indiatoday.in/entertainment/ott/story/piyush-mishra-wowed-by-sunil-grover-mimicry-felt-like-watching-myself-3050393-2026-11-30",
-        "source": "India Today",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/piyush-mishra-301123281-16x9_0.jpg?VersionId=8XMR4WiHFL2p7wr71MkNarmamRMOiQUI",
-        "publishedAt": "2026-11-30T12:14:27Z",
+        "title": "Horoscope Today: December 1, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-1-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-01T00:30:00Z",
         "category": "entertainment",
-        "summary": "Piyush Mishra praised comedian Sunil Grover for his exceptional mimicry of him on The Great Indian Kapil Show, stating he felt as if he was watching himself. Archana Puran Singh also commended Grover's performance, noting it brought her to tears. The act impressed other actors, including Manoj Bajpayee and Ashutosh Rana, as well as the audience.",
-        "wordCount": 56
+        "summary": "On December 1, 2026, horoscopes suggest that individuals may feel overwhelmed by choices in various aspects of life, including relationships and work. For Gemini, the emphasis is on the need for space and new inspiration. The guidance encourages embracing these options rather than feeling lost, highlighting the importance of finding solace and rekindling passion in daily pursuits.",
+        "wordCount": 57
       },
       {
-        "title": "Karan Johar says father Yash Johar found it ‘blasphemous’ that he spent ₹5 lakh on a painting; reveals it is now worth over ₹8 crore",
-        "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-says-father-yash-johar-found-it-blasphemous-that-he-spent-5-lakh-on-a-painting-reveals-it-is-now-worth-over-8-crore-101796037829448.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Karan_Johar_2_1767095570883_1767095585436_1796038232759_vaUa_8e1e2116-e843-45f4-8145-b1eb194bb754_Z4i3.jpg",
-        "publishedAt": "2026-11-30T11:50:34Z",
+        "title": "Monthly Horoscope: December 2026",
+        "url": "https://www.vogue.in/content/monthly-horoscope-december-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e04ca620a6deaf26eb1c/16:9/w_1280,c_limit/5-Career_16;9.png",
+        "publishedAt": "2026-12-01T00:30:00Z",
         "category": "entertainment",
-        "summary": "Karan Johar discussed his passion for luxury, recalling an early purchase of an SH Raza painting for ₹5 lakh, which his father, Yash Johar, deemed \"blasphemous.\" Karan also mentioned buying diamonds for his mother after achieving success. The painting's value has since skyrocketed to over ₹8 crore, highlighting his evolving taste and investment in art.",
-        "wordCount": 55
+        "summary": "In December 2026, Pisces are encouraged to balance their giving nature with the need to release burdens. The horoscope suggests embracing dreams and creativity rather than succumbing to pressure. This month offers an opportunity for personal growth and rejuvenation, reminding individuals that experiencing challenges is a part of life. Embracing the dreamer within can lead to positive transformations.",
+        "wordCount": 58
       },
       {
-        "title": "Koffee With Karan 9 Promo: How Debutants Sharvari, Vedang And Lakshya Handle KJo's 'Bedroom' Banter",
-        "url": "https://www.ndtv.com/entertainment/koffee-with-karan-9-promo-debutants-sharvari-vedang-and-lakshya-handle-kjos-bedroom-googlys-12396448",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-11/46miuzana_gg_625x300_30_November_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-11-30T10:45:55Z",
+        "title": "Cancer Horoscope Today: December 1, 2026",
+        "url": "https://www.vogue.in/content/cancer-horoscope-today-december-1-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e04b32f6a7f382599b6a/16:9/w_1280,c_limit/4-Cancer_16;9.png",
+        "publishedAt": "2026-12-01T00:20:00Z",
         "category": "entertainment",
-        "summary": "The promo for Koffee With Karan Season 9 features debutants Vedang Raina, Sharvari, and Lakshya. In the episode, they respond to Karan Johar's signature 'bedroom' banter, which is a staple of the show. The promo highlights classic one-liners and showcases the guests' reactions to the playful conversation style that Karan is known for.",
-        "wordCount": 53
+        "summary": "On December 1, 2026, Cancer individuals are encouraged to focus on emotional healing rather than external obligations. The day emphasizes nurturing personal connections and recognizing supportive relationships. It is a time for introspection and strengthening bonds with those who provide stability. Cancers are advised to take a step back and reflect on their feelings and inner well-being.",
+        "wordCount": 57
       }
     ]
   }
