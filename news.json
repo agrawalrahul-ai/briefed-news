@@ -1,208 +1,228 @@
 {
-  "updatedAt": "2026-12-03T00:31:26.736Z",
+  "updatedAt": "2026-12-03T12:31:20.279Z",
   "categories": {
     "world": [
       {
-        "title": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Is-Beating-the-US-Blockade-With-Trucks-LPG-and-Ship-Swaps.html",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_qytmfigcdc.jpg",
-        "publishedAt": "2026-12-02T12:30:00Z",
+        "title": "24 killed, German embassy in Kyiv hit as Russia strikes Ukraine with ‘shahed’ drones",
+        "url": "https://www.hindustantimes.com/world-news/russian-strikes-kill-at-least-24-across-ukraine-hit-german-embassy-in-kyiv-101796254338999.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/russia_ukraine_war_german_embassy__1796265647752_8Yt9_1796265647938_mZRN_bd76bb60-e7ae-4f2f-a0ff-6d13ab60f47f_OIST.gif",
+        "publishedAt": "2026-12-03T00:08:59Z",
         "category": "world",
-        "summary": "Iran is reportedly generating approximately $1 billion by circumventing the U.S. blockade through trucking and shipping fuels and petrochemicals. Despite restrictions preventing large tanker exports in the Gulf of Oman, the Islamic Republic is utilizing alternative land and sea routes to continue its trade. This strategy enables Iran to maintain its oil and petrochemical exports despite ongoing sanctions.",
-        "wordCount": 58
-      },
-      {
-        "title": "Jensen Huang Admits Nvidia Chips Were Smuggled Into China In Big U-Turn",
-        "url": "https://www.ndtv.com/world-news/jensen-huang-admits-nvidia-chips-were-smuggled-into-china-in-big-u-turn-12407148",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-11/na0ov14s_jensen-huang_625x300_11_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-02T11:19:05Z",
-        "category": "world",
-        "summary": "Nvidia CEO Jensen Huang testified under oath to US lawmakers that his company's restricted AI chips were smuggled into China, marking a significant reversal from previous denials. This admission followed an 11-hour closed-door interview on Capitol Hill. Huang's testimony comes amid scrutiny over his leadership and ties to individuals suspected of connections to Chinese intelligence.",
+        "summary": "At least 24 people were killed and many injured in a series of Russian missile and drone attacks on Ukraine. The German embassy in Kyiv was struck, following damage to the UK ambassador's residence. This escalation comes as Moscow advised foreign diplomats to leave Kyiv, highlighting the ongoing intensification of the conflict in the region.",
         "wordCount": 55
       },
       {
-        "title": "About 1,600 years ago, a man was buried in an oak boat in Germany. DNA from his tooth showed leprosy",
-        "url": "https://www.futura-sciences.com/en/about-1600-years-ago-a-man-was-buried-in-an-oak-boat-in-germany-dna-from-his-tooth-showed-leprosy-c1_903681/",
-        "source": "Futura, le média qui explore le monde",
-        "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/21432_lores.jpg",
-        "publishedAt": "2026-12-02T11:12:45Z",
+        "title": "\"Nothing To Hide\": Trump Official Lutnick To Testify On Nvidia Scandal",
+        "url": "https://www.ndtv.com/world-news/us-commerce-secretary-to-testify-to-congress-in-nvidia-scandal-12409572",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-02/4mpkqe4o_howard-lutnick_625x300_11_February_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-03T00:02:04Z",
         "category": "world",
-        "summary": "Archaeologists in Lower Saxony, Germany, discovered a unique grave from the 1990s containing a 50-year-old man buried in a 13-foot oak boat. DNA analysis from his tooth revealed he had leprosy. The site included around 200 cremation burials and 60 inhumation graves, highlighting the significance of this particular burial in understanding ancient health and burial practices.",
-        "wordCount": 56
+        "summary": "US Commerce Secretary Howard Lutnick will testify before Congress regarding allegations that he ignored warnings about Nvidia's connections to Megaspeed, a Singaporean firm accused of diverting high-end chips to China. Lutnick asserted he has \"nothing to hide\" amid the controversy, which has intensified following claims involving Nvidia CEO Jensen Huang and an alleged Chinese spy.",
+        "wordCount": 55
+      },
+      {
+        "title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/incoming/s6056z/article71770819.ece/alternates/LANDSCAPE_1200/Climate_Heat_Deaths_El_Nino_45969.jpg",
+        "publishedAt": "2026-12-02T23:46:00Z",
+        "category": "world",
+        "summary": "Global average temperatures for November exceeded 2°C above pre-industrial levels, driven by El Niño and climate change, breaking records. This unprecedented warmth reached levels not anticipated until the 2030s, according to recent data. The spike in temperatures highlights the accelerating impacts of climate change, raising concerns among scientists about future climate patterns and their implications for the planet.",
+        "wordCount": 58
       }
     ],
     "business": [
       {
-        "title": "TVS iQube ST 5.3 Android Auto Launch Price Rs 1.90 Lakh",
-        "url": "https://bikeadvice.in/tvs-iqube-st-5-3-android-auto-launch-price-rs-1-90-lakh/",
-        "source": "BikeAdvice",
-        "image": "https://bikeadvice.in/wp-content/uploads/2026/12/TVS-iQube-ST-5.3-Android-Auto.jpg",
-        "publishedAt": "2026-12-02T12:09:11Z",
+        "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+        "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+        "source": "CNBC",
+        "image": "https://image.cnbcfm.com/api/v1/image/108561290-1796115394769-gettyimages-2261618012-AFP_97UB6Z9.jpeg?v=1796115485&w=1920&h=1080",
+        "publishedAt": "2026-12-03T00:04:00Z",
         "category": "business",
-        "summary": "TVS Motor Company has launched the iQube ST 5.3, a new top variant priced at Rs 1.90 lakh. This model features segment-first Android Auto connectivity, including Google Maps, Google Gemini, and battery charge prediction as standard. The iQube ST 5.3 aims to enhance the user experience with advanced technology and connectivity options for electric scooter users.",
-        "wordCount": 56
-      },
-      {
-        "title": "NCLAT orders distribution of Jet Airways liquidation funds among employees, airports and SBI",
-        "url": "https://www.barandbench.com/news/litigation/nclat-orders-distribution-of-jet-airways-liquidation-funds-among-employees-airports-and-sbi",
-        "source": "Bar and Bench",
-        "image": "https://media.assettype.com/barandbench%2F2023-07%2F6431cdbd-ad08-4872-8045-2d87d4820dde%2F06.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-02T12:03:43Z",
-        "category": "business",
-        "summary": "The NCLAT has ordered the distribution of Jet Airways' liquidation funds, totaling ₹1,571.32 crore, among employees, airports, and State Bank of India (SBI). The payment of ₹416 crore for employees' gratuity was agreed upon by all parties. Further discussions regarding payments to other creditors will take place during the next hearing scheduled for December 21.",
-        "wordCount": 55
-      },
-      {
-        "title": "IDBI restructuring to protect staff terms, pension benefits: DIPAM secy",
-        "url": "https://www.business-standard.com/companies/news/idbi-restructuring-to-protect-staff-terms-pension-benefits-dipam-secy-126120200863_1.html",
-        "source": "Business Standard",
-        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-08/01/thumb/fitandfill/1200X628/1754071220-3362.jpg",
-        "publishedAt": "2026-12-02T11:55:24Z",
-        "category": "business",
-        "summary": "IDBI Bank's restructuring will ensure that employees' service terms and pension benefits remain fully protected, according to Arunish Chawla, Secretary of the Department of Investment and Public Asset Management (DIPAM). This statement aims to alleviate concerns regarding the potential impact of the restructuring on the bank's workforce, emphasizing the commitment to safeguarding employee rights during the process.",
+        "summary": "The \"Inside India\" newsletter discusses the dynamics between AI labs aiming to increase token costs and service companies seeking to reduce expenses. This conflict may ultimately benefit Indian IT firms. The newsletter, authored by Priyanka Salve from Singapore, highlights ongoing developments in India's rapidly growing economy, including the recent decline in the IT index and its implications.",
         "wordCount": 57
+      },
+      {
+        "title": "Garuda Aerospace’s IPO pitch has some holes",
+        "url": "https://themorningcontext.com/internet/garuda-aerospaces-ipo-pitch-has-some-holes",
+        "source": "The Morning Context",
+        "image": "https://media2.themorningcontext.com/media/posts_images/031226_garudalead_muskaan.jpg?v=1796291965465",
+        "publishedAt": "2026-12-02T19:16:31Z",
+        "category": "business",
+        "summary": "Garuda Aerospace, a Chennai-based drone manufacturer, is set to raise Rs 750 crore through an IPO. However, concerns regarding its manufacturing capabilities, order volume, and revenue quality may impact investor confidence. As the company positions itself within India's emerging technology sector, these issues could overshadow its appeal in the public markets, raising questions about its long-term viability.",
+        "wordCount": 57
+      },
+      {
+        "title": "Trump Personally Asked For $25 Million As Ballroom Donation, Says Jensen Huang",
+        "url": "https://www.ndtv.com/world-news/donald-trump-personally-asked-25-million-as-ballroom-donation-says-jensen-huang-12409332",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-11/8474r1o4_jensen-huang_625x300_17_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-02T18:29:03Z",
+        "category": "business",
+        "summary": "Nvidia CEO Jensen Huang disclosed during a closed-door hearing that former President Donald Trump personally requested a $25 million donation for a new White House ballroom. This information emerged while Huang was being questioned by two House committees regarding his connections to China and the company's chip sales. Congressman Gregory Meeks confirmed Huang's statement about the donation request.",
+        "wordCount": 58
       }
     ],
     "technology": [
       {
-        "title": "AI Discovery Tool",
-        "url": "https://futurumgroup.com/insights/threads-builds-a-community-graph-with-ai-at-its-core/",
-        "source": "The Futurum Group",
-        "image": "https://futurumgroup.com/wp-content/uploads/2026/12/stock_1207.png",
-        "publishedAt": "2026-12-02T12:09:09Z",
+        "title": "Parts Crunch as iPhone Duo Screen Complaints Linger — BigGo Finance",
+        "url": "https://finance.biggo.com/news/097abea8-2c93-4c3f-82aa-370a1c604c5b",
+        "source": "BigGo Finance",
+        "image": "https://img.biggo.com/QCayNrx4Vcl2DJh7mmz_L4s_hPsR-D_-QCQ7niEe34g/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzA5N2FiZWE4LTJjOTMtNGMzZi04MmFhLTM3MGExYzYwNGM1Yl8xNzk2MjQ3NjU5X2RlZmF1bHQud2VicA.jpg",
+        "publishedAt": "2026-12-02T21:36:00Z",
         "category": "technology",
-        "summary": "Meta's Threads introduced AI-powered Community Graph features on December 1, 2026. These enhancements allow users to discover, create, and join communities through nomination and voting mechanics. Additionally, the platform includes tools for member-only engagement. This update aims to strengthen community interactions and improve user experience on Threads, reflecting the growing importance of community-driven content on social media.",
+        "summary": "Apple's retail stores are experiencing shortages of replacement parts, particularly screens, for the iPhone Duo, its first folding smartphone. A Bloomberg News report cites sources familiar with the matter, indicating that the company has informed store employees about the situation. The ongoing complaints regarding the device's screen have contributed to the difficulties in maintaining adequate inventory levels.",
         "wordCount": 57
       },
       {
-        "title": "Rayman Legends Retold Review, Gameplay Impressions, Videos and Top Features",
-        "url": "https://bleacherreport.com/articles/25540252-rayman-legends-retold-review-gameplay-impressions-videos-and-top-features",
-        "source": "Bleacher Report",
-        "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/rayman.jpg?w=1120&h=630",
-        "publishedAt": "2026-12-02T11:40:20Z",
+        "title": "Nikon Z70: Last-minute leaks reveal extremely fast camera with OLED EVF",
+        "url": "https://www.notebookcheck.net/Nikon-Z70-Last-minute-leaks-reveal-extremely-fast-camera-with-OLED-EVF.1465716.0.html",
+        "source": "Notebookcheck",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nikon-Z7013.jpg",
+        "publishedAt": "2026-12-02T19:46:00Z",
         "category": "technology",
-        "summary": "Ubisoft's Rayman Legends, a remake of the 2013 classic, revitalizes the beloved series with modern enhancements. The game features a visually stunning 2.5D side-scrolling adventure, incorporating new gameplay elements and mechanics. Players can expect improved graphics, updated controls, and additional content that enriches the experience. Overall, Rayman Legends aims to appeal to both new players and longtime fans alike.",
-        "wordCount": 59
+        "summary": "The Nikon Z70, a new mirrorless camera, is set to be unveiled today at 11:00 p.m. ET. Leaks indicate it will feature a 41 MP sensor, in-body image stabilization (IBIS), and a high-resolution OLED electronic viewfinder. The expected price is €2,350 in Europe, with additional details about its design and specifications already circulating ahead of the announcement.",
+        "wordCount": 57
       },
       {
-        "title": "A fundamentally new way of controlling robots with just one magnet",
-        "url": "https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html",
-        "source": "Tech Xplore",
-        "image": "https://scx2.b-cdn.net/gfx/news/2026/just-one-magnet-opens.jpg",
-        "publishedAt": "2026-12-02T11:40:02Z",
+        "title": "Vivo unveils flagship killer with 50 MP tele camera and 7,650 mAh battery",
+        "url": "https://www.notebookcheck.net/Vivo-unveils-flagship-killer-with-50-MP-tele-camera-and-7-650-mAh-battery.1465708.0.html",
+        "source": "Notebookcheck",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Vivo-iQOO-16S.jpg",
+        "publishedAt": "2026-12-02T18:25:00Z",
         "category": "technology",
-        "summary": "Researchers have developed a novel method to control robotic arms using a single magnet. This approach allows the arm to switch between various states, such as resting, grabbing, transporting, or releasing items. By simplifying control mechanisms, this innovation could enhance the efficiency and versatility of robotic systems, potentially leading to advancements in automation and robotics applications across various industries.",
-        "wordCount": 59
+        "summary": "Vivo has launched the iQOO 16s, a flagship smartphone featuring a 50 MP telephoto camera and a 7,650 mAh battery. It is powered by the Snapdragon 8s Gen 4 processor and boasts a 5,000-nit AMOLED display. The design includes a centered punch-hole cutout and a flat frame, offering a modern yet conventional aesthetic at a more affordable price.",
+        "wordCount": 58
       }
     ],
     "sports": [
       {
-        "title": "‘Father time catches up with all of us’: Allan Border puts three spinners ahead of Nathan Lyon for India tour",
-        "url": "https://www.hindustantimes.com/cricket/father-time-catches-up-with-all-of-us-allan-border-puts-three-spinners-ahead-of-nathan-lyon-for-india-tour-101796211471067.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/South-Africa-Australia-Cricket-27_1796211505990_GrCu_1796211552268_l2O2_a6a68509-8dc1-43ab-9e59-3fbca3cc88fd_znp0.jpg",
-        "publishedAt": "2026-12-02T11:56:50Z",
+        "title": "EXCLUSIVE | 'I am not going to compromise on pace... want to get more consistent': Gurnoor Brar",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/exclusive-i-am-not-going-to-compromise-on-pace-want-to-get-more-consistent-gurnoor-brar/articleshow/136368194.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136396195,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-03T00:30:00Z",
         "category": "sports",
-        "summary": "Allan Border has endorsed three younger spinners over Nathan Lyon for Australia's upcoming Test series in India, signaling a shift in the team's strategy. This decision marks the end of Lyon's 13-year tenure as the first-choice spinner. Despite this, chief selector George Bailey emphasized that Lyon's experience is still valuable for the team moving forward.",
+        "summary": "Gurnoor Brar, recently called up to the Test squad for New Zealand, is focused on improving his consistency and pace in cricket. He is coping with the loss of his grandfather, which has affected his family situation, preventing his parents from attending his debut. Brar aims to make a strong impression despite these personal challenges.",
         "wordCount": 55
       },
       {
-        "title": "'Please let cricket remain cricket': Mohsin Naqvi calls out India-Pakistan hostility on field",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/please-let-cricket-remain-cricket-mohsin-naqvi-calls-out-india-pakistan-hostility-on-field/articleshow/136371888.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136372421,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-02T11:35:00Z",
+        "title": "Estevao ‘sends Chelsea FC transfer message’ after last-gasp winner amid January links",
+        "url": "https://www.standard.co.uk/sport/football/estevao-chelsea-fc-transfer-latest-b1307461.html",
+        "source": "London Evening Standard",
+        "image": "https://static.standard.co.uk/2026/12/02/23/2307917054..?trim=100,0,281,0&auto=webp&quality=75&width=1200",
+        "publishedAt": "2026-12-03T00:00:12Z",
         "category": "sports",
-        "summary": "Pakistan Cricket Board chairman Mohsin Naqvi has called for India and Pakistan to separate politics from cricket. He expressed concern regarding the escalating hostility and aggressive exchanges between players from both nations on the field. Naqvi emphasized the importance of preserving the spirit of the game, urging both sides to focus on sportsmanship rather than political tensions.",
-        "wordCount": 57
+        "summary": "Estevao, a Brazilian wonderkid, reportedly attracted January transfer interest after scoring a last-minute winner for Chelsea against Crystal Palace. The Blues, struggling with only one win in six matches, were trailing 1-0 until Levi Colwill equalized, setting the stage for Estevao's decisive goal. This performance may influence Chelsea's decision regarding potential transfer moves in January.",
+        "wordCount": 55
       },
       {
-        "title": "SMAT 2026: Jitesh stars again as Baroda hunt down 224",
-        "url": "https://www.cricbuzz.com/cricket-news/141141/smat-2026-jitesh-stars-again-as-baroda-hunt-down-224-cricbuzzcom",
-        "source": "Cricbuzz",
-        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1139822/abhishek-sharma-hit-140-off-52-balls-with-12-fours-and-11-sixes.jpg",
-        "publishedAt": "2026-12-02T10:44:40Z",
+        "title": "Aleksandar Pavlović reminds everyone that Bayern needs both wingers",
+        "url": "https://www.bavarianfootballworks.com/bayern-munich-dfb-pokal/288921/bayern-munich-michael-olise-luis-diaz-aleksandar-pavlovic-harry-kane-injuries",
+        "source": "Bavarian Football Works",
+        "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/12/gettyimages-2307726585.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "publishedAt": "2026-12-03T00:00:00Z",
         "category": "sports",
-        "summary": "In the SMAT 2026 tournament, Baroda successfully chased down 224 runs, with Jitesh playing a key role in their victory. Meanwhile, Andhra achieved a decisive nine-wicket win over Rajasthan, scoring 166 runs with 15 balls remaining. Hemanth Reddy notably contributed to the win, hitting a rapid 24-ball fifty, including 22 runs in one over from Nilesh Tank.",
-        "wordCount": 57
+        "summary": "Bayern Munich secured a 6-1 victory against Hertha Berlin in the DFB-Pokal, aided by the return of wingers Michael Olise and Luis Díaz. Olise contributed significantly with a goal and an assist. Midfielders Aleksandar Pavlović and Joshua Kimmich combined for four goals, highlighting the importance of having both wingers in the squad for a balanced attack.",
+        "wordCount": 56
       }
     ],
     "health": [
       {
-        "title": "Addressing Health Insurance Gaps for People Living with HIV",
-        "url": "https://www.downtoearth.org.in/health/world-aids-day-indias-progress-on-hiv-treatment-undermined-by-health-insurance-gaps",
-        "source": "Down To Earth",
-        "image": "https://cf-images.assettype.com/downtoearth%2F2026-12-02%2Fdx6vba9t%2FiStock-1181839849.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-02T12:05:15Z",
+        "title": "FDA clears Mediwhale's retinal-AI CV risk assessment software",
+        "url": "https://glance.eyesoneyecare.com/stories/2026-12-02/fda-clears-mediwhale-s-retinal-ai-cv-risk-assessment-software/",
+        "source": "Glance by Eyes On Eyecare",
+        "image": "https://cdn.sanity.io/images/51cpf7jm/production/846e18984332d672389578778c89e1e8711b60cc-1200x628.png",
+        "publishedAt": "2026-12-02T20:01:35Z",
         "category": "health",
-        "summary": "India's advancements in HIV treatment are impeded by health insurance gaps that limit access to antiretroviral therapy for people living with HIV. As World AIDS Day was observed on December 1, concerns about financial protection and equitable access were highlighted. The need for improved health insurance coverage is crucial to ensure comprehensive care for those affected by HIV.",
-        "wordCount": 58
+        "summary": "Mediwhale has obtained FDA 510(k) clearance for its Dr. Noon CVD software, which uses artificial intelligence to assess cardiovascular disease risk from a single retinal image. This non-invasive technology aims to enhance early detection and prevention of cardiovascular issues. The company, based in Seoul, plans to commercialize the software soon, expanding its offerings in AI-powered healthcare.",
+        "wordCount": 56
       },
       {
-        "title": "Cardiologist shares warning signs during and after marathon that could signal cardiac emergency and runners should never ignore",
-        "url": "https://www.hindustantimes.com/lifestyle/health/cardiologist-shares-warning-signs-during-and-after-marathon-that-could-signal-cardiac-emergency-and-runners-should-never-ignore-101796204355643.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/pexels-photo-3039888_1796208979235_b12S_1796208997458_pZJ6_36fe74bf-5ff8-49f0-b035-65d46e498a28_l3tA.jpeg",
-        "publishedAt": "2026-12-02T11:15:41Z",
+        "title": "Facile synthesis, in vitro evaluation and in silico validation of benzofuran-triazole tethered N-Aryl acetamides as bacterial tyrosinase inhibitors",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363211",
+        "source": "PLOS",
+        "image": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363211.g013&size=inline",
+        "publishedAt": "2026-12-02T19:25:16Z",
         "category": "health",
-        "summary": "A cardiologist warns marathon runners about signs of cardiac distress, which may appear suddenly and should not be ignored. Unlike normal exhaustion, which correlates with effort and improves with rest, cardiac symptoms can indicate a serious emergency. As marathon running gains popularity among young adults, awareness of these warning signs is crucial for ensuring participants' health and safety.",
-        "wordCount": 58
+        "summary": "A study synthesized benzofuran-methoxyphenyl-1,2,4-triazole derivatives 7a–g using BTEAC under ultrasonic conditions, achieving yields of 70–87%. These compounds were evaluated as bacterial tyrosinase inhibitors, with 7f and 7b showing superior inhibition (IC50 = 3.9 ± 0.02 μM and 4.29 ± 0.03 μM, respectively) compared to standards. Molecular docking and simulations confirmed their efficacy, indicating potential for drug development.",
+        "wordCount": 57
       },
       {
-        "title": "NHS prioritises children for heart transplants after policy backlash",
-        "url": "https://www.thenews.com.pk/latest/1426053-nhs-prioritises-children-for-heart-transplants-after-policy-backlash",
-        "source": "The News International",
-        "image": "https://www.thenews.com.pk/assets/uploads/2026-12-02/1426053_034500_updates.jpg",
-        "publishedAt": "2026-12-02T10:45:13Z",
+        "title": "Perijove, the new highly mutated Covid variant has spread in 18 countries, has at least 24 changes in its spike protein; why experts are keeping a close watch",
+        "url": "https://timesofindia.indiatimes.com/world/us/perijove-the-new-highly-mutated-covid-variant-has-spread-in-18-countries-has-at-least-24-changes-in-its-spike-protein-why-experts-are-keeping-a-close-watch/articleshow/136389216.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136389277,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-02T19:25:00Z",
         "category": "health",
-        "summary": "NHS Blood and Transplant announced on December 2, 2026, that children in the UK awaiting heart transplants will receive higher priority for suitable adult donor hearts. This decision follows a backlash against previous policies regarding organ allocation. The new prioritization is set to take effect next week, aiming to address concerns about equity in transplant access for pediatric patients.",
-        "wordCount": 59
+        "summary": "A new Covid-19 variant, named Perijove or PJ.2.1, has been detected in 18 countries and features at least 24 mutations in its spike protein. While cases are rising, particularly among older adults, the severity of this variant remains unproven. Experts are monitoring its spread closely as winter approaches and Covid-19 re-emerges globally.",
+        "wordCount": 52
       }
     ],
     "science": [
       {
-        "title": "NASA opens door for studies to improve health outcomes",
-        "url": "https://medicalbuyer.co.in/nasa-opens-door-for-studies-to-improve-health-outcomes/",
-        "source": "Medical Buyer",
-        "image": "https://medicalbuyer.co.in/wp-content/uploads/2026/12/NASA-opens-door-for-studies-to-improve-health-outcomes.jpg",
-        "publishedAt": "2026-12-02T12:08:53Z",
+        "title": "NASA scientists grew strawberries, cucumbers and melons in chambers mimicking life on the International Space Station, with CO2 at seven times Earth's levels, and only the cucumbers coped with the str",
+        "url": "https://timesofindia.indiatimes.com/science/discovery/nasas-groundbreaking-research-cucumbers-thrive-as-space-crops-while-strawberries-and-melons-struggle-in-high-co2-conditions/articleshow/136329078.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136336099,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-02T19:23:00Z",
         "category": "science",
-        "summary": "NASA scientists have developed BridgeRNA, an open-source machine learning model trained on biological data. This model aims to enhance health outcomes both in space and on Earth. BridgeRNA serves as a foundation for researchers to explore how spaceflight conditions impact astronauts, study patient survival rates, and identify genes linked to various health conditions, facilitating advanced biomedical research.",
-        "wordCount": 57
+        "summary": "NASA scientists successfully grew strawberries, cucumbers, and melons in controlled chambers simulating conditions on the International Space Station, with carbon dioxide levels seven times higher than Earth's. The experiment aimed to explore the feasibility of growing food in space. Among the crops tested, only the cucumbers adapted well to the extreme conditions, highlighting challenges for future space agriculture.",
+        "wordCount": 58
       },
       {
-        "title": "Gravity could make communication impossible to jam",
-        "url": "https://www.techexplorist.com/gravity-send-message-no-one-block/110055/",
-        "source": "Tech Explorist",
-        "image": "https://www.techexplorist.com/wp-content/uploads/2026/12/gravity-communication.webp",
-        "publishedAt": "2026-12-02T10:57:28Z",
+        "title": "Genomic predictors of cycloheximide resistance across 809 Saccharomycotina yeast species",
+        "url": "https://www.nature.com/articles/s41598-026-80805-6?error=cookies_not_supported&code=cb69d4b2-84bd-408b-9414-8548cc2bf02c",
+        "source": "Nature",
+        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+        "publishedAt": "2026-12-02T17:10:00Z",
         "category": "science",
-        "summary": "Physicists at the University of Queensland have successfully transmitted a 49-bit message through a brick wall using gravity, marking a breakthrough in wireless communication. This innovative method challenges traditional communication technologies like radio waves and Wi-Fi. The experiment utilized an elevator in the Parnell building, showcasing the potential for gravity-based data transmission in secure communications.",
-        "wordCount": 55
+        "summary": "A study of 809 Saccharomycotina yeast species identified correlations between cycloheximide (CHX) resistance and mutations in ribosomal proteins eL42 and uL15. Strong correlations were found, with specific mutations predicting resistance levels. Notably, the P56Q mutation in eL42 was common. The research highlights the role of gene dosage and alternative resistance mechanisms, establishing a framework for predicting CHX resistance.",
+        "wordCount": 58
+      },
+      {
+        "title": "Multinucleon Transfer Reactions and the Emergence and the Evolution of the Compound Nucleus",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/k3xw-68xl",
+        "source": "APS Journals",
+        "image": "https://cdn.journals.aps.org/development/journals/images/favicon.ico",
+        "publishedAt": "2026-12-02T16:58:45Z",
+        "category": "science",
+        "summary": "Researchers introduced an enhanced generator coordinate method (eGCM) to study the grazing multinucleon transfer reaction of \\(^{48}\\mathrm{Ca}+^{208}\\mathrm{Pb}\\) near the Coulomb barrier. This framework provides a fully quantum microscopic description of the emergence and evolution of the compound nucleus, revealing a thermalization time significantly longer than predictions from the eigenstate thermalization hypothesis.",
+        "wordCount": 51
       }
     ],
     "entertainment": [
       {
-        "title": "'Felt Ashamed': Sameera Reddy Reveals Why She Spent Years Hiding Her Grey Hair",
-        "url": "https://www.ndtv.com/lifestyle/felt-ashamed-sameera-reddy-reveals-why-she-spent-years-hiding-her-grey-hair-12407384",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/uv6iidnue_sameera_625x300_02_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-02T12:04:09Z",
+        "title": "Horoscope Today: December 3, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-3-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-03T00:30:00Z",
         "category": "entertainment",
-        "summary": "Sameera Reddy revealed that she felt ashamed of her premature greying hair, which began at age 22 due to genetics. She has been open about body image and the societal pressures on women regarding beauty standards. Reddy advocates for embracing one's appearance, discussing her journey of self-acceptance, including her experiences with body changes after pregnancy and aging.",
-        "wordCount": 57
+        "summary": "On December 3, 2026, Taurus is advised to take a mental break from constant activity. The horoscope suggests that restlessness may stem from an inability to allow the mind to wander or pause. It encourages Taurus to embrace moments of stillness, highlighting the importance of mental relaxation amidst a busy schedule.",
+        "wordCount": 51
       },
       {
-        "title": "Kiran Rao Shares Unseen Pics With Aamir Khan As Son Azad Rao Khan Turns 15",
-        "url": "https://www.ndtv.com/entertainment/kiran-rao-shares-unseen-pics-with-aamir-khan-as-son-azad-rao-khan-turns-15-12407349",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/2bho928s7_kiran_625x300_02_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-02T11:52:01Z",
+        "title": "Aries Horoscope Today: December 3, 2026",
+        "url": "https://www.vogue.in/content/aries-horoscope-today-december-3-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/16:9/w_1280,c_limit/1-Aries_16;9.png",
+        "publishedAt": "2026-12-03T00:20:00Z",
         "category": "entertainment",
-        "summary": "Filmmaker Kiran Rao celebrated her son Azad Rao Khan's 15th birthday by sharing unseen family photos on Instagram. The carousel features moments with Azad and Aamir Khan, highlighting their family bond over the years. Kiran's caption humorously mentioned the intention to \"embarrass\" Azad, accompanied by a song from his favorite artist, creating a nostalgic tribute to their memories.",
-        "wordCount": 58
+        "summary": "On December 3, 2026, Aries individuals are encouraged to focus on spiritual growth and personal evolution. The horoscope suggests that they are progressing towards valuable experiences, which may include karmic lessons and responsibilities. This journey is framed as being timely and aligned with their life path, emphasizing the importance of embracing these transformative experiences.",
+        "wordCount": 54
+      },
+      {
+        "title": "Sagittarius Horoscope Today: December 3, 2026",
+        "url": "https://www.vogue.in/content/sagittarius-horoscope-today-december-3-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e052ee2e104d623d6d35/16:9/w_1280,c_limit/10-Sagittarius_16;9.png",
+        "publishedAt": "2026-12-03T00:20:00Z",
+        "category": "entertainment",
+        "summary": "Sagittarius individuals are encouraged to express their thoughts clearly and gently. While honesty is important, it is essential to communicate in a way that minimizes hurt. There is no need to hide emotions or thoughts, but softening the delivery can help maintain harmony in interactions. Balancing truthfulness with sensitivity is key for effective communication today.",
+        "wordCount": 55
       }
     ]
   }
