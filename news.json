@@ -1,228 +1,218 @@
 {
-  "updatedAt": "2026-12-03T12:31:20.279Z",
+  "updatedAt": "2026-12-04T00:31:20.352Z",
   "categories": {
     "world": [
       {
-        "title": "24 killed, German embassy in Kyiv hit as Russia strikes Ukraine with ‘shahed’ drones",
-        "url": "https://www.hindustantimes.com/world-news/russian-strikes-kill-at-least-24-across-ukraine-hit-german-embassy-in-kyiv-101796254338999.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/russia_ukraine_war_german_embassy__1796265647752_8Yt9_1796265647938_mZRN_bd76bb60-e7ae-4f2f-a0ff-6d13ab60f47f_OIST.gif",
-        "publishedAt": "2026-12-03T00:08:59Z",
+        "title": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+        "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b4d4facb5-1795902799.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-03T12:13:47Z",
         "category": "world",
-        "summary": "At least 24 people were killed and many injured in a series of Russian missile and drone attacks on Ukraine. The German embassy in Kyiv was struck, following damage to the UK ambassador's residence. This escalation comes as Moscow advised foreign diplomats to leave Kyiv, highlighting the ongoing intensification of the conflict in the region.",
+        "summary": "The United Nations has warned that the current El Nino weather pattern is the strongest on record and is expected to peak between December and January. This event is anticipated to persist well into 2027, leading to higher global temperatures. El Nino typically affects weather patterns worldwide, influencing climate conditions across various regions.",
+        "wordCount": 53
+      },
+      {
+        "title": "World News LIVE December 3: Russia-Ukraine war, Israel government crisis, Iran-US war",
+        "url": "https://indianexpress.com/article/world/world-news-live-updates-ukraine-russia-war-israel-government-iran-war-usa-10989256/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2026/12/Untitled-Design-11.png",
+        "publishedAt": "2026-12-03T11:51:31Z",
+        "category": "world",
+        "summary": "Benjamin Netanyahu's rival, Gadi Eisenkot, is attempting to form a government by negotiating with the ultra-Orthodox party regarding military draft exemptions. The United Torah Judaism (UTJ) coalition negotiating team is set to meet on Sunday to discuss a military conscription framework agreed upon during recent talks with Eisenkot's Yashar party, according to Channel 12 reports.",
         "wordCount": 55
       },
       {
-        "title": "\"Nothing To Hide\": Trump Official Lutnick To Testify On Nvidia Scandal",
-        "url": "https://www.ndtv.com/world-news/us-commerce-secretary-to-testify-to-congress-in-nvidia-scandal-12409572",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-02/4mpkqe4o_howard-lutnick_625x300_11_February_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-03T00:02:04Z",
+        "title": "Iranian Drone Strike Destroys Key U.S. Patriot Air Defence Radar in Bahrain",
+        "url": "https://militarywatchmagazine.com/article/iranian-drone-strike-destroys-patriot-air-defence",
+        "source": "Military Watch Magazine",
+        "image": "https://militarywatchmagazine.com/storage/media/0025/25594/conversions/Screenshot-2026-03-17-at-00.02.26-og.jpg",
+        "publishedAt": "2026-12-03T11:30:00Z",
         "category": "world",
-        "summary": "US Commerce Secretary Howard Lutnick will testify before Congress regarding allegations that he ignored warnings about Nvidia's connections to Megaspeed, a Singaporean firm accused of diverting high-end chips to China. Lutnick asserted he has \"nothing to hide\" amid the controversy, which has intensified following claims involving Nvidia CEO Jensen Huang and an alleged Chinese spy.",
-        "wordCount": 55
-      },
-      {
-        "title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
-        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/s6056z/article71770819.ece/alternates/LANDSCAPE_1200/Climate_Heat_Deaths_El_Nino_45969.jpg",
-        "publishedAt": "2026-12-02T23:46:00Z",
-        "category": "world",
-        "summary": "Global average temperatures for November exceeded 2°C above pre-industrial levels, driven by El Niño and climate change, breaking records. This unprecedented warmth reached levels not anticipated until the 2030s, according to recent data. The spike in temperatures highlights the accelerating impacts of climate change, raising concerns among scientists about future climate patterns and their implications for the planet.",
-        "wordCount": 58
+        "summary": "An Iranian drone and missile attack on November 21 targeted Bahrain, resulting in the destruction of a radar system from the U.S. Army's MIM-104 Patriot air defense system. U.S. officials confirmed the incident, which highlights ongoing tensions in the region. This attack marks a significant escalation in efforts to undermine U.S. military capabilities in the area.",
+        "wordCount": 56
       }
     ],
     "business": [
       {
-        "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-        "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-        "source": "CNBC",
-        "image": "https://image.cnbcfm.com/api/v1/image/108561290-1796115394769-gettyimages-2261618012-AFP_97UB6Z9.jpeg?v=1796115485&w=1920&h=1080",
-        "publishedAt": "2026-12-03T00:04:00Z",
+        "title": "Unacademy's Gaurav Munjal starts up consumer AI venture, eyes $10 million from Peak XV, Activate, others",
+        "url": "https://www.moneycontrol.com/news/business/unacademy-s-gaurav-munjal-starts-up-consumer-ai-venture-eyes-10-million-from-peak-xv-activate-others-14095246.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114253_GM.jpg",
+        "publishedAt": "2026-12-03T12:20:28Z",
         "category": "business",
-        "summary": "The \"Inside India\" newsletter discusses the dynamics between AI labs aiming to increase token costs and service companies seeking to reduce expenses. This conflict may ultimately benefit Indian IT firms. The newsletter, authored by Priyanka Salve from Singapore, highlights ongoing developments in India's rapidly growing economy, including the recent decline in the IT index and its implications.",
-        "wordCount": 57
+        "summary": "Gaurav Munjal, co-founder of Unacademy, is raising approximately $10 million for a new consumer AI venture. Peak XV Partners is expected to lead the funding round with a $5 million investment, while Activate and Blume VC will contribute around $2 million each. Additional capital will come from angel investors, according to sources familiar with the situation.",
+        "wordCount": 56
       },
       {
-        "title": "Garuda Aerospace’s IPO pitch has some holes",
-        "url": "https://themorningcontext.com/internet/garuda-aerospaces-ipo-pitch-has-some-holes",
-        "source": "The Morning Context",
-        "image": "https://media2.themorningcontext.com/media/posts_images/031226_garudalead_muskaan.jpg?v=1796291965465",
-        "publishedAt": "2026-12-02T19:16:31Z",
+        "title": "Airtel loses 2.4 million active users in October, worst decline in 11 months: Jefferies",
+        "url": "https://www.moneycontrol.com/news/telecom/airtel-loses-2-4-million-active-users-in-october-worst-decline-in-11-months-jefferies-14095170.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2025/03/20250326093858_Bharti-Airtel.png",
+        "publishedAt": "2026-12-03T11:13:01Z",
         "category": "business",
-        "summary": "Garuda Aerospace, a Chennai-based drone manufacturer, is set to raise Rs 750 crore through an IPO. However, concerns regarding its manufacturing capabilities, order volume, and revenue quality may impact investor confidence. As the company positions itself within India's emerging technology sector, these issues could overshadow its appeal in the public markets, raising questions about its long-term viability.",
-        "wordCount": 57
+        "summary": "Bharti Airtel experienced a loss of 2.4 million active mobile subscribers in October, marking its largest decline in 11 months, according to Jefferies. The brokerage attributed this drop to the discontinuation of its Rs 299 entry-level prepaid plan. Airtel plans to reintroduce the plan in November, which is expected to help recover subscriber additions.",
+        "wordCount": 54
       },
       {
-        "title": "Trump Personally Asked For $25 Million As Ballroom Donation, Says Jensen Huang",
-        "url": "https://www.ndtv.com/world-news/donald-trump-personally-asked-25-million-as-ballroom-donation-says-jensen-huang-12409332",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-11/8474r1o4_jensen-huang_625x300_17_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-02T18:29:03Z",
+        "title": "Anthropic to set up India lab to apply AI to citizen services, scientific research",
+        "url": "https://www.hindustantimes.com/india-news/anthropic-to-set-up-india-lab-to-apply-ai-to-citizen-services-scientific-research-101796292835220.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/ANTHROPIC-IPO--0_1794796966558_NouW_1794796976527__1796293477135_3WAu_1796293477294_oCmJ_ac531317-7799-4ea7-a4d4-69ae84efb9de_H2er.JPG",
+        "publishedAt": "2026-12-03T10:31:33Z",
         "category": "business",
-        "summary": "Nvidia CEO Jensen Huang disclosed during a closed-door hearing that former President Donald Trump personally requested a $25 million donation for a new White House ballroom. This information emerged while Huang was being questioned by two House committees regarding his connections to China and the company's chip sales. Congressman Gregory Meeks confirmed Huang's statement about the donation request.",
-        "wordCount": 58
+        "summary": "US AI company Anthropic announced plans to establish an applied AI lab in India. The lab will collaborate with government agencies, research institutions, and non-profits to enhance citizen services and cyber defense. Initial projects may focus on improving government portals. This initiative aims to leverage AI technology for various applications in the public sector and scientific research.",
+        "wordCount": 57
       }
     ],
     "technology": [
       {
-        "title": "Parts Crunch as iPhone Duo Screen Complaints Linger — BigGo Finance",
-        "url": "https://finance.biggo.com/news/097abea8-2c93-4c3f-82aa-370a1c604c5b",
-        "source": "BigGo Finance",
-        "image": "https://img.biggo.com/QCayNrx4Vcl2DJh7mmz_L4s_hPsR-D_-QCQ7niEe34g/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzA5N2FiZWE4LTJjOTMtNGMzZi04MmFhLTM3MGExYzYwNGM1Yl8xNzk2MjQ3NjU5X2RlZmF1bHQud2VicA.jpg",
-        "publishedAt": "2026-12-02T21:36:00Z",
+        "title": "Unacademy's Gaurav Munjal starts up consumer AI venture, eyes $10 million from Peak XV, Activate, others",
+        "url": "https://www.moneycontrol.com/news/business/unacademy-s-gaurav-munjal-starts-up-consumer-ai-venture-eyes-10-million-from-peak-xv-activate-others-14095246.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114253_GM.jpg",
+        "publishedAt": "2026-12-03T12:20:28Z",
         "category": "technology",
-        "summary": "Apple's retail stores are experiencing shortages of replacement parts, particularly screens, for the iPhone Duo, its first folding smartphone. A Bloomberg News report cites sources familiar with the matter, indicating that the company has informed store employees about the situation. The ongoing complaints regarding the device's screen have contributed to the difficulties in maintaining adequate inventory levels.",
+        "summary": "Gaurav Munjal, co-founder of Unacademy, is raising approximately $10 million for his new consumer AI venture. Peak XV Partners is expected to lead the funding round with a $5 million investment, while Activate and Blume VC will contribute around $2 million each. Additional capital will come from angel investors, as reported by sources familiar with the situation.",
         "wordCount": 57
       },
       {
-        "title": "Nikon Z70: Last-minute leaks reveal extremely fast camera with OLED EVF",
-        "url": "https://www.notebookcheck.net/Nikon-Z70-Last-minute-leaks-reveal-extremely-fast-camera-with-OLED-EVF.1465716.0.html",
-        "source": "Notebookcheck",
-        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nikon-Z7013.jpg",
-        "publishedAt": "2026-12-02T19:46:00Z",
+        "title": "The Rise of Hyper-Local Creators in YouTube's Evolving Landscape",
+        "url": "https://openthemagazine.com/branding-marketing-and-advertising/from-village-comedy-to-global-fame-youtubes-creator-economy-gets-local",
+        "source": "Open Magazine",
+        "image": "https://media.openthemagazine.com/openthemagazine/2026-12-03/uw02ew40/Global-Creators-One-Play-Button.png?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-03T11:56:17Z",
         "category": "technology",
-        "summary": "The Nikon Z70, a new mirrorless camera, is set to be unveiled today at 11:00 p.m. ET. Leaks indicate it will feature a 41 MP sensor, in-body image stabilization (IBIS), and a high-resolution OLED electronic viewfinder. The expected price is €2,350 in Europe, with additional details about its design and specifications already circulating ahead of the announcement.",
-        "wordCount": 57
+        "summary": "YouTube's 2026 Culture & Trends Report highlights the emergence of hyper-local creators who transform regional themes into global content. These creators focus on farming comedy, local dialects, and practical skills, gaining popularity through diverse formats like Shorts. This trend indicates that future successful YouTube personalities may originate from smaller communities rather than major cities, showcasing unique cultural perspectives.",
+        "wordCount": 58
       },
       {
-        "title": "Vivo unveils flagship killer with 50 MP tele camera and 7,650 mAh battery",
-        "url": "https://www.notebookcheck.net/Vivo-unveils-flagship-killer-with-50-MP-tele-camera-and-7-650-mAh-battery.1465708.0.html",
-        "source": "Notebookcheck",
-        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Vivo-iQOO-16S.jpg",
-        "publishedAt": "2026-12-02T18:25:00Z",
+        "title": "FIFA World Cup Beats IPL on YouTube's Trending Topics List in India in 2026",
+        "url": "https://openthemagazine.com/india/fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026",
+        "source": "Open Magazine",
+        "image": "https://media.openthemagazine.com/openthemagazine/2026-12-03/x6reg5i4/India’s-Vibrant-Multimedia-Celebration.png?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-03T11:47:08Z",
         "category": "technology",
-        "summary": "Vivo has launched the iQOO 16s, a flagship smartphone featuring a 50 MP telephoto camera and a 7,650 mAh battery. It is powered by the Snapdragon 8s Gen 4 processor and boasts a 5,000-nit AMOLED display. The design includes a centered punch-hole cutout and a flat frame, offering a modern yet conventional aesthetic at a more affordable price.",
+        "summary": "In 2026, the FIFA World Cup emerged as the top trending topic on YouTube in India, surpassing both the Indian Premier League (IPL) and the ICC Men's T20 World Cup. This shift highlights changing digital viewing preferences in the country, where cricket traditionally dominates. The rankings reflect a notable increase in interest for football-related content among Indian viewers.",
         "wordCount": 58
       }
     ],
     "sports": [
       {
-        "title": "EXCLUSIVE | 'I am not going to compromise on pace... want to get more consistent': Gurnoor Brar",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/exclusive-i-am-not-going-to-compromise-on-pace-want-to-get-more-consistent-gurnoor-brar/articleshow/136368194.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136396195,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-03T00:30:00Z",
+        "title": "Barcelona expect Jules Kounde to be available against Celta Vigo",
+        "url": "https://www.barcablaugranes.com/barcelona-la-liga/139800/lamine-yamal-jules-kounde-available-against-celta-vigo",
+        "source": "Barca Blaugranes",
+        "image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2307950150.jpg?quality=90&strip=all&crop=0%2C10.729057198914%2C100%2C78.541885602173&w=1200",
+        "publishedAt": "2026-12-03T12:29:40Z",
         "category": "sports",
-        "summary": "Gurnoor Brar, recently called up to the Test squad for New Zealand, is focused on improving his consistency and pace in cricket. He is coping with the loss of his grandfather, which has affected his family situation, preventing his parents from attending his debut. Brar aims to make a strong impression despite these personal challenges.",
-        "wordCount": 55
+        "summary": "Barcelona anticipates that defender Jules Kounde will be available for their upcoming match against Celta Vigo. Kounde sustained a minor injury during the game against Atletico Madrid but is expected to recover in time for the fixture. The club remains optimistic about his fitness, aiming to have him back in the lineup for the important match.",
+        "wordCount": 56
       },
       {
-        "title": "Estevao ‘sends Chelsea FC transfer message’ after last-gasp winner amid January links",
-        "url": "https://www.standard.co.uk/sport/football/estevao-chelsea-fc-transfer-latest-b1307461.html",
-        "source": "London Evening Standard",
-        "image": "https://static.standard.co.uk/2026/12/02/23/2307917054..?trim=100,0,281,0&auto=webp&quality=75&width=1200",
-        "publishedAt": "2026-12-03T00:00:12Z",
+        "title": "Furious Martin Odegaard demands Arsenal teammates 'look at themselves in mirror'",
+        "url": "https://www.mirror.co.uk/sport/football/news/martin-odegaard-arsenal-brentford-spurs-37941116",
+        "source": "The Mirror",
+        "image": "https://i2-prod.mirror.co.uk/article37941124.ece/ALTERNATES/s1200d/0_FBL-ENG-PR-BRENTFORD-ARSENAL.jpg",
+        "publishedAt": "2026-12-03T12:00:00Z",
         "category": "sports",
-        "summary": "Estevao, a Brazilian wonderkid, reportedly attracted January transfer interest after scoring a last-minute winner for Chelsea against Crystal Palace. The Blues, struggling with only one win in six matches, were trailing 1-0 until Levi Colwill equalized, setting the stage for Estevao's decisive goal. This performance may influence Chelsea's decision regarding potential transfer moves in January.",
-        "wordCount": 55
+        "summary": "Arsenal's recent performance has led to a loss of six points in three Premier League matches, culminating in a third consecutive draw against Brentford. Captain Martin Odegaard expressed frustration, urging his teammates to \"look at themselves in the mirror\" to address the team's struggles. The situation highlights the need for improvement as Arsenal seeks to regain form.",
+        "wordCount": 57
       },
       {
-        "title": "Aleksandar Pavlović reminds everyone that Bayern needs both wingers",
-        "url": "https://www.bavarianfootballworks.com/bayern-munich-dfb-pokal/288921/bayern-munich-michael-olise-luis-diaz-aleksandar-pavlovic-harry-kane-injuries",
-        "source": "Bavarian Football Works",
-        "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/12/gettyimages-2307726585.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "publishedAt": "2026-12-03T00:00:00Z",
+        "title": "\"Gautam Gambhir Ruined Virat Kohli's Test Career\": India's World Cup Winner Makes Explosive Claim",
+        "url": "https://sports.ndtv.com/cricket/gautam-gambhir-ruined-virat-kohlis-test-career-indias-world-cup-winner-makes-explosive-claim-12412080",
+        "source": "NDTV Sports",
+        "image": "https://c.ndtvimg.com/2025-11/pvuvmvq8_virat-kohli-gautam-gambhir-_625x300_26_November_25.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-03T11:24:10Z",
         "category": "sports",
-        "summary": "Bayern Munich secured a 6-1 victory against Hertha Berlin in the DFB-Pokal, aided by the return of wingers Michael Olise and Luis Díaz. Olise contributed significantly with a goal and an assist. Midfielders Aleksandar Pavlović and Joshua Kimmich combined for four goals, highlighting the importance of having both wingers in the squad for a balanced attack.",
+        "summary": "Former cricketer Krishnamachari Srikkanth has claimed that head coach Gautam Gambhir negatively impacted Virat Kohli's Test career, leading to his retirement. Kohli stepped away from Test cricket last year following India's 3-1 defeat to Australia in the Border-Gavaskar Trophy. Srikkanth's comments highlight ongoing discussions regarding Kohli's performance and the influence of coaching decisions on player careers.",
         "wordCount": 56
       }
     ],
     "health": [
       {
-        "title": "FDA clears Mediwhale's retinal-AI CV risk assessment software",
-        "url": "https://glance.eyesoneyecare.com/stories/2026-12-02/fda-clears-mediwhale-s-retinal-ai-cv-risk-assessment-software/",
-        "source": "Glance by Eyes On Eyecare",
-        "image": "https://cdn.sanity.io/images/51cpf7jm/production/846e18984332d672389578778c89e1e8711b60cc-1200x628.png",
-        "publishedAt": "2026-12-02T20:01:35Z",
+        "title": "NHS hip replacements have better outcomes in private hospitals",
+        "url": "https://www.news-medical.net/news/20261203/NHS-hip-replacements-have-better-outcomes-in-private-hospitals.aspx",
+        "source": "News-Medical",
+        "image": "https://www.news-medical.net/images/news/ImageForNews_853404_17963002032456672.jpg",
+        "publishedAt": "2026-12-03T12:19:00Z",
         "category": "health",
-        "summary": "Mediwhale has obtained FDA 510(k) clearance for its Dr. Noon CVD software, which uses artificial intelligence to assess cardiovascular disease risk from a single retinal image. This non-invasive technology aims to enhance early detection and prevention of cardiovascular issues. The company, based in Seoul, plans to commercialize the software soon, expanding its offerings in AI-powered healthcare.",
-        "wordCount": 56
+        "summary": "A nationwide study indicates that NHS-funded hip replacements performed in private hospitals result in fewer serious complications and shorter hospital stays compared to those in NHS facilities. The findings raise concerns about unequal access to care and prompt inquiries into the factors contributing to these differences. The study highlights the potential benefits of expanding private-sector involvement in healthcare services.",
+        "wordCount": 59
       },
       {
-        "title": "Facile synthesis, in vitro evaluation and in silico validation of benzofuran-triazole tethered N-Aryl acetamides as bacterial tyrosinase inhibitors",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363211",
-        "source": "PLOS",
-        "image": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363211.g013&size=inline",
-        "publishedAt": "2026-12-02T19:25:16Z",
+        "title": "How toxic air is fueling the diabetes crisis",
+        "url": "https://www.hindustantimes.com/ht-insight/public-health/how-toxic-air-is-fueling-the-diabetes-crisis-101796284663099.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/logo/Commuters-make-their-way-through-a-haze-covered-an_1796293285643_t0R2_1796293285821_KdpJ_10db2fbc-0216-4840-a14c-4d80152e8f0e_4yK2.jpg",
+        "publishedAt": "2026-12-03T10:21:47Z",
         "category": "health",
-        "summary": "A study synthesized benzofuran-methoxyphenyl-1,2,4-triazole derivatives 7a–g using BTEAC under ultrasonic conditions, achieving yields of 70–87%. These compounds were evaluated as bacterial tyrosinase inhibitors, with 7f and 7b showing superior inhibition (IC50 = 3.9 ± 0.02 μM and 4.29 ± 0.03 μM, respectively) compared to standards. Molecular docking and simulations confirmed their efficacy, indicating potential for drug development.",
+        "summary": "Fine-particle pollution is linked to an increase in Type 2 diabetes cases by causing inflammation and disrupting insulin function. While traditional advice emphasizes diet, exercise, and weight management, environmental factors like toxic air are emerging as significant contributors to the diabetes crisis. This highlights the need for a broader understanding of health influences beyond personal lifestyle choices.",
         "wordCount": 57
-      },
-      {
-        "title": "Perijove, the new highly mutated Covid variant has spread in 18 countries, has at least 24 changes in its spike protein; why experts are keeping a close watch",
-        "url": "https://timesofindia.indiatimes.com/world/us/perijove-the-new-highly-mutated-covid-variant-has-spread-in-18-countries-has-at-least-24-changes-in-its-spike-protein-why-experts-are-keeping-a-close-watch/articleshow/136389216.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136389277,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-02T19:25:00Z",
-        "category": "health",
-        "summary": "A new Covid-19 variant, named Perijove or PJ.2.1, has been detected in 18 countries and features at least 24 mutations in its spike protein. While cases are rising, particularly among older adults, the severity of this variant remains unproven. Experts are monitoring its spread closely as winter approaches and Covid-19 re-emerges globally.",
-        "wordCount": 52
       }
     ],
     "science": [
       {
-        "title": "NASA scientists grew strawberries, cucumbers and melons in chambers mimicking life on the International Space Station, with CO2 at seven times Earth's levels, and only the cucumbers coped with the str",
-        "url": "https://timesofindia.indiatimes.com/science/discovery/nasas-groundbreaking-research-cucumbers-thrive-as-space-crops-while-strawberries-and-melons-struggle-in-high-co2-conditions/articleshow/136329078.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136336099,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-02T19:23:00Z",
+        "title": "Journal of Chemical Information and Modeling",
+        "url": "https://casrai.org/guides/journal-of-chemical-information-and-modeling",
+        "source": "CASRAI",
+        "image": "https://casrai.org/api/og?title=Journal%20of%20Chemical%20Information%20and%20Modeling&eyebrow=Guide&type=guide",
+        "publishedAt": "2026-12-03T12:15:00Z",
         "category": "science",
-        "summary": "NASA scientists successfully grew strawberries, cucumbers, and melons in controlled chambers simulating conditions on the International Space Station, with carbon dioxide levels seven times higher than Earth's. The experiment aimed to explore the feasibility of growing food in space. Among the crops tested, only the cucumbers adapted well to the extreme conditions, highlighting challenges for future space agriculture.",
-        "wordCount": 58
+        "summary": "The Journal of Chemical Information and Modeling (JCIM) is a monthly peer-reviewed journal published by the American Chemical Society. Established in 1961, it focuses on cheminformatics and AI modeling standards. The journal provides guidance on submission workflows and open access options, aiming to disseminate research in chemical information and modeling effectively within the scientific community.",
+        "wordCount": 55
       },
       {
-        "title": "Genomic predictors of cycloheximide resistance across 809 Saccharomycotina yeast species",
-        "url": "https://www.nature.com/articles/s41598-026-80805-6?error=cookies_not_supported&code=cb69d4b2-84bd-408b-9414-8548cc2bf02c",
-        "source": "Nature",
-        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-        "publishedAt": "2026-12-02T17:10:00Z",
+        "title": "Is walking enough for strong bones? A review of 24 studies suggests two team sports may do more",
+        "url": "https://www.earth.com/lifestyle/is-walking-enough-for-strong-bones-a-review-of-24-studies-suggests-two-team-sports-may-do-more/",
+        "source": "Earth.com",
+        "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/11/30080249/Group-fitness-and-bone-health-%C2%A9-Ridofranz.jpg",
+        "publishedAt": "2026-12-03T12:00:00Z",
         "category": "science",
-        "summary": "A study of 809 Saccharomycotina yeast species identified correlations between cycloheximide (CHX) resistance and mutations in ribosomal proteins eL42 and uL15. Strong correlations were found, with specific mutations predicting resistance levels. Notably, the P56Q mutation in eL42 was common. The research highlights the role of gene dosage and alternative resistance mechanisms, establishing a framework for predicting CHX resistance.",
-        "wordCount": 58
+        "summary": "A review of 24 studies indicates that recreational soccer and handball may promote bone formation markers more effectively than walking or traditional weight training. Researchers from Semmelweis University analyzed trials involving 1,238 participants, concluding that these team sports could be more beneficial for bone health. The findings suggest a potential shift in focus for improving bone density through physical activity.",
+        "wordCount": 60
       },
       {
-        "title": "Multinucleon Transfer Reactions and the Emergence and the Evolution of the Compound Nucleus",
-        "url": "https://journals.aps.org/prl/abstract/10.1103/k3xw-68xl",
-        "source": "APS Journals",
-        "image": "https://cdn.journals.aps.org/development/journals/images/favicon.ico",
-        "publishedAt": "2026-12-02T16:58:45Z",
+        "title": "NASA orbiter photographed Mars for 20 years. Here’s what it found through 1 lakh images",
+        "url": "https://theprint.in/theprint-essential/nasa-orbiter-photographed-mars-for-20-years-heres-what-it-found-through-1-lakh-images/3116416/",
+        "source": "ThePrint",
+        "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/Untitled-design-30.png",
+        "publishedAt": "2026-12-03T09:45:51Z",
         "category": "science",
-        "summary": "Researchers introduced an enhanced generator coordinate method (eGCM) to study the grazing multinucleon transfer reaction of \\(^{48}\\mathrm{Ca}+^{208}\\mathrm{Pb}\\) near the Coulomb barrier. This framework provides a fully quantum microscopic description of the emergence and evolution of the compound nucleus, revealing a thermalization time significantly longer than predictions from the eigenstate thermalization hypothesis.",
-        "wordCount": 51
+        "summary": "NASA's Mars Reconnaissance Orbiter (MRO), initially intended for a two-year mission, has been operational for 20 years, capturing over 100,000 images of Mars. It has significantly contributed to understanding the planet's history, revealing evidence of ancient rivers and lakes. The MRO continues to support ongoing robotic missions, enhancing scientific knowledge about Mars's transformation into its current arid state.",
+        "wordCount": 58
       }
     ],
     "entertainment": [
       {
-        "title": "Horoscope Today: December 3, 2026",
-        "url": "https://www.vogue.in/content/horoscope-today-december-3-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
-        "publishedAt": "2026-12-03T00:30:00Z",
+        "title": "2 weeks postpartum, Samantha Ruth Prabhu says she's grateful for what her body has carried her through; there's no medal for faster recovery",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/2-weeks-postpartum-samantha-ruth-prabhu-says-shes-grateful-for-what-her-body-has-carried-her-through-theres-no-medal-for-faster-recovery-101796298171723.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/logo/Samantha_Ruth_Prabhu_postpartum_1796298701798_io0u_1796298717441_waDE_d4bdd4c4-722d-40f4-8a60-43b0814264ee_soM3.jpg",
+        "publishedAt": "2026-12-03T12:28:26Z",
         "category": "entertainment",
-        "summary": "On December 3, 2026, Taurus is advised to take a mental break from constant activity. The horoscope suggests that restlessness may stem from an inability to allow the mind to wander or pause. It encourages Taurus to embrace moments of stillness, highlighting the importance of mental relaxation amidst a busy schedule.",
-        "wordCount": 51
+        "summary": "Samantha Ruth Prabhu shared a mirror selfie two weeks postpartum, expressing gratitude for her body's journey. She emphasized that her experience is just a small part of the postpartum process and noted that there is no reward for a quicker recovery. Her reflections highlight the challenges and realities faced by new mothers during this transitional period.",
+        "wordCount": 56
       },
       {
-        "title": "Aries Horoscope Today: December 3, 2026",
-        "url": "https://www.vogue.in/content/aries-horoscope-today-december-3-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/16:9/w_1280,c_limit/1-Aries_16;9.png",
-        "publishedAt": "2026-12-03T00:20:00Z",
+        "title": "Nivin Pauly Eyes A Rs 1,000-Crore Film And An Oscar for Malayalam Cinema",
+        "url": "https://www.ndtv.com/entertainment/nivin-pauly-eyes-a-rs-1-000-crore-film-and-an-oscar-for-malayalam-cinema-12412742",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/34x4q0oac_nivin_625x300_03_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-03T12:21:27Z",
         "category": "entertainment",
-        "summary": "On December 3, 2026, Aries individuals are encouraged to focus on spiritual growth and personal evolution. The horoscope suggests that they are progressing towards valuable experiences, which may include karmic lessons and responsibilities. This journey is framed as being timely and aligned with their life path, emphasizing the importance of embracing these transformative experiences.",
-        "wordCount": 54
+        "summary": "Actor Nivin Pauly expressed his ambition for Malayalam cinema, aiming to produce a film that earns Rs 1,000 crore and to achieve an Oscar. Following the success of his recent blockbuster, Bethlehem Kudumba Unit, Pauly emphasized his desire to elevate the industry and make it more prominent on the global stage, showcasing its potential and talent.",
+        "wordCount": 56
       },
       {
-        "title": "Sagittarius Horoscope Today: December 3, 2026",
-        "url": "https://www.vogue.in/content/sagittarius-horoscope-today-december-3-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e052ee2e104d623d6d35/16:9/w_1280,c_limit/10-Sagittarius_16;9.png",
-        "publishedAt": "2026-12-03T00:20:00Z",
+        "title": "Hansal Mehta questions FWICE over demand to curb Pakistani content; demands better working conditions for film crew: 'Clean the toilets before you clean up YouTube and Netflix'",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hansal-mehta-questions-fwice-over-demand-to-curb-pakistani-content-demands-better-working-conditions-for-film-crew-clean-the-toilets-before-you-clean-up-youtube-and-netflix/articleshow/136416422.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136417122,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-03T11:51:00Z",
         "category": "entertainment",
-        "summary": "Sagittarius individuals are encouraged to express their thoughts clearly and gently. While honesty is important, it is essential to communicate in a way that minimizes hurt. There is no need to hide emotions or thoughts, but softening the delivery can help maintain harmony in interactions. Balancing truthfulness with sensitivity is key for effective communication today.",
-        "wordCount": 55
+        "summary": "Filmmaker Hansal Mehta criticized the Federation of Western India Cine Employees (FWICE) for advocating a ban on Pakistani content. He argued that the organization should focus on improving the working conditions of Indian film and television crews instead. Mehta emphasized the need to address local issues, stating, \"Clean the toilets before you clean up YouTube and Netflix.\"",
+        "wordCount": 57
       }
     ]
   }
