@@ -1,228 +1,218 @@
 {
-  "updatedAt": "2026-12-05T00:31:17.348Z",
+  "updatedAt": "2026-12-05T12:31:18.728Z",
   "categories": {
     "world": [
       {
-        "title": "Nonfarm Payrolls decline by 6K in November vs. +90K forecast",
-        "url": "https://www.fxstreet.com/news/us-nonfarm-payrolls-expected-to-rise-in-november-202612040930",
-        "source": "FXStreet",
-        "image": "https://editorial.fxsstatic.com/images/i/Breaking-news.png",
-        "publishedAt": "2026-12-04T12:30:00Z",
+        "title": "A US Fish and Wildlife Service crew checking Lake Ontario for invasive species pulled up a bright yellow burbot, a normally drab brown fish, and biologists called the rare colour mutation one in a mil",
+        "url": "https://timesofindia.indiatimes.com/science/wildlife/a-us-fish-and-wildlife-service-crew-checking-lake-ontario-for-invasive-species-pulled-up-a-bright-yellow-burbot-a-normally-drab-brown-fish-and-biologists-called-the-rare-colour-mutation-one-in-a-million/articleshow/136457667.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136457832,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T00:20:00Z",
         "category": "world",
-        "summary": "Nonfarm Payrolls (NFP) in the United States fell by 6,000 in November, according to the US Bureau of Labor Statistics. This decline contrasts with an increase of 144,000 in October, which was revised from an initial 165,000. The November figure also significantly missed market expectations, which anticipated a rise of 90,000 jobs for the month.",
-        "wordCount": 55
+        "summary": "A US Fish and Wildlife Service crew, while checking Lake Ontario for invasive species, discovered a rare bright yellow burbot, a normally brown fish. Biologists noted the unusual color mutation is estimated to occur once in a million instances. The find highlights the ongoing efforts to monitor and manage aquatic ecosystems in the region.",
+        "wordCount": 54
       },
       {
-        "title": "Pak Man Used Fake Film Jobs To Smuggle People Into US, Gets 41 Months In Jail",
-        "url": "https://www.ndtv.com/world-news/pakistan-man-used-fake-film-jobs-to-smuggle-people-into-us-gets-41-months-in-jail-12417752",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/srp2evurq_abbas-ali-haider_625x300_04_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-04T12:18:53Z",
+        "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+        "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/incoming/ybp27h/article71779850.ece/alternates/LANDSCAPE_1200/2026-12-04T080412Z_133570863_RC2R0PAVMCHQ_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+        "publishedAt": "2026-12-05T00:03:29Z",
         "category": "world",
-        "summary": "Abbas Ali Haider, a 49-year-old from Sialkot, Pakistan, was sentenced to 41 months in a US prison for operating a human smuggling network. A federal court in Tucson, Arizona, revealed he used a fake film production business to charge Pakistani nationals up to $40,000 each for illegal entry into the United States.",
-        "wordCount": 52
-      },
-      {
-        "title": "US Man Breaks Down Door Of Burning Apartment To Save Neighbour's Dog",
-        "url": "https://www.ndtv.com/world-news/us-man-breaks-down-door-of-burning-apartment-to-save-neighbours-dog-12417660",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/pbfwceo2m_man-rescues-neighbours-dog_625x300_04_December_26.jpeg",
-        "publishedAt": "2026-12-04T12:06:06Z",
-        "category": "world",
-        "summary": "A man in Ohio rescued his neighbor's dog from a burning apartment building, with the incident captured on security cameras. The dog's owner, Kristiana Ross, shared the footage on Facebook, expressing relief for her pet's safety and urging prayers for all residents affected by the fire. The rescue occurred on December 1, highlighting the man's bravery.",
+        "summary": "An F-16 fighter jet crashed over the Strait of Hormuz, according to U.S. President Donald Trump. He confirmed that the pilot is in \"great shape,\" but the cause of the crash remains unclear amid ongoing tensions with Iran. Trump did not specify whether the aircraft was shot down or if another issue led to the incident.",
         "wordCount": 56
+      },
+      {
+        "title": "Militants attack Barrick Mining's Reko Diq project in Pakistan's Balochistan, take foreign nationals hostage",
+        "url": "https://timesofindia.indiatimes.com/world/pakistan/militants-attack-barrick-minings-reko-diq-project-in-pakistans-balochistan-take-foreign-nationals-hostage/articleshow/136467973.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136468010,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-04T22:39:00Z",
+        "category": "world",
+        "summary": "Militants linked to the Baloch Liberation Army (BLA) attacked a camp at Barrick Mining's Reko Diq copper-gold project in Balochistan, Pakistan. During the assault, several individuals, including foreign nationals, were taken hostage. The provincial government condemned the attack, emphasizing the need for enhanced security measures in the region to protect foreign investments and personnel.",
+        "wordCount": 54
       }
     ],
     "business": [
       {
-        "title": "Warren Buffett: The man who mastered money",
-        "url": "https://timesofindia.indiatimes.com/toi-select/immersive-story/data-decoded/warren-buffett-the-man-who-mastered-money/freeform/136451055/",
-        "source": "The Times of India",
-        "image": "https://timesofindia.indiatimes.com/toi-select/immersive-story/data-decoded/warren-buffett-the-man-who-mastered-money/freeform/136451055/assets/og-image.jpg",
-        "publishedAt": "2026-12-04T11:50:00Z",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+        "publishedAt": "2026-12-05T00:14:47Z",
         "category": "business",
-        "summary": "Warren Buffett's investment strategies are examined through his insights and six decades of performance data. The analysis highlights his notable successes, significant mistakes, and the development of his trillion-dollar empire. Additionally, it discusses how Buffett's competitive advantage in the market has diminished over time, reflecting changes in investment landscapes and market dynamics throughout his career.",
-        "wordCount": 55
+        "summary": "OpenAI's annualized revenue is approximately $50 billion as of November, according to sources from the Wall Street Journal. This figure has remained largely unchanged over the past two months, indicating that revenue growth did not meet quarterly projections. The company experienced a billing issue with its two new frontier models, although advertising revenue may be showing signs of improvement.",
+        "wordCount": 59
       },
       {
-        "title": "Galaxy Health targets ₹2,000-cr. premiums in three years; launches cardiac-specific policy",
-        "url": "https://www.thehindu.com/business/galaxy-health-targets-2000-cr-premiums-in-three-years-launches-cardiac-specific-policy/article71776737.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/e8arfb/article71776804.ece/alternates/LANDSCAPE_1200/galaxy_4.jpg",
-        "publishedAt": "2026-12-04T11:11:37Z",
+        "title": "Amid Intense Hearing, Trump Says Nvidia Could Collapse Without Jensen Huang",
+        "url": "https://www.ndtv.com/world-news/amid-intense-hearing-trump-says-nvidia-could-collapse-without-jensen-huang-12419828",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/e1op40jvt_trump-jensen-huang_625x300_05_December_26.jpeg",
+        "publishedAt": "2026-12-04T21:59:41Z",
         "category": "business",
-        "summary": "Galaxy Health Insurance aims to achieve ₹2,000 crore in premium collections over the next three years. The company is launching the Galaxy Rhythm policy, which focuses on cardiac-specific coverage and includes selective waiting periods for advanced procedures. This strategy targets individuals with pre-existing medical conditions, positioning the insurer for growth in the specialized health insurance market.",
-        "wordCount": 56
+        "summary": "During a congressional hearing, President Donald Trump defended Nvidia CEO Jensen Huang, asserting that the company could \"collapse\" without his leadership. Trump emphasized Huang's importance in maintaining the U.S. lead in artificial intelligence amid bipartisan scrutiny regarding Huang's personal connections to a woman alleged to have ties to Chinese intelligence. Trump's remarks highlighted the strategic significance of Nvidia.",
+        "wordCount": 58
       },
       {
-        "title": "Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece",
-        "source": "BusinessLine",
-        "image": "https://bl-i.thgim.com/public/incoming/jc19jd/article71773961.ece/alternates/LANDSCAPE_1200/stock%20market%20graph.jpg",
-        "publishedAt": "2026-12-04T11:06:14Z",
+        "title": "Nvidia's 'Core Strategic Partner' In Asia Has Chinese State Backing, Military Links: Report",
+        "url": "https://www.news18.com/world/nvidias-core-strategic-partner-in-asia-has-chinese-state-backing-military-links-ws-l-10453591.html",
+        "source": "News18",
+        "image": "https://images.news18.com/ibnlive/uploads/2026/11/7a7e0a62d31b505d180433d0e3cf8f1c_0_1795550051815-1200x675.jpg",
+        "publishedAt": "2026-12-04T19:58:44Z",
         "category": "business",
-        "summary": "On December 4, the Sensex rose by 429 points, closing at 83,796, while the Nifty approached 25,700, ending at 25,698.90. This marked a rebound after three consecutive days of losses. The Reserve Bank of India’s unexpected repo rate hike did not deter investor sentiment. HCL Tech and Kotak Bank emerged as the top gainers in the market.",
-        "wordCount": 57
+        "summary": "Nvidia's key strategic partner in Asia, VSTECS, has ties to the Chinese state and connections to companies on U.S. government blacklists due to alleged links with Beijing's military. The partnership raises concerns about national security, given the potential implications of collaborating with entities associated with the Chinese armed forces. VSTECS's relationships highlight ongoing tensions between the U.S. and China.",
+        "wordCount": 59
       }
     ],
     "technology": [
       {
-        "title": "Microsoft's Project Helix Dev Kits Slated for Early 2027 as Xbox Cuts Certification to One Day",
-        "url": "https://finance.biggo.com/news/b4ff932f-9bd1-46a3-b36c-a6085e86508c",
-        "source": "BigGo Finance",
-        "image": "https://img.biggo.com/TKkDMghQYXAyLXmRkWAUJAwfjxw2RFS3oFcCimVrjDI/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2I0ZmY5MzJmLTliZDEtNDZhMy1iMzZjLWE2MDg1ZTg2NTA4Y18xNzk2Mzg3MzI1X2RlZmF1bHQuanBn.jpg",
-        "publishedAt": "2026-12-04T12:25:00Z",
+        "title": "Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994)",
+        "url": "https://screenrant.com/todays-wordle-hints-answer-december-4-2026-puzzle-1994/",
+        "source": "ScreenRant",
+        "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/today-s-wordle-answer-december-4-1994-cover-image.jpg?w=1600&h=900&fit=crop",
+        "publishedAt": "2026-12-04T17:36:46Z",
         "category": "technology",
-        "summary": "Microsoft will distribute alpha development kits for its next-generation Xbox, known as Project Helix, beginning in early 2027. The new console is expected to support PC games, marking a significant advancement for the platform. Additionally, Microsoft has announced a reduction in certification time for games to just one day, streamlining the development process for creators.",
-        "wordCount": 55
+        "summary": "Today's Wordle puzzle, number 1994, presents a familiar word structure that may be intuitive for some players. While the answer might be recognizable to those familiar with common patterns, it can pose a significant challenge for others who struggle to identify the correct letters. The clues provided are minimal, making the puzzle potentially frustrating for less experienced players.",
+        "wordCount": 58
       },
       {
-        "title": "WhatsApp opens group chats to Balsio in the EU - Engadget",
-        "url": "https://ua.news/en/dovkolo-svitu/whatsapp-vidkriv-grupovi-chati-dlia-storonnogo-zastosunku-balsio-v-es-engadget",
-        "source": "UA.NEWS",
-        "image": "https://cdn-cabinet.ua.news/uploads/images/whatsapp_group_chats_balsio_eu_1796384808878.webp",
-        "publishedAt": "2026-12-04T12:09:53Z",
+        "title": "Minecraft Deep Freeze Update Release Date Announced",
+        "url": "https://beebom.com/minecraft-deep-freeze-update-release-date-announced/",
+        "source": "Beebom",
+        "image": "https://static.beebom.com/wp-content/uploads/2026/12/Minecraft-Deep-Freeze-Drop-Release.jpg",
+        "publishedAt": "2026-12-04T17:26:22Z",
         "category": "technology",
-        "summary": "Meta has introduced compatibility for WhatsApp group chats with the third-party app Balsio for users in the European Union. This feature allows users to create and join group chats using Balsio, marking the first time an external app has been integrated with WhatsApp's multi-party chat functionality. Users must activate third-party chats to access this feature.",
-        "wordCount": 55
+        "summary": "Mojang Studios has announced the release date for the Minecraft Deep Freeze update, version 26.4, set to launch on December 8, 2026. This update will introduce new features including Ice Caves, Frostbite Zombies, and additional building blocks, enhancing the game’s winter-themed experience. Players can look forward to these icy additions just in time for the holiday season.",
+        "wordCount": 57
       },
       {
-        "title": "Sony is taking pre-orders for refurbished PS5 consoles as new stock runs dry",
-        "url": "https://www.gizmochina.com/2026/12/04/sony-refurbished-ps5-preorders/",
-        "source": "Gizmochina",
-        "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-23.jpg",
-        "publishedAt": "2026-12-04T12:06:48Z",
+        "title": "Fortnite Out of Time live event: Timings for all regions",
+        "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-out-of-time-live-event-timings-for-all-regions/articleshow/136460963.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136461082,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-04T17:07:00Z",
         "category": "technology",
-        "summary": "Sony's PlayStation Direct is now accepting pre-orders for certified refurbished PS5 slim bundles priced at $499 and $549, with shipping scheduled for December 18. This move comes as new stock of the consoles is unavailable. Sony has previously increased PlayStation 5 prices due to rising component costs, further impacting availability for consumers seeking new units.",
-        "wordCount": 55
+        "summary": "Fortnite's Chapter 7 finale, titled \"Out of Time,\" is scheduled for December 5 at 2 PM ET. This live event will feature a unique musical performance and is a one-time-only occurrence. Players across various regions can participate, with specific timings adjusted for local time zones. Details on regional timings will be provided closer to the event date.",
+        "wordCount": 57
       }
     ],
     "sports": [
       {
-        "title": "Confirmed: Barcelona learn their opponents for 2026-27 Copa del Rey Round of 32",
-        "url": "https://barcauniversal.com/confirmed-barcelona-learn-their-opponents-for-2026-27-copa-del-rey-round-of-32/",
-        "source": "Barca Universal",
-        "image": "https://barcauniversal.com/wp-content/uploads/2025/11/fc-barcelona-v-club-atletico-de-madrid-uefa-champions-league-quarter-final-first-leg-1000x600.jpg",
-        "publishedAt": "2026-12-04T12:25:24Z",
+        "title": "'God is kind': Dhruv Jurel fulfils father's long-cherished wish, takes parents on first trip abroad",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/god-is-kind-dhruv-jurel-fulfils-fathers-long-cherished-wish-takes-parents-on-first-trip-abroad/articleshow/136460559.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136460998,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T00:30:00Z",
         "category": "sports",
-        "summary": "Barcelona will begin their 2026-27 Copa del Rey campaign later this month. They have learned their first opponents in the Round of 32. The Blaugrana are one of four La Liga teams entering at this stage, alongside Real Madrid, Real Sociedad, and Atletico Madrid. The match details and schedule will be announced as the tournament approaches.",
+        "summary": "India wicketkeeper-batter Dhruv Jurel celebrated his recent tour of New Zealand by fulfilling his father's long-cherished wish. He took his parents on their first trip abroad, expressing gratitude for the opportunity. Jurel's achievement on the field was complemented by this personal milestone, highlighting the significance of family and shared experiences in his life following the tour.",
         "wordCount": 56
       },
       {
-        "title": "Gukesh vs Sindarov LIVE: Latest updates from Game 9 of the FIDE World Championship 2026",
-        "url": "https://www.espn.in/chess/story/_/id/50683423/gukesh-sindarov-live-fide-world-chess-championship-2026-game-9-latest-updates",
-        "source": "ESPN India",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752360_1296x729_16%2D9.jpg",
-        "publishedAt": "2026-12-04T12:22:25Z",
+        "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
+        "url": "https://www.cricinfo.com/story/quaid-e-azam-trophy-quaid-e-azam-silver-league-final-abandoned-due-to-lahore-smog-1565689",
+        "source": "Cricinfo",
+        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426000/426064.6.jpg",
+        "publishedAt": "2026-12-04T21:20:46Z",
         "category": "sports",
-        "summary": "Game 9 of the 2026 FIDE World Chess Championship is being held in Geneva, featuring Gukesh Dommaraju against Javokhir Sindarov. Currently, Sindarov leads the match with a score of 5-3. Gukesh aims to reduce his deficit in this crucial game. Live updates are available for those following the championship as the match progresses on Friday evening.",
-        "wordCount": 56
+        "summary": "The Quaid-e-Azam Silver League final between Abbottabad and Peshawar Whites was abandoned due to severe smog in Lahore. Only nine overs were played over the first two days, prompting organizers to relocate the match to Islamabad. The decision aims to ensure better playing conditions, as visibility and air quality were significantly compromised in Lahore.",
+        "wordCount": 54
       },
       {
-        "title": "Full Scorecard of South Africa vs Bangladesh 2nd ODI 2026 - Score Report",
-        "url": "https://www.espn.in/cricket/series/24484/scorecard/1525665/south-africa-vs-bangladesh-2nd-odi-24484",
-        "source": "ESPN India",
-        "image": "https://a.espncdn.com/combiner/i?img=/i/espn/espn_logos/espncricinfo.png",
-        "publishedAt": "2026-12-04T12:09:40Z",
+        "title": "Andhra and Baroda reach SMAT 2026 final",
+        "url": "https://www.cricbuzz.com/cricket-news/141162/syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baroda-reach-smat-2026-final-cricbuzzcom",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1140211/shaik-rasheed-made-a-matchwinning-78-in-the-204-run-chase.jpg",
+        "publishedAt": "2026-12-04T19:06:59Z",
         "category": "sports",
-        "summary": "South Africa faced Bangladesh in the 2nd ODI of the 2026 series, with South Africa scoring 357 runs for 8 wickets in 50 overs, achieving a run rate of 7.14. Key performances included multiple batsmen contributing significantly, with notable strike rates. Extras totaled 17 runs. The match details and complete scorecard can be found on ESPN.in.",
-        "wordCount": 56
+        "summary": "Andhra defeated Punjab to reach the final of the SMAT 2026, marking their first appearance in a domestic final. Key performances came from Ashwin Hebbar, who scored 66 runs off 28 balls, and Shaik Rasheed, who remained unbeaten with 78 runs off 58 balls. Rasheed hit the winning run, leading Andhra to a significant victory.",
+        "wordCount": 55
       }
     ],
     "health": [
       {
-        "title": "Rich countries dominate clinical trials. Sickest populations left out",
-        "url": "https://theprint.in/science/rich-countries-clinical-trials-world-sickest-populations/3117792/",
-        "source": "ThePrint",
-        "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/clinical-trials.jpg",
-        "publishedAt": "2026-12-04T11:48:22Z",
+        "title": "Lung cancer is not just a smoker's disease: Why a cough that refuses to go away deserves a proper look, even when pollution seems like the easy excuse",
+        "url": "https://timesofindia.indiatimes.com/health/lung-cancer-is-not-just-a-smokers-disease-why-a-cough-that-refuses-to-go-away-deserves-a-proper-look-even-when-pollution-seems-like-the-easy-excuse/articleshow/136462294.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136462386,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-04T23:30:00Z",
         "category": "health",
-        "summary": "A study analyzing 78,117 randomized controlled trials involving over 185.6 million participants across 180 countries revealed that most clinical trial participants come from wealthy nations. This trend raises concerns as the sickest populations, often from low-income countries, are frequently excluded. The findings highlight potential disparities in medical research and the need for more inclusive trial participant selection.",
+        "summary": "Lung cancer affects many who have never smoked, with Indian doctors noting that about 40% of patients are non-smokers, often women in midlife. Symptoms like a persistent cough, unexplained weight loss, or blood in sputum are frequently misattributed to pollution, weather changes, or tuberculosis. Awareness is crucial for early detection and proper diagnosis of this disease.",
+        "wordCount": 56
+      },
+      {
+        "title": "FDA official met Indian firm on single vaccines amid MMR split push",
+        "url": "https://mlq.ai/news/fda-official-met-indian-firm-on-single-vaccines-amid-mmr-split-push/",
+        "source": "MLQ.ai",
+        "image": "https://mlq.ai/media/news_images/fda-official-met-indian-firm-on-single-vaccines-amid-mmr-split-push.jpg",
+        "publishedAt": "2026-12-04T21:38:49Z",
+        "category": "health",
+        "summary": "The FDA's top vaccine regulator met with India's Biological E on November 18 to discuss single-disease vaccines, as reported by Politico. The Trump administration is exploring options to obtain or produce separate vaccines, according to former officials. Neither the Department of Health and Human Services nor Biological E provided comments on the discussions regarding the vaccine strategy.",
         "wordCount": 57
       },
       {
-        "title": "What is PJ.2.1, or ‘Perijove’, the new Covid-19 variant? | Explained",
-        "url": "https://www.thehindu.com/sci-tech/health/what-is-pj21-or-perijove-the-new-covid-19-variant-explained/article71776645.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/60xizg/article71776843.ece/alternates/LANDSCAPE_1200/iStock-823447770.jpg",
-        "publishedAt": "2026-12-04T11:18:44Z",
+        "title": "A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the risk of heart attacks and strokes later in life, with South Asian women facing the greatest dange",
+        "url": "https://timesofindia.indiatimes.com/science/discovery/a-study-of-nearly-3-7-million-women-found-that-high-blood-pressure-during-pregnancy-nearly-doubles-the-risk-of-heart-attacks-and-strokes-later-in-life-with-south-asian-women-facing-the-greatest-danger/articleshow/136421168.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136421595,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-04T20:15:00Z",
         "category": "health",
-        "summary": "The newly identified Covid-19 variant PJ.2.1, also known as Perijove, is currently under monitoring by the World Health Organization (WHO). It is part of the Omicron JN.1 lineage and has been detected in 18 countries. The variant poses a low global risk, exhibits limited immune escape, and has no confirmed cases reported in India.",
-        "wordCount": 54
-      },
-      {
-        "title": "What happens when you stop taking GLP-1 drugs? Endocrinologist explains weight regain, why monitoring nutrition and physical activity matters",
-        "url": "https://www.hindustantimes.com/lifestyle/health/what-happens-when-you-stop-taking-glp1-drugs-endocrinologist-explains-weight-regain-why-monitoring-nutrition-and-physical-activity-matters-101796373860886.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/1373_1784181200182_1784181204222_6c8cec38-5e57-489c-9a7d-27cc1c70a3b6_1796376721886_pu7z_effe169b-5cb7-4a68-b7c4-cce1e1ec49ed_mJbR.jpg",
-        "publishedAt": "2026-12-04T10:44:39Z",
-        "category": "health",
-        "summary": "Stopping GLP-1 medications can lead to increased hunger and food cravings, resulting in weight regain. Endocrinologist Dr. Trupti Nagendra explains that these drugs target brain areas related to hunger and satiety, helping users manage appetite during treatment. After discontinuation, individuals may struggle with controlling their food intake, highlighting the importance of monitoring nutrition and physical activity.",
-        "wordCount": 56
+        "summary": "A study involving nearly 3.7 million women indicates that high blood pressure during pregnancy nearly doubles the risk of heart attacks and strokes later in life. South Asian women are identified as facing the highest risk. The findings highlight the importance of monitoring maternal health during pregnancy to mitigate long-term health consequences for both mothers and their children.",
+        "wordCount": 58
       }
     ],
     "science": [
       {
-        "title": "NASA shares stunning aurora footage from space - the science behind its shifting hues",
-        "url": "https://www.hindustantimes.com/trending/nasa-shares-stunning-aurora-footage-from-space-the-science-behind-its-shifting-hues-101796376942049.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Aurora_Science_Name_Colourful_Viral_Video_1796379394681_ZOSv_1796379394841_8YGf_49326fcd-6a33-468a-82d5-d8510ad60d83_ZQuE.jpg",
-        "publishedAt": "2026-12-04T10:17:11Z",
-        "category": "science",
-        "summary": "NASA shared a captivating video of auroras filmed from the International Space Station, showcasing vibrant waves of light above Earth. The footage highlights the various hues of auroras, which can include green, blue, purple, pink, and red. The post emphasizes the beauty and complexity of these natural phenomena, illustrating the science behind their shifting colors and patterns.",
-        "wordCount": 57
-      },
-      {
-        "title": "Florida scientists are exploring CRISPR gene editing to control invasive Burmese pythons; the proposed method could reduce the number of offspring produced over generations",
-        "url": "https://timesofindia.indiatimes.com/science/wildlife/florida-scientists-are-exploring-crispr-gene-editing-to-control-invasive-burmese-pythons-the-proposed-method-could-reduce-the-number-of-offspring-produced-over-generations/articleshow/136402366.cms",
+        "title": "Scientists identify a new egg-eating snake species in Ethiopia's Harenna Forest, with a white throat, blue skin beneath its scales and a silent defence mechanism",
+        "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-identify-a-new-egg-eating-snake-species-in-ethiopias-harenna-forest-with-a-white-throat-blue-skin-beneath-its-scales-and-a-silent-defence-mechanism/articleshow/136295408.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136402993,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T07:40:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136295722,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-04T19:30:00Z",
         "category": "science",
-        "summary": "Florida scientists are investigating the use of CRISPR gene-editing technology to manage the invasive Burmese python population. This method aims to reduce the number of offspring produced over generations, potentially mitigating the species' impact on native wildlife in the Greater Everglades. University of Florida interns are collaborating with USGS partners in efforts to control this growing ecological threat.",
+        "summary": "Scientists have discovered a new species of egg-eating snake in Ethiopia's Harenna Forest. This small black snake features a distinctive white throat and blue skin visible beneath its scales. Its silent defense mechanism sets it apart from other species. The discovery highlights the biodiversity of the region and emphasizes the importance of conservation efforts in southern Ethiopia's forests.",
         "wordCount": 58
       },
       {
-        "title": "🪐 An Earth-class planet hidden in our Solar System?",
-        "url": "https://www.techno-science.net/en/news/earthlike-planet-x2-solar-system-29831",
-        "source": "Techno-Science",
-        "image": "https://static.techno-science.net/illustrations/libre/2026/11/26/16e7e273-9a79-4998-b978-47b022cc16be.png",
-        "publishedAt": "2026-12-04T05:06:55Z",
+        "title": "Researchers measured 87 human fossil skulls spanning two million years and tested six evolution models, and found our big brains and flat faces may owe more to chance and long pauses than to steady se",
+        "url": "https://timesofindia.indiatimes.com/science/archaeology/researchers-measured-87-human-fossil-skulls-spanning-two-million-years-and-tested-six-evolution-models-and-found-our-big-brains-and-flat-faces-may-owe-more-to-chance-and-long-pauses-than-to-steady-selection/articleshow/136414577.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136414795,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-04T19:30:00Z",
         "category": "science",
-        "summary": "A new study suggests the existence of two unknown planets beyond Neptune in our Solar System, with one named X2. This research supports ongoing hypotheses about a potential ninth planet, which astronomers have been investigating since 2016. The discovery could enhance our understanding of the Solar System's structure and dynamics, although further evidence is needed to confirm these findings.",
-        "wordCount": 59
+        "summary": "Researchers analyzed 87 human fossil skulls over two million years and tested six evolutionary models. They concluded that the development of larger brains and flatter faces in humans may be attributed more to random chance and extended periods of stability rather than a continuous process of gradual improvement. This challenges traditional views of human evolutionary progression.",
+        "wordCount": 56
       }
     ],
     "entertainment": [
       {
-        "title": "Parents-To-Be Kiara Advani And Sidharth Malhotra Bring Effortless Glamour To Amritpal Singh Bindra's Birthday Bash",
-        "url": "https://www.ndtv.com/lifestyle/parents-to-be-kiara-advani-and-sidharth-malhotra-bring-effortless-glamour-to-amritpal-singh-bindras-birthday-bash-12417720",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/bvjcvfh8n_kiara_625x300_04_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-04T12:19:49Z",
+        "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+        "url": "https://in.ign.com/grand-theft-auto-vi/278636/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+        "source": "IGN India",
+        "image": "https://sm.ign.com/t/ign_in/news/b/brians-voi/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta_w1x3.1200.jpg",
+        "publishedAt": "2026-12-05T00:22:44Z",
         "category": "entertainment",
-        "summary": "Kiara Advani and Sidharth Malhotra attended Amritpal Singh Bindra's birthday party, adhering to a James Bond-themed dress code. Kiara wore a sequin-embellished bustier, while Sidharth opted for an ivory tuxedo, showcasing their stylish presence at the star-studded event. The couple's appearance highlighted their effortless glamour amidst the celebration, which featured various celebrities and a festive atmosphere.",
-        "wordCount": 56
+        "summary": "Emmy-award winning actor Stephen Root, recognized for voicing Brian Heder in GTA 6, has recorded an impressive 15,000 lines of dialogue for the game. This extensive work contributes to the immersive experience in Rockstar's highly anticipated title. Players will enjoy a mix of main story content and additional freedom within the game’s expansive world, enhancing gameplay variety.",
+        "wordCount": 57
       },
       {
-        "title": "Glorified Drinking' : P&H High Court Restrains Exhibition Of \"Madirapan\" Song From Salman Khan's Maatrubhumi Movie",
-        "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-restrains-exhibition-of-madirapan-song-from-salman-khans-matrabhumi-movie-561235",
-        "source": "Live Law",
-        "image": "https://www.livelaw.in/h-upload/2026/12/03/715673-maatrubhumi-movie-punjab-and-haryana-hc.jpg",
-        "publishedAt": "2026-12-04T12:01:41Z",
+        "title": "Libra Horoscope Today: December 5, 2026",
+        "url": "https://www.vogue.in/content/libra-horoscope-today-december-5-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e04d23f3d66ec7d06816/16:9/w_1280,c_limit/8-Libra_16;9.png",
+        "publishedAt": "2026-12-05T00:20:00Z",
         "category": "entertainment",
-        "summary": "The Punjab and Haryana High Court has prohibited the exhibition of the song \"Madirapan\" from the film Maatrubhumi: May War Rest in Peace. The court found that the song's portrayal of soldiers does not align with the Cinematograph Act of 1952. This decision reflects concerns regarding the representation of military personnel in the film's content.",
+        "summary": "On December 5, 2026, Libras may feel challenged, facing difficulties in various aspects of life, including finances and work. The journey to this point has been arduous, requiring resilience and determination. Despite current feelings of despair or starting anew, the horoscope suggests that these experiences are necessary for growth and transformation, indicating potential for improvement in the future.",
+        "wordCount": 58
+      },
+      {
+        "title": "Pisces Horoscope Today: December 5, 2026",
+        "url": "https://www.vogue.in/content/pisces-horoscope-today-december-5-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e054f07905602c8158cf/16:9/w_1280,c_limit/14-Pisces_16;9.png",
+        "publishedAt": "2026-12-05T00:20:00Z",
+        "category": "entertainment",
+        "summary": "On December 5, 2026, Pisces individuals are encouraged to confront their fears and move forward. The horoscope suggests that persistent patterns in their lives may indicate a need for deeper understanding. It emphasizes the importance of introspection to uncover underlying issues, urging Pisces to break free from self-imposed limitations and embrace change for personal growth.",
         "wordCount": 55
-      },
-      {
-        "title": "Alias Rukmini Box Office Collection Day 1",
-        "url": "https://www.sacnilk.com/quicknews/Alias_Rukmini_2026_Box_Office_Collection_Day_1",
-        "source": "Sacnilk",
-        "image": "https://cdn.sacnilk.com/image/news/1000028895.jpg",
-        "publishedAt": "2026-12-04T11:44:37Z",
-        "category": "entertainment",
-        "summary": "\"Alias Rukmini\" opened on December 4, screening across 1,157 shows. The film's estimated net collection for its first day in India reached ₹1.19 crore. The overall occupancy rate varied throughout the day, with morning occupancy at 14.77%, afternoon at 17.23%, and evening figures pending. The film is categorized as a Telugu 2D release.",
-        "wordCount": 53
       }
     ]
   }
