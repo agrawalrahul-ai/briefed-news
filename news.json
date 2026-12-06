@@ -1,218 +1,208 @@
 {
-  "updatedAt": "2026-12-05T12:31:18.728Z",
+  "updatedAt": "2026-12-06T00:31:15.958Z",
   "categories": {
     "world": [
       {
-        "title": "A US Fish and Wildlife Service crew checking Lake Ontario for invasive species pulled up a bright yellow burbot, a normally drab brown fish, and biologists called the rare colour mutation one in a mil",
-        "url": "https://timesofindia.indiatimes.com/science/wildlife/a-us-fish-and-wildlife-service-crew-checking-lake-ontario-for-invasive-species-pulled-up-a-bright-yellow-burbot-a-normally-drab-brown-fish-and-biologists-called-the-rare-colour-mutation-one-in-a-million/articleshow/136457667.cms",
+        "title": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
+        "url": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136457832,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-05T00:20:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136479589,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T11:55:00Z",
         "category": "world",
-        "summary": "A US Fish and Wildlife Service crew, while checking Lake Ontario for invasive species, discovered a rare bright yellow burbot, a normally brown fish. Biologists noted the unusual color mutation is estimated to occur once in a million instances. The find highlights the ongoing efforts to monitor and manage aquatic ecosystems in the region.",
-        "wordCount": 54
-      },
-      {
-        "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
-        "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/ybp27h/article71779850.ece/alternates/LANDSCAPE_1200/2026-12-04T080412Z_133570863_RC2R0PAVMCHQ_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-        "publishedAt": "2026-12-05T00:03:29Z",
-        "category": "world",
-        "summary": "An F-16 fighter jet crashed over the Strait of Hormuz, according to U.S. President Donald Trump. He confirmed that the pilot is in \"great shape,\" but the cause of the crash remains unclear amid ongoing tensions with Iran. Trump did not specify whether the aircraft was shot down or if another issue led to the incident.",
-        "wordCount": 56
-      },
-      {
-        "title": "Militants attack Barrick Mining's Reko Diq project in Pakistan's Balochistan, take foreign nationals hostage",
-        "url": "https://timesofindia.indiatimes.com/world/pakistan/militants-attack-barrick-minings-reko-diq-project-in-pakistans-balochistan-take-foreign-nationals-hostage/articleshow/136467973.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136468010,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T22:39:00Z",
-        "category": "world",
-        "summary": "Militants linked to the Baloch Liberation Army (BLA) attacked a camp at Barrick Mining's Reko Diq copper-gold project in Balochistan, Pakistan. During the assault, several individuals, including foreign nationals, were taken hostage. The provincial government condemned the attack, emphasizing the need for enhanced security measures in the region to protect foreign investments and personnel.",
-        "wordCount": 54
+        "summary": "MI6 chief claims that over 600,000 Russian troops have died since the start of Moscow's full-scale invasion of Ukraine. This ongoing conflict is significantly impacting Russia's military capabilities and economy. The war continues to escalate, with Ukrainian forces actively engaging Russian troops on the frontline, particularly near Bakhmut in the Donetsk region. Casualties remain high on both sides.",
+        "wordCount": 58
       }
     ],
     "business": [
       {
-        "title": "OpenAI's annualized revenue reportedly hovers at $50B",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "source": "TechCrunch",
-        "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-        "publishedAt": "2026-12-05T00:14:47Z",
+        "title": "Indian Oil clears Rs 16,600 crore investment in green ammonia, refining projects",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-clears-rs-16600-crore-investment-in-green-ammonia-refining-projects/articleshow/136479520.cms?from=mdr",
+        "source": "The Economic Times",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-183266,resizemode-75,msid-136479520/industry/energy/oil-gas/indian-oil-clears-rs-16600-crore-investment-in-green-ammonia-refining-projects.jpg",
+        "publishedAt": "2026-12-05T11:58:55Z",
         "category": "business",
-        "summary": "OpenAI's annualized revenue is approximately $50 billion as of November, according to sources from the Wall Street Journal. This figure has remained largely unchanged over the past two months, indicating that revenue growth did not meet quarterly projections. The company experienced a billing issue with its two new frontier models, although advertising revenue may be showing signs of improvement.",
+        "summary": "Indian Oil Corporation has secured board approval for four major projects, with a total investment of approximately Rs 16,649 crore. These initiatives aim to enhance refining and petrochemical integration, including a significant green ammonia project in Tamil Nadu to support India's green energy goals. The company will also upgrade existing refining processes to reduce import dependence across multiple locations.",
         "wordCount": 59
       },
       {
-        "title": "Amid Intense Hearing, Trump Says Nvidia Could Collapse Without Jensen Huang",
-        "url": "https://www.ndtv.com/world-news/amid-intense-hearing-trump-says-nvidia-could-collapse-without-jensen-huang-12419828",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/e1op40jvt_trump-jensen-huang_625x300_05_December_26.jpeg",
-        "publishedAt": "2026-12-04T21:59:41Z",
+        "title": "Tata dispute must be settled privately at the earliest: FM Sitharaman",
+        "url": "https://www.business-standard.com/india-news/tata-dispute-must-be-settled-privately-at-the-earliest-fm-sitharaman-126120500601_1.html",
+        "source": "Business Standard",
+        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/23/thumb/fitandfill/1200X628/1771863280-4806.jpg",
+        "publishedAt": "2026-12-05T11:52:20Z",
         "category": "business",
-        "summary": "During a congressional hearing, President Donald Trump defended Nvidia CEO Jensen Huang, asserting that the company could \"collapse\" without his leadership. Trump emphasized Huang's importance in maintaining the U.S. lead in artificial intelligence amid bipartisan scrutiny regarding Huang's personal connections to a woman alleged to have ties to Chinese intelligence. Trump's remarks highlighted the strategic significance of Nvidia.",
-        "wordCount": 58
+        "summary": "Finance Minister Nirmala Sitharaman emphasized the importance of the Tata Group resolving its internal disputes privately and swiftly. She expressed concern that a prolonged conflict could negatively impact both the company's reputation and India's image. Sitharaman's comments highlight the significance of maintaining stability within major corporations for the broader economic landscape and public perception of the country.",
+        "wordCount": 57
       },
       {
-        "title": "Nvidia's 'Core Strategic Partner' In Asia Has Chinese State Backing, Military Links: Report",
-        "url": "https://www.news18.com/world/nvidias-core-strategic-partner-in-asia-has-chinese-state-backing-military-links-ws-l-10453591.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/11/7a7e0a62d31b505d180433d0e3cf8f1c_0_1795550051815-1200x675.jpg",
-        "publishedAt": "2026-12-04T19:58:44Z",
+        "title": "LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says Sitharaman | NDTV Exclusive",
+        "url": "https://www.ndtvprofit.com/markets/ltcg-relief-on-cards-lot-of-inputs-have-come-looking-at-all-says-sitharaman-ndtv-exclusive-12421819",
+        "source": "NDTV Profit",
+        "image": "https://c.ndtvimg.com/2026-12/pzp3ewlm5_bb_625x300_05_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-05T11:34:29Z",
         "category": "business",
-        "summary": "Nvidia's key strategic partner in Asia, VSTECS, has ties to the Chinese state and connections to companies on U.S. government blacklists due to alleged links with Beijing's military. The partnership raises concerns about national security, given the potential implications of collaborating with entities associated with the Chinese armed forces. VSTECS's relationships highlight ongoing tensions between the U.S. and China.",
-        "wordCount": 59
+        "summary": "Finance Minister Nirmala Sitharaman indicated that the government is considering various inputs regarding long-term capital gains (LTCG) tax ahead of the Union Budget 2027. Expectations are rising among investors for potential changes to the LTCG tax framework, suggesting that relief may be on the horizon. Sitharaman's comments reflect ongoing discussions about tax policy adjustments.",
+        "wordCount": 54
       }
     ],
     "technology": [
       {
-        "title": "Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994)",
-        "url": "https://screenrant.com/todays-wordle-hints-answer-december-4-2026-puzzle-1994/",
-        "source": "ScreenRant",
-        "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/today-s-wordle-answer-december-4-1994-cover-image.jpg?w=1600&h=900&fit=crop",
-        "publishedAt": "2026-12-04T17:36:46Z",
+        "title": "Rayman Legends Retold Review: A No-Brainer For Platformer Fans",
+        "url": "https://www.etvbharat.com/en/technology/rayman-legends-retold-review-a-no-brainer-for-platformer-fans-enn26120402411",
+        "source": "ETV Bharat",
+        "image": "https://imgs.etvbharat.com/etvbharat/prod-images/05-12-2026/1200-675-28263717-thumbnail-16x9-rayman-legends-retold-review.jpg",
+        "publishedAt": "2026-12-05T11:39:24Z",
         "category": "technology",
-        "summary": "Today's Wordle puzzle, number 1994, presents a familiar word structure that may be intuitive for some players. While the answer might be recognizable to those familiar with common patterns, it can pose a significant challenge for others who struggle to identify the correct letters. The clues provided are minimal, making the puzzle potentially frustrating for less experienced players.",
-        "wordCount": 58
-      },
-      {
-        "title": "Minecraft Deep Freeze Update Release Date Announced",
-        "url": "https://beebom.com/minecraft-deep-freeze-update-release-date-announced/",
-        "source": "Beebom",
-        "image": "https://static.beebom.com/wp-content/uploads/2026/12/Minecraft-Deep-Freeze-Drop-Release.jpg",
-        "publishedAt": "2026-12-04T17:26:22Z",
-        "category": "technology",
-        "summary": "Mojang Studios has announced the release date for the Minecraft Deep Freeze update, version 26.4, set to launch on December 8, 2026. This update will introduce new features including Ice Caves, Frostbite Zombies, and additional building blocks, enhancing the game’s winter-themed experience. Players can look forward to these icy additions just in time for the holiday season.",
+        "summary": "Rayman Legends Retold reimagines the 2013 platformer with enhanced 3D graphics, refined physics, and additional content. The game maintains the charm of the original while offering a fresh experience for both new and returning players. With its improved visuals and gameplay mechanics, it appeals to platformer enthusiasts, making it a recommended title for fans of the genre.",
         "wordCount": 57
       },
       {
-        "title": "Fortnite Out of Time live event: Timings for all regions",
-        "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-out-of-time-live-event-timings-for-all-regions/articleshow/136460963.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136461082,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T17:07:00Z",
+        "title": "Sony opens refurbished console preorders",
+        "url": "https://www.indulgexpress.com/gadgets/2026/Dec/05/playstation-5-shortage-why-refurbished-consoles-are-selling-at-a-premium",
+        "source": "IndulgExpress",
+        "image": "https://cf-images.assettype.com/indulgexpress%2F2026-12-05%2F77p8zhha%2Fpexels-sanketgraphy-33903445.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-05T10:03:27Z",
         "category": "technology",
-        "summary": "Fortnite's Chapter 7 finale, titled \"Out of Time,\" is scheduled for December 5 at 2 PM ET. This live event will feature a unique musical performance and is a one-time-only occurrence. Players across various regions can participate, with specific timings adjusted for local time zones. Details on regional timings will be provided closer to the event date.",
-        "wordCount": 57
+        "summary": "Sony has begun accepting preorders for refurbished PlayStation 5 consoles due to heightened demand from the upcoming release of GTA 6 and ongoing global chip shortages. As supplies dwindle, gamers are eager to secure a console. The announcement includes details on pricing and shipping dates, reflecting the urgency among fans to obtain the popular gaming system.",
+        "wordCount": 56
+      },
+      {
+        "title": "iPhone 18 Pro, MacBook Air M5 get major discounts in Croma’s Everything Apple Sale",
+        "url": "https://indianexpress.com/article/technology/croma-everything-apple-sale-discounts-iphone-18pro-macbook-air-10992841/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2026/12/Croma-Everthing-Apple-Sale.jpg",
+        "publishedAt": "2026-12-05T08:51:51Z",
+        "category": "technology",
+        "summary": "Croma's Everything Apple Sale, running until December 20, features significant discounts on various Apple products, including the iPhone 18 Pro, iPhone 17, MacBook Air M5, iPads, and AirPods. The iPhone 18 Pro (256GB) is priced at Rs 1,05,642 after discounts, which include a coupon worth Rs 3,298 and an exchange bonus of up to Rs 12,000.",
+        "wordCount": 56
       }
     ],
     "sports": [
       {
-        "title": "'God is kind': Dhruv Jurel fulfils father's long-cherished wish, takes parents on first trip abroad",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/god-is-kind-dhruv-jurel-fulfils-fathers-long-cherished-wish-takes-parents-on-first-trip-abroad/articleshow/136460559.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136460998,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-05T00:30:00Z",
+        "title": "Devdutt Padikkal's romantic proposal in New Zealand wins hearts: Who is his partner?",
+        "url": "https://gulfnews.com/sport/cricket/devdutt-padikkals-romantic-proposal-in-new-zealand-wins-hearts-who-is-his-partner-1.500772362",
+        "source": "Gulf News",
+        "image": "https://media.assettype.com/gulfnews%2F2026-12-05%2Fc0g9ilfs%2FDevdutt-Padikkal-shares-romantic-moments-from-his-proposal-set-against-the-picturesque-backdrop-of-New-Zealand?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-05T12:06:49Z",
         "category": "sports",
-        "summary": "India wicketkeeper-batter Dhruv Jurel celebrated his recent tour of New Zealand by fulfilling his father's long-cherished wish. He took his parents on their first trip abroad, expressing gratitude for the opportunity. Jurel's achievement on the field was complemented by this personal milestone, highlighting the significance of family and shared experiences in his life following the tour.",
-        "wordCount": 56
-      },
-      {
-        "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
-        "url": "https://www.cricinfo.com/story/quaid-e-azam-trophy-quaid-e-azam-silver-league-final-abandoned-due-to-lahore-smog-1565689",
-        "source": "Cricinfo",
-        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426000/426064.6.jpg",
-        "publishedAt": "2026-12-04T21:20:46Z",
-        "category": "sports",
-        "summary": "The Quaid-e-Azam Silver League final between Abbottabad and Peshawar Whites was abandoned due to severe smog in Lahore. Only nine overs were played over the first two days, prompting organizers to relocate the match to Islamabad. The decision aims to ensure better playing conditions, as visibility and air quality were significantly compromised in Lahore.",
+        "summary": "Indian cricketer Devdutt Padikkal recently shared photos of his romantic proposal in New Zealand on Instagram, garnering over a million likes and congratulatory messages from fellow cricket stars. The 26-year-old Royal Challengers Bengaluru (RCB) batter's proposal follows his successful Test series in New Zealand, further endearing him to fans and the cricket community alike.",
         "wordCount": 54
       },
       {
-        "title": "Andhra and Baroda reach SMAT 2026 final",
-        "url": "https://www.cricbuzz.com/cricket-news/141162/syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baroda-reach-smat-2026-final-cricbuzzcom",
-        "source": "Cricbuzz",
-        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1140211/shaik-rasheed-made-a-matchwinning-78-in-the-204-run-chase.jpg",
-        "publishedAt": "2026-12-04T19:06:59Z",
+        "title": "Devdutt Padikkal Stuns Fans With Engagement Announcement, Proposal Photos Go Viral",
+        "url": "https://www.news18.com/cricket/devdutt-padikkal-stuns-fans-with-engagement-announcement-proposal-photos-go-viral-10454410.html",
+        "source": "News18",
+        "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-7-2026-12-e71ebaf91b981be32d3fae2451103556-1200x675.jpg",
+        "publishedAt": "2026-12-05T11:40:10Z",
         "category": "sports",
-        "summary": "Andhra defeated Punjab to reach the final of the SMAT 2026, marking their first appearance in a domestic final. Key performances came from Ashwin Hebbar, who scored 66 runs off 28 balls, and Shaik Rasheed, who remained unbeaten with 78 runs off 58 balls. Rasheed hit the winning run, leading Andhra to a significant victory.",
-        "wordCount": 55
+        "summary": "Indian cricketer Devdutt Padikkal announced his engagement to his girlfriend on December 5, sharing photos of his proposal on social media. The announcement quickly gained attention, with fans expressing their excitement and congratulating the couple. The romantic proposal showcased a personal moment in Padikkal's life, highlighting his relationship and marking a significant milestone for the athlete.",
+        "wordCount": 56
+      },
+      {
+        "title": "Devdutt Padikkal Announces Engagement To Girlfriend In Viral Post; KL Rahul, Arshdeep Singh React",
+        "url": "https://sports.ndtv.com/cricket/devdutt-padikkal-announces-engagement-to-girlfriend-stunning-proposal-photos-viral-12421774",
+        "source": "NDTV Sports",
+        "image": "https://c.ndtvimg.com/2026-12/beu9fxnc5_devdutt-padikkal_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-05T11:29:53Z",
+        "category": "sports",
+        "summary": "Devdutt Padikkal, an Indian cricketer, announced his engagement to his girlfriend via an Instagram post on Saturday. This announcement follows the recent marriage of fellow cricketer Rinku Singh. The news garnered reactions from other players, including KL Rahul and Arshdeep Singh. The engagement adds to the celebratory atmosphere within the Indian cricket community.",
+        "wordCount": 53
       }
     ],
     "health": [
       {
-        "title": "Lung cancer is not just a smoker's disease: Why a cough that refuses to go away deserves a proper look, even when pollution seems like the easy excuse",
-        "url": "https://timesofindia.indiatimes.com/health/lung-cancer-is-not-just-a-smokers-disease-why-a-cough-that-refuses-to-go-away-deserves-a-proper-look-even-when-pollution-seems-like-the-easy-excuse/articleshow/136462294.cms",
+        "title": "The weekend winter workout trap: Why suddenly exercising after days of inactivity can stress your heart",
+        "url": "https://timesofindia.indiatimes.com/etimes/wellness/the-weekend-winter-workout-trap-why-suddenly-exercising-after-days-of-inactivity-can-stress-your-heart/articleshow/136473436.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136462386,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T23:30:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136473502,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T11:30:00Z",
         "category": "health",
-        "summary": "Lung cancer affects many who have never smoked, with Indian doctors noting that about 40% of patients are non-smokers, often women in midlife. Symptoms like a persistent cough, unexplained weight loss, or blood in sputum are frequently misattributed to pollution, weather changes, or tuberculosis. Awareness is crucial for early detection and proper diagnosis of this disease.",
-        "wordCount": 56
+        "summary": "Sudden weekend workouts after a week of inactivity can strain the heart, according to health experts. Many individuals engage in intense physical activities to counteract a sedentary lifestyle, particularly during winter. This abrupt shift can lead to cardiovascular stress, increasing the risk of heart-related issues. Gradual exercise increases are recommended to mitigate potential health risks associated with sudden exertion.",
+        "wordCount": 59
       },
       {
-        "title": "FDA official met Indian firm on single vaccines amid MMR split push",
-        "url": "https://mlq.ai/news/fda-official-met-indian-firm-on-single-vaccines-amid-mmr-split-push/",
-        "source": "MLQ.ai",
-        "image": "https://mlq.ai/media/news_images/fda-official-met-indian-firm-on-single-vaccines-amid-mmr-split-push.jpg",
-        "publishedAt": "2026-12-04T21:38:49Z",
+        "title": "Chennai cardiologist highlights diagnosis gap in age-related aortic valve disease",
+        "url": "https://www.nyoooz.com/chennai/cardiologist-highlights-delayed-diagnosis-of-age-related-2026-12-05",
+        "source": "NYOOOZ",
+        "image": "https://www.nyoooz.com/api/og?kind=story&city=chennai&lang=en&id=cardiologist-highlights-delayed-diagnosis-of-age-related-2026-12-05",
+        "publishedAt": "2026-12-05T10:49:23Z",
         "category": "health",
-        "summary": "The FDA's top vaccine regulator met with India's Biological E on November 18 to discuss single-disease vaccines, as reported by Politico. The Trump administration is exploring options to obtain or produce separate vaccines, according to former officials. Neither the Department of Health and Human Services nor Biological E provided comments on the discussions regarding the vaccine strategy.",
-        "wordCount": 57
-      },
-      {
-        "title": "A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the risk of heart attacks and strokes later in life, with South Asian women facing the greatest dange",
-        "url": "https://timesofindia.indiatimes.com/science/discovery/a-study-of-nearly-3-7-million-women-found-that-high-blood-pressure-during-pregnancy-nearly-doubles-the-risk-of-heart-attacks-and-strokes-later-in-life-with-south-asian-women-facing-the-greatest-danger/articleshow/136421168.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136421595,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T20:15:00Z",
-        "category": "health",
-        "summary": "A study involving nearly 3.7 million women indicates that high blood pressure during pregnancy nearly doubles the risk of heart attacks and strokes later in life. South Asian women are identified as facing the highest risk. The findings highlight the importance of monitoring maternal health during pregnancy to mitigate long-term health consequences for both mothers and their children.",
+        "summary": "At a Chennai briefing, cardiologist G. Sengottuvelu emphasized a significant diagnosis gap in age-related aortic valve disease, noting that only about 1% of the projected burden of aortic stenosis is managed through annual treatment procedures. Despite an increase in reported treatment procedures, the briefing underscored the ongoing challenges in effectively addressing this cardiovascular condition among the elderly population.",
         "wordCount": 58
+      },
+      {
+        "title": "Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean",
+        "url": "https://www.news18.com/lifestyle/health-and-fitness/winter-is-here-and-so-is-air-pollution-6-essentials-to-protect-your-lungs-keep-home-air-clean-m-amz-ws-e-10454228.html",
+        "source": "News18",
+        "image": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-f47bebda1813f61c3c6cc80d48707c07-1200x675.jpg",
+        "publishedAt": "2026-12-05T10:10:35Z",
+        "category": "health",
+        "summary": "Winter in India brings cooler temperatures and increased air pollution, leading to health issues like breathing difficulties and aggravated allergies. To combat these effects, individuals are advised to use six essentials: N95 masks, air purifiers, and air quality monitors. These tools can help protect lung health and maintain cleaner indoor air during the season.",
+        "wordCount": 54
       }
     ],
     "science": [
       {
-        "title": "Scientists identify a new egg-eating snake species in Ethiopia's Harenna Forest, with a white throat, blue skin beneath its scales and a silent defence mechanism",
-        "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-identify-a-new-egg-eating-snake-species-in-ethiopias-harenna-forest-with-a-white-throat-blue-skin-beneath-its-scales-and-a-silent-defence-mechanism/articleshow/136295408.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136295722,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T19:30:00Z",
+        "title": "Scientists Create a Giant Atom to Control Light",
+        "url": "https://www.techexplorist.com/giant-atom-controls-light/121912/",
+        "source": "Tech Explorist",
+        "image": "https://www.techexplorist.com/wp-content/uploads/2026/12/False-colored-optical-image-.webp",
+        "publishedAt": "2026-12-05T11:44:23Z",
         "category": "science",
-        "summary": "Scientists have discovered a new species of egg-eating snake in Ethiopia's Harenna Forest. This small black snake features a distinctive white throat and blue skin visible beneath its scales. Its silent defense mechanism sets it apart from other species. The discovery highlights the biodiversity of the region and emphasizes the importance of conservation efforts in southern Ethiopia's forests.",
+        "summary": "Researchers at EPFL have transformed a superconducting qubit into a \"giant atom,\" enabling enhanced control over individual photons and light-matter interactions. This breakthrough, published in Nature Physics, represents a significant advancement in quantum device technology. The findings could pave the way for improved quantum communication and computation, highlighting the potential for innovative applications in the field of quantum physics.",
+        "wordCount": 59
+      },
+      {
+        "title": "Associations for impulsivity and binge scrolling with problematic internet and social media use in Turkish adults",
+        "url": "https://www.nature.com/articles/s41598-026-82622-3?error=cookies_not_supported&code=45924d57-965b-4082-ae1a-59d7f5b0d7c3",
+        "source": "Nature",
+        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+        "publishedAt": "2026-12-05T11:38:03Z",
+        "category": "science",
+        "summary": "A study of 251 Turkish adults explored links between impulsivity, binge scrolling (BS), problematic Internet use (PIU), and problematic social media use (PSMU). Results indicated that impulsivity positively correlated with BS, which in turn correlated with both PIU and PSMU. The findings suggest partial mediation, but do not confirm causation. High correlation between PIU and PSMU was noted.",
         "wordCount": 58
       },
       {
-        "title": "Researchers measured 87 human fossil skulls spanning two million years and tested six evolution models, and found our big brains and flat faces may owe more to chance and long pauses than to steady se",
-        "url": "https://timesofindia.indiatimes.com/science/archaeology/researchers-measured-87-human-fossil-skulls-spanning-two-million-years-and-tested-six-evolution-models-and-found-our-big-brains-and-flat-faces-may-owe-more-to-chance-and-long-pauses-than-to-steady-selection/articleshow/136414577.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136414795,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-04T19:30:00Z",
+        "title": "Milky Way's Gravity May Create Hot Jupiters",
+        "url": "https://www.techexplorist.com/galaxy-gravity-secretly-turning-giant-planets-scorching-hot-jupiters/121905/",
+        "source": "Tech Explorist",
+        "image": "https://www.techexplorist.com/wp-content/uploads/2026/12/three-body-system.webp",
+        "publishedAt": "2026-12-05T10:27:39Z",
         "category": "science",
-        "summary": "Researchers analyzed 87 human fossil skulls over two million years and tested six evolutionary models. They concluded that the development of larger brains and flatter faces in humans may be attributed more to random chance and extended periods of stability rather than a continuous process of gradual improvement. This challenges traditional views of human evolutionary progression.",
+        "summary": "A new study in Nature Astronomy suggests that the Milky Way's gravitational influence may account for up to 40% of hot Jupiters, giant planets that orbit very close to their stars. This research offers a fresh perspective on the formation of these planets, addressing a significant mystery in planetary science regarding their unusual orbits and origins.",
         "wordCount": 56
       }
     ],
     "entertainment": [
       {
-        "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-        "url": "https://in.ign.com/grand-theft-auto-vi/278636/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-        "source": "IGN India",
-        "image": "https://sm.ign.com/t/ign_in/news/b/brians-voi/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta_w1x3.1200.jpg",
-        "publishedAt": "2026-12-05T00:22:44Z",
+        "title": "Actor Rajashree, who portrayed village woman in Bharathiraja’s Karuthamma movie, dies in Chennai",
+        "url": "https://timesofindia.indiatimes.com/city/chennai/actor-rajashree-who-portrayed-village-woman-in-bharathirajas-karuthamma-movie-dies-in-chennai/articleshow/136479519.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136479537,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T11:55:00Z",
         "category": "entertainment",
-        "summary": "Emmy-award winning actor Stephen Root, recognized for voicing Brian Heder in GTA 6, has recorded an impressive 15,000 lines of dialogue for the game. This extensive work contributes to the immersive experience in Rockstar's highly anticipated title. Players will enjoy a mix of main story content and additional freedom within the game’s expansive world, enhancing gameplay variety.",
+        "summary": "Actor Rajashree, known for her role as a village woman in Bharathiraja’s 1994 film Karuthamma, passed away in Chennai due to health issues. She died in a private hospital on Saturday at the age of 49. Rajashree was part of a significant generation of actresses in the Tamil film industry, leaving behind a notable legacy in cinema.",
         "wordCount": 57
       },
       {
-        "title": "Libra Horoscope Today: December 5, 2026",
-        "url": "https://www.vogue.in/content/libra-horoscope-today-december-5-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e04d23f3d66ec7d06816/16:9/w_1280,c_limit/8-Libra_16;9.png",
-        "publishedAt": "2026-12-05T00:20:00Z",
+        "title": "'Dhurandhar', 'Dhurandhar The Revenge' to re-release in theatres in Mar",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/05/dhurandhar-dhurandhar-the-revenge-to-rerelease-in-theatres-in-mar/12c27c7891c5c000aa1bf5a3dcb78ba4",
+        "source": "Rediff.com",
+        "image": "https://im.rediff.com/movies/2025/dec/05dhurandhar1.jpg",
+        "publishedAt": "2026-12-05T11:52:12Z",
         "category": "entertainment",
-        "summary": "On December 5, 2026, Libras may feel challenged, facing difficulties in various aspects of life, including finances and work. The journey to this point has been arduous, requiring resilience and determination. Despite current feelings of despair or starting anew, the horoscope suggests that these experiences are necessary for growth and transformation, indicating potential for improvement in the future.",
+        "summary": "The Dhurandhar film franchise will re-release its movies, including the original Dhurandhar, on March 19, 2027. The first film premiered in December 2025 and became the highest-grossing film of that year. The re-release aims to attract audiences and celebrate the franchise's success. Further details regarding screenings and promotional activities are expected to be announced closer to the date.",
         "wordCount": 58
       },
       {
-        "title": "Pisces Horoscope Today: December 5, 2026",
-        "url": "https://www.vogue.in/content/pisces-horoscope-today-december-5-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e054f07905602c8158cf/16:9/w_1280,c_limit/14-Pisces_16;9.png",
-        "publishedAt": "2026-12-05T00:20:00Z",
+        "title": "Kerala lottery Karunya KR- 778 result today 05/12/2026: ₹1 cr first prize for KD 465734",
+        "url": "https://www.onmanorama.com/news/kerala/2026/12/05/karunya-kr-778-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
+        "source": "Onmanorama",
+        "image": "https://img.onmanorama.com/content/dam/mm/en/archive/kerala/top-news/images/2025/9/13/lottery-sale-c.jpg",
+        "publishedAt": "2026-12-05T11:30:00Z",
         "category": "entertainment",
-        "summary": "On December 5, 2026, Pisces individuals are encouraged to confront their fears and move forward. The horoscope suggests that persistent patterns in their lives may indicate a need for deeper understanding. It emphasizes the importance of introspection to uncover underlying issues, urging Pisces to break free from self-imposed limitations and embrace change for personal growth.",
-        "wordCount": 55
+        "summary": "The Kerala State Lottery Department announced the Karunya KR-778 lottery results on 05/12/2026. The draw took place at Gorky Bhavan in Thiruvananthapuram at 3 pm. The first prize winner, holding ticket number KD 465734, will receive ₹1 crore, subject to a 30% deduction. Additional prizes and details were also revealed during the announcement.",
+        "wordCount": 53
       }
     ]
   }
