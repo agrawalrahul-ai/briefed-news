@@ -1,208 +1,228 @@
 {
-  "updatedAt": "2026-12-06T00:31:15.958Z",
+  "updatedAt": "2026-12-06T12:31:20.358Z",
   "categories": {
     "world": [
       {
-        "title": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
-        "url": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
+        "title": "'Courageous': Eisenkot welcomes six Bennett party defectors as Yashar matches Netanyahu's Likud with 27 Knesset seats",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/courageous-eisenkot-welcomes-six-bennett-party-defectors-as-yashar-matches-netanyahus-likud-with-27-knesset-seats/articleshow/136491549.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136479589,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-05T11:55:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136491579,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-06T00:15:00Z",
         "category": "world",
-        "summary": "MI6 chief claims that over 600,000 Russian troops have died since the start of Moscow's full-scale invasion of Ukraine. This ongoing conflict is significantly impacting Russia's military capabilities and economy. The war continues to escalate, with Ukrainian forces actively engaging Russian troops on the frontline, particularly near Bakhmut in the Donetsk region. Casualties remain high on both sides.",
-        "wordCount": 58
+        "summary": "Israeli opposition leader Gadi Eisenkot has welcomed six lawmakers who defected from Naftali Bennett's B’Yachad party into his centrist Yashar faction. This move strengthens Yashar's position, matching Netanyahu's Likud party with 27 Knesset seats. Eisenkot praised the defectors for their courage, indicating a significant shift in the political landscape as alliances continue to evolve in Israel.",
+        "wordCount": 56
+      },
+      {
+        "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+        "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-05T22:18:40Z",
+        "category": "world",
+        "summary": "At least 82 US aircraft, primarily drones, have been lost or damaged since the US-Israel war on Iran began in February. This total includes an F-16 fighter jet that crashed near the Strait of Hormuz on Friday. The pilot was rescued following the incident. Officials continue to assess the impact of the ongoing conflict on military assets.",
+        "wordCount": 57
+      },
+      {
+        "title": "Iran claims five oil tankers explode, catch fire in Strait of Hormuz during crude transfers",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136490300,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T22:05:00Z",
+        "category": "world",
+        "summary": "Iran has reported that five oil tankers exploded and caught fire in the eastern Strait of Hormuz while conducting ship-to-ship crude oil transfers. The incidents occurred amid ongoing tensions in the region. Details regarding the cause of the explosions and the extent of damage or casualties remain unclear. Authorities are investigating the situation further.",
+        "wordCount": 54
       }
     ],
     "business": [
       {
-        "title": "Indian Oil clears Rs 16,600 crore investment in green ammonia, refining projects",
-        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-clears-rs-16600-crore-investment-in-green-ammonia-refining-projects/articleshow/136479520.cms?from=mdr",
-        "source": "The Economic Times",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-183266,resizemode-75,msid-136479520/industry/energy/oil-gas/indian-oil-clears-rs-16600-crore-investment-in-green-ammonia-refining-projects.jpg",
-        "publishedAt": "2026-12-05T11:58:55Z",
+        "title": "‘Talking to UK chancellor to fix Scotch issue’: Sitharaman",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/talking-to-uk-chancellor-to-fix-scotch-issue-sitharaman/articleshow/136489304.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136489320,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T21:24:00Z",
         "category": "business",
-        "summary": "Indian Oil Corporation has secured board approval for four major projects, with a total investment of approximately Rs 16,649 crore. These initiatives aim to enhance refining and petrochemical integration, including a significant green ammonia project in Tamil Nadu to support India's green energy goals. The company will also upgrade existing refining processes to reduce import dependence across multiple locations.",
+        "summary": "FM Nirmala Sitharaman announced discussions with UK Chancellor John Healey regarding tariffs on bulk Scotch whisky as part of ongoing bilateral trade negotiations. The talks aim to address and resolve the tariff issue, which is considered beneficial for both nations. Sitharaman emphasized the importance of finding a solution that aligns with the interests of both India and the UK.",
         "wordCount": 59
       },
       {
-        "title": "Tata dispute must be settled privately at the earliest: FM Sitharaman",
-        "url": "https://www.business-standard.com/india-news/tata-dispute-must-be-settled-privately-at-the-earliest-fm-sitharaman-126120500601_1.html",
-        "source": "Business Standard",
-        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/23/thumb/fitandfill/1200X628/1771863280-4806.jpg",
-        "publishedAt": "2026-12-05T11:52:20Z",
+        "title": "Parsi elders, business leaders should help resolve Tata dispute: FM Nirmala Sitharaman",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/parsi-elders-business-leaders-should-help-resolve-tata-dispute-fm-nirmala-sitharaman/articleshow/136489245.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136489270,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T21:01:00Z",
         "category": "business",
-        "summary": "Finance Minister Nirmala Sitharaman emphasized the importance of the Tata Group resolving its internal disputes privately and swiftly. She expressed concern that a prolonged conflict could negatively impact both the company's reputation and India's image. Sitharaman's comments highlight the significance of maintaining stability within major corporations for the broader economic landscape and public perception of the country.",
-        "wordCount": 57
+        "summary": "Finance Minister Nirmala Sitharaman emphasized the need for an amicable resolution to the Tata group dispute to protect the brand's integrity. She urged Parsi elders and business leaders to play a role in facilitating this resolution. Sitharaman's comments highlight the importance of maintaining the Tata group's reputation amid ongoing conflicts within the organization.",
+        "wordCount": 53
       },
       {
-        "title": "LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says Sitharaman | NDTV Exclusive",
-        "url": "https://www.ndtvprofit.com/markets/ltcg-relief-on-cards-lot-of-inputs-have-come-looking-at-all-says-sitharaman-ndtv-exclusive-12421819",
-        "source": "NDTV Profit",
-        "image": "https://c.ndtvimg.com/2026-12/pzp3ewlm5_bb_625x300_05_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-05T11:34:29Z",
+        "title": "Nvidia cofounder Curtis Priem sold shares now worth up to $450 bn",
+        "url": "https://beinsure.com/news/nvidia-cofounder-curtis-priem-sold-shares-worth-450-bn/",
+        "source": "Beinsure",
+        "image": "https://beinsure.com/wp-content/uploads/2026/12/18-2.jpg",
+        "publishedAt": "2026-12-05T19:26:08Z",
         "category": "business",
-        "summary": "Finance Minister Nirmala Sitharaman indicated that the government is considering various inputs regarding long-term capital gains (LTCG) tax ahead of the Union Budget 2027. Expectations are rising among investors for potential changes to the LTCG tax framework, suggesting that relief may be on the horizon. Sitharaman's comments reflect ongoing discussions about tax policy adjustments.",
-        "wordCount": 54
+        "summary": "Nvidia cofounder Curtis Priem sold or donated his entire stake in the company by 2006. His original 12.8% ownership could now be valued between $218 billion and $450 billion, depending on market assumptions. This occurred prior to the significant growth of Nvidia, which has become one of the world’s most valuable businesses due to the AI boom.",
+        "wordCount": 57
       }
     ],
     "technology": [
       {
-        "title": "Rayman Legends Retold Review: A No-Brainer For Platformer Fans",
-        "url": "https://www.etvbharat.com/en/technology/rayman-legends-retold-review-a-no-brainer-for-platformer-fans-enn26120402411",
-        "source": "ETV Bharat",
-        "image": "https://imgs.etvbharat.com/etvbharat/prod-images/05-12-2026/1200-675-28263717-thumbnail-16x9-rayman-legends-retold-review.jpg",
-        "publishedAt": "2026-12-05T11:39:24Z",
+        "title": "class AI coprocessor pushes a phone to its thermal limit in 86 seconds in a simulation",
+        "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-Firewheel-AI-coprocessor-brings-its-own-HBM-class-memory-to-phones.1469164.0.html",
+        "source": "Notebookcheck",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/cpn3050_hero.png",
+        "publishedAt": "2026-12-05T18:15:00Z",
         "category": "technology",
-        "summary": "Rayman Legends Retold reimagines the 2013 platformer with enhanced 3D graphics, refined physics, and additional content. The game maintains the charm of the original while offering a fresh experience for both new and returning players. With its improved visuals and gameplay mechanics, it appeals to platformer enthusiasts, making it a recommended title for fans of the genre.",
+        "summary": "Qualcomm's CPN3050, an AI coprocessor combining Hexagon AI hardware with custom DRAM, has been shown in simulations to push a phone to its thermal limit in under 90 seconds. This marks a significant advancement for Snapdragon phones, as it introduces an AI chip with high-bandwidth memory, potentially enhancing performance but raising concerns about overheating.",
+        "wordCount": 54
+      },
+      {
+        "title": "Fortnite Infinite Season 1: Release timings and maintenance details for all regions",
+        "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-infinite-season-1-release-timings-and-maintenance-details-for-all-regions/articleshow/136487418.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136487489,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T18:08:00Z",
+        "category": "technology",
+        "summary": "Fortnite Infinite Season 1 launches on December 5, 2026, marking the end of nine years of numbered chapters. Players will experience a new era in the game, but will face temporary unavailability due to maintenance. Specific release timings and maintenance details for various regions have been provided, ensuring players are informed about when they can access the new content.",
+        "wordCount": 59
+      },
+      {
+        "title": "iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far",
+        "url": "https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html",
+        "source": "Livemint",
+        "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/iPhone_18_Price_Rumors_and_Features_1796487726019_knAw_1796487726176_qlVn_4aa185f8-0a17-43c8-bfe9-69629b25311a_NZUa.png",
+        "publishedAt": "2026-12-05T16:35:35Z",
+        "category": "technology",
+        "summary": "Apple's iPhone 18 is anticipated to launch in India in early 2027, with a starting price near ₹1 lakh. Leaks indicate it will feature a new A20 chip, improved battery efficiency, upgraded cameras, and increased RAM. The significant price point raises questions about whether these enhancements will justify the cost for potential buyers in the Indian market.",
         "wordCount": 57
-      },
-      {
-        "title": "Sony opens refurbished console preorders",
-        "url": "https://www.indulgexpress.com/gadgets/2026/Dec/05/playstation-5-shortage-why-refurbished-consoles-are-selling-at-a-premium",
-        "source": "IndulgExpress",
-        "image": "https://cf-images.assettype.com/indulgexpress%2F2026-12-05%2F77p8zhha%2Fpexels-sanketgraphy-33903445.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-05T10:03:27Z",
-        "category": "technology",
-        "summary": "Sony has begun accepting preorders for refurbished PlayStation 5 consoles due to heightened demand from the upcoming release of GTA 6 and ongoing global chip shortages. As supplies dwindle, gamers are eager to secure a console. The announcement includes details on pricing and shipping dates, reflecting the urgency among fans to obtain the popular gaming system.",
-        "wordCount": 56
-      },
-      {
-        "title": "iPhone 18 Pro, MacBook Air M5 get major discounts in Croma’s Everything Apple Sale",
-        "url": "https://indianexpress.com/article/technology/croma-everything-apple-sale-discounts-iphone-18pro-macbook-air-10992841/",
-        "source": "The Indian Express",
-        "image": "https://images.indianexpress.com/2026/12/Croma-Everthing-Apple-Sale.jpg",
-        "publishedAt": "2026-12-05T08:51:51Z",
-        "category": "technology",
-        "summary": "Croma's Everything Apple Sale, running until December 20, features significant discounts on various Apple products, including the iPhone 18 Pro, iPhone 17, MacBook Air M5, iPads, and AirPods. The iPhone 18 Pro (256GB) is priced at Rs 1,05,642 after discounts, which include a coupon worth Rs 3,298 and an exchange bonus of up to Rs 12,000.",
-        "wordCount": 56
       }
     ],
     "sports": [
       {
-        "title": "Devdutt Padikkal's romantic proposal in New Zealand wins hearts: Who is his partner?",
-        "url": "https://gulfnews.com/sport/cricket/devdutt-padikkals-romantic-proposal-in-new-zealand-wins-hearts-who-is-his-partner-1.500772362",
-        "source": "Gulf News",
-        "image": "https://media.assettype.com/gulfnews%2F2026-12-05%2Fc0g9ilfs%2FDevdutt-Padikkal-shares-romantic-moments-from-his-proposal-set-against-the-picturesque-backdrop-of-New-Zealand?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-05T12:06:49Z",
+        "title": "Key talking points from Saturday's matches",
+        "url": "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches",
+        "source": "Premier League",
+        "image": "https://resources.premierleague.pulselive.com/premierleague/photo/2026/12/05/0e319b1c-1cdb-41bd-807a-c2f3628c6100/WWL-saturday-mw14.png",
+        "publishedAt": "2026-12-05T23:43:36Z",
         "category": "sports",
-        "summary": "Indian cricketer Devdutt Padikkal recently shared photos of his romantic proposal in New Zealand on Instagram, garnering over a million likes and congratulatory messages from fellow cricket stars. The 26-year-old Royal Challengers Bengaluru (RCB) batter's proposal follows his successful Test series in New Zealand, further endearing him to fans and the cricket community alike.",
+        "summary": "Chelsea and Manchester United secured significant victories in Saturday's matches, showcasing their strong performances. Brentford repeated a late equalizer against a top team, reflecting their resilience. The day's highlights included tactical insights and key moments that shaped the outcomes. Overall, the matches provided crucial lessons for teams as they navigate the Premier League season.",
         "wordCount": 54
       },
       {
-        "title": "Devdutt Padikkal Stuns Fans With Engagement Announcement, Proposal Photos Go Viral",
-        "url": "https://www.news18.com/cricket/devdutt-padikkal-stuns-fans-with-engagement-announcement-proposal-photos-go-viral-10454410.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-7-2026-12-e71ebaf91b981be32d3fae2451103556-1200x675.jpg",
-        "publishedAt": "2026-12-05T11:40:10Z",
+        "title": "EXCLUSIVE | 'I haven't achieved anything yet': Gulveer Singh targets 1500m and 5000m at LA Olympics",
+        "url": "https://timesofindia.indiatimes.com/sports/toisa/exclusive-i-havent-achieved-anything-yet-gulveer-singh-targets-1500m-and-5000m-at-la-olympics/articleshow/136489137.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136489173,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T20:12:00Z",
         "category": "sports",
-        "summary": "Indian cricketer Devdutt Padikkal announced his engagement to his girlfriend on December 5, sharing photos of his proposal on social media. The announcement quickly gained attention, with fans expressing their excitement and congratulating the couple. The romantic proposal showcased a personal moment in Padikkal's life, highlighting his relationship and marking a significant milestone for the athlete.",
+        "summary": "Gulveer Singh, an accomplished Indian distance runner, aims to compete in the 1500m and 5000m events at the LA Olympics. Despite winning five medals at the Commonwealth and Asian Games, and achieving a sub-four-minute mile and a sub-one-hour half marathon, Singh believes he has not yet reached his full potential. He remains focused on future goals.",
         "wordCount": 56
       },
       {
-        "title": "Devdutt Padikkal Announces Engagement To Girlfriend In Viral Post; KL Rahul, Arshdeep Singh React",
-        "url": "https://sports.ndtv.com/cricket/devdutt-padikkal-announces-engagement-to-girlfriend-stunning-proposal-photos-viral-12421774",
-        "source": "NDTV Sports",
-        "image": "https://c.ndtvimg.com/2026-12/beu9fxnc5_devdutt-padikkal_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-05T11:29:53Z",
+        "title": "Bayern Munich News: The aftermath of FC Bayern’s 1-0 win over Paderborn",
+        "url": "https://www.bavarianfootballworks.com/transfer-rumors/289412/bayern-munich-paderborn-lewandowski-manchester-united-rashford-ac-milan-premier-league-leverkusen-koln",
+        "source": "Bavarian Football Works",
+        "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/12/gettyimages-2307625441.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "publishedAt": "2026-12-05T19:07:00Z",
         "category": "sports",
-        "summary": "Devdutt Padikkal, an Indian cricketer, announced his engagement to his girlfriend via an Instagram post on Saturday. This announcement follows the recent marriage of fellow cricketer Rinku Singh. The news garnered reactions from other players, including KL Rahul and Arshdeep Singh. The engagement adds to the celebratory atmosphere within the Indian cricket community.",
-        "wordCount": 53
+        "summary": "Bayern Munich secured a 1-0 victory against Paderborn despite fielding a tired and injured squad. The team had to rely on their third-choice goalkeeper due to injuries within the roster. The match presented potential for an upset, but Bayern managed to maintain control and secure the win, continuing their campaign in the Bundesliga amidst challenging circumstances.",
+        "wordCount": 56
       }
     ],
     "health": [
       {
-        "title": "The weekend winter workout trap: Why suddenly exercising after days of inactivity can stress your heart",
-        "url": "https://timesofindia.indiatimes.com/etimes/wellness/the-weekend-winter-workout-trap-why-suddenly-exercising-after-days-of-inactivity-can-stress-your-heart/articleshow/136473436.cms",
+        "title": "Is Lymphatic Drainage the Ultimate Weight Loss Secret? What You Need to Know!",
+        "url": "https://bangaloremirror.indiatimes.com/bangalore/others/chasing-a-sculpted-look-but-is-the-price-right/articleshow/136488717.cms",
+        "source": "Bangalore Mirror",
+        "image": "https://static.toiimg.com/photo/imgsize-2386099,msid-136488748/136488748.jpg",
+        "publishedAt": "2026-12-06T00:30:00Z",
+        "category": "health",
+        "summary": "Lymphatic drainage is gaining popularity as a weight loss method, largely due to celebrity endorsements and social media. Experts indicate that while it can assist in managing fluid retention for some patients, the cosmetic benefits are typically short-lived. The procedure's effectiveness and safety as a beauty treatment remain topics of discussion among medical professionals.",
+        "wordCount": 54
+      },
+      {
+        "title": "Up all night, every night: Could years of working the night shift quietly affect prostate health? Here's what doctors and studies actually say today",
+        "url": "https://timesofindia.indiatimes.com/health/up-all-night-every-night-could-years-of-working-the-night-shift-quietly-affect-prostate-health-heres-what-doctors-and-studies-actually-say-today/articleshow/136484264.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136473502,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-05T11:30:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136485616,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-05T23:30:00Z",
         "category": "health",
-        "summary": "Sudden weekend workouts after a week of inactivity can strain the heart, according to health experts. Many individuals engage in intense physical activities to counteract a sedentary lifestyle, particularly during winter. This abrupt shift can lead to cardiovascular stress, increasing the risk of heart-related issues. Gradual exercise increases are recommended to mitigate potential health risks associated with sudden exertion.",
-        "wordCount": 59
+        "summary": "Night shifts may disrupt the body clock and have been linked to a slightly increased risk of prostate cancer, particularly with rotating schedules. However, some studies show no significant correlation, and experts emphasize that there is no definitive proof of causation. Maintaining healthy habits and monitoring urinary symptoms are recommended for those working night hours.",
+        "wordCount": 55
       },
       {
-        "title": "Chennai cardiologist highlights diagnosis gap in age-related aortic valve disease",
-        "url": "https://www.nyoooz.com/chennai/cardiologist-highlights-delayed-diagnosis-of-age-related-2026-12-05",
-        "source": "NYOOOZ",
-        "image": "https://www.nyoooz.com/api/og?kind=story&city=chennai&lang=en&id=cardiologist-highlights-delayed-diagnosis-of-age-related-2026-12-05",
-        "publishedAt": "2026-12-05T10:49:23Z",
+        "title": "COVID-19 Cases Rise as PJ.2.1 Variant Spreads in Canada",
+        "url": "https://cwibc.co.id/en/covid-cases-pj21-variant-canada",
+        "source": "cwibc.co.id",
+        "image": "https://cdn.cwibc.co.id/media/images/2026/12/n5oZZoPQ70.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+        "publishedAt": "2026-12-05T19:01:00Z",
         "category": "health",
-        "summary": "At a Chennai briefing, cardiologist G. Sengottuvelu emphasized a significant diagnosis gap in age-related aortic valve disease, noting that only about 1% of the projected burden of aortic stenosis is managed through annual treatment procedures. Despite an increase in reported treatment procedures, the briefing underscored the ongoing challenges in effectively addressing this cardiovascular condition among the elderly population.",
-        "wordCount": 58
-      },
-      {
-        "title": "Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean",
-        "url": "https://www.news18.com/lifestyle/health-and-fitness/winter-is-here-and-so-is-air-pollution-6-essentials-to-protect-your-lungs-keep-home-air-clean-m-amz-ws-e-10454228.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-f47bebda1813f61c3c6cc80d48707c07-1200x675.jpg",
-        "publishedAt": "2026-12-05T10:10:35Z",
-        "category": "health",
-        "summary": "Winter in India brings cooler temperatures and increased air pollution, leading to health issues like breathing difficulties and aggravated allergies. To combat these effects, individuals are advised to use six essentials: N95 masks, air purifiers, and air quality monitors. These tools can help protect lung health and maintain cleaner indoor air during the season.",
+        "summary": "Canada reported over 3,000 COVID-19 cases in the week of November 22, attributed to the spread of the PJ.2.1 variant. This increase in infections is noted in national surveillance data, highlighting the variant's impact across Canada and the United States. The figures were released on December 4, indicating a concerning trend in COVID-19 cases.",
         "wordCount": 54
       }
     ],
     "science": [
       {
-        "title": "Scientists Create a Giant Atom to Control Light",
-        "url": "https://www.techexplorist.com/giant-atom-controls-light/121912/",
-        "source": "Tech Explorist",
-        "image": "https://www.techexplorist.com/wp-content/uploads/2026/12/False-colored-optical-image-.webp",
-        "publishedAt": "2026-12-05T11:44:23Z",
+        "title": "Dark energy alternative: New multi-tier Newtonian gravity model eases the Hubble tension across 33 measurements, but the unreviewed study still leans on standard cosmology",
+        "url": "https://timesofindia.indiatimes.com/science/space/dark-energy-alternative-new-multi-tier-newtonian-gravity-model-eases-the-hubble-tension-across-33-measurements-but-the-unreviewed-study-still-leans-on-standard-cosmology/articleshow/136473325.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136473431,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-06T00:20:00Z",
         "category": "science",
-        "summary": "Researchers at EPFL have transformed a superconducting qubit into a \"giant atom,\" enabling enhanced control over individual photons and light-matter interactions. This breakthrough, published in Nature Physics, represents a significant advancement in quantum device technology. The findings could pave the way for improved quantum communication and computation, highlighting the potential for innovative applications in the field of quantum physics.",
+        "summary": "A new multi-tier Newtonian gravity model proposes an alternative to dark energy, addressing the Hubble tension across 33 measurements. This unreviewed study suggests that the universe's accelerating expansion may be explained by large cosmic structures rather than dark energy. Despite its innovative approach, the model still relies on elements of standard cosmology for its framework.",
+        "wordCount": 55
+      },
+      {
+        "title": "Is a planet hiding beyond Neptune? Unusual orbits offer clues",
+        "url": "https://www.earth.com/space/is-a-planet-hiding-beyond-neptune-unusual-orbits-offer-clues/",
+        "source": "Earth.com",
+        "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/11/05175503/Planet-X2.jpg",
+        "publishedAt": "2026-12-05T22:55:31Z",
+        "category": "science",
+        "summary": "Simulations over 4.5 billion years indicate the potential existence of Planet X2, an unseen planet approximately twice Earth's mass, which may account for the unusual orbits of objects beyond Neptune. This hypothetical planet is believed to be located far from the Sun, where a rising number of icy bodies have been observed, suggesting gravitational influences from an undiscovered world.",
         "wordCount": 59
       },
       {
-        "title": "Associations for impulsivity and binge scrolling with problematic internet and social media use in Turkish adults",
-        "url": "https://www.nature.com/articles/s41598-026-82622-3?error=cookies_not_supported&code=45924d57-965b-4082-ae1a-59d7f5b0d7c3",
-        "source": "Nature",
-        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-        "publishedAt": "2026-12-05T11:38:03Z",
+        "title": "IIT-H Team Captures Nasa’s Europa Clipper Spacecraft During Earth Flyby",
+        "url": "https://www.deccanchronicle.com/southern-states/telangana/iit-h-team-captures-nasas-europa-clipper-spacecraft-during-earth-flyby-2011242",
+        "source": "Deccan Chronicle",
+        "image": "https://www.deccanchronicle.com/h-upload/2026/12/05/2122856-17f2b8fe-e171-47de-b5ed-4b09f8dfb6c4.jpg",
+        "publishedAt": "2026-12-05T18:51:08Z",
         "category": "science",
-        "summary": "A study of 251 Turkish adults explored links between impulsivity, binge scrolling (BS), problematic Internet use (PIU), and problematic social media use (PSMU). Results indicated that impulsivity positively correlated with BS, which in turn correlated with both PIU and PSMU. The findings suggest partial mediation, but do not confirm causation. High correlation between PIU and PSMU was noted.",
+        "summary": "A team from IIT Hyderabad, alongside a NASA Jet Propulsion Laboratory scientist, successfully captured telescopic images of the Europa Clipper spacecraft during its Earth flyby on December 4. The observations occurred around 2 am as the spacecraft traveled at approximately 39 km per second, passing tens of thousands of kilometers above Earth. This event highlights collaborative scientific efforts.",
         "wordCount": 58
-      },
-      {
-        "title": "Milky Way's Gravity May Create Hot Jupiters",
-        "url": "https://www.techexplorist.com/galaxy-gravity-secretly-turning-giant-planets-scorching-hot-jupiters/121905/",
-        "source": "Tech Explorist",
-        "image": "https://www.techexplorist.com/wp-content/uploads/2026/12/three-body-system.webp",
-        "publishedAt": "2026-12-05T10:27:39Z",
-        "category": "science",
-        "summary": "A new study in Nature Astronomy suggests that the Milky Way's gravitational influence may account for up to 40% of hot Jupiters, giant planets that orbit very close to their stars. This research offers a fresh perspective on the formation of these planets, addressing a significant mystery in planetary science regarding their unusual orbits and origins.",
-        "wordCount": 56
       }
     ],
     "entertainment": [
       {
-        "title": "Actor Rajashree, who portrayed village woman in Bharathiraja’s Karuthamma movie, dies in Chennai",
-        "url": "https://timesofindia.indiatimes.com/city/chennai/actor-rajashree-who-portrayed-village-woman-in-bharathirajas-karuthamma-movie-dies-in-chennai/articleshow/136479519.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136479537,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-05T11:55:00Z",
+        "title": "Horoscope Today: December 6, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-6-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-06T00:30:00Z",
         "category": "entertainment",
-        "summary": "Actor Rajashree, known for her role as a village woman in Bharathiraja’s 1994 film Karuthamma, passed away in Chennai due to health issues. She died in a private hospital on Saturday at the age of 49. Rajashree was part of a significant generation of actresses in the Tamil film industry, leaving behind a notable legacy in cinema.",
-        "wordCount": 57
-      },
-      {
-        "title": "'Dhurandhar', 'Dhurandhar The Revenge' to re-release in theatres in Mar",
-        "url": "https://m.rediff.com/news/commentary/2026/dec/05/dhurandhar-dhurandhar-the-revenge-to-rerelease-in-theatres-in-mar/12c27c7891c5c000aa1bf5a3dcb78ba4",
-        "source": "Rediff.com",
-        "image": "https://im.rediff.com/movies/2025/dec/05dhurandhar1.jpg",
-        "publishedAt": "2026-12-05T11:52:12Z",
-        "category": "entertainment",
-        "summary": "The Dhurandhar film franchise will re-release its movies, including the original Dhurandhar, on March 19, 2027. The first film premiered in December 2025 and became the highest-grossing film of that year. The re-release aims to attract audiences and celebrate the franchise's success. Further details regarding screenings and promotional activities are expected to be announced closer to the date.",
+        "summary": "On December 6, 2026, horoscopes suggest significant changes for Pisces, who may feel their familiar world has shifted or collapsed. The reading encourages reflection on personal growth and resilience. It emphasizes the importance of not allowing these changes to lead to isolation or negativity, instead urging individuals to embrace transformation and remain open to new experiences and opportunities.",
         "wordCount": 58
       },
       {
-        "title": "Kerala lottery Karunya KR- 778 result today 05/12/2026: ₹1 cr first prize for KD 465734",
-        "url": "https://www.onmanorama.com/news/kerala/2026/12/05/karunya-kr-778-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
-        "source": "Onmanorama",
-        "image": "https://img.onmanorama.com/content/dam/mm/en/archive/kerala/top-news/images/2025/9/13/lottery-sale-c.jpg",
-        "publishedAt": "2026-12-05T11:30:00Z",
+        "title": "'Avengers: Doomsday' advance booking: Robert Downey Jr starrer crosses Rs 110 crore mark in India before release; chases Ranveer Singh’s ‘Dhurandhar’ record",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-advance-booking-robert-downey-jr-and-chris-evans-starrer-crosses-rs-110-crore-mark-in-india-before-release-chases-ranveer-singhs-dhurandhar-record/articleshow/136491443.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136491581,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-06T00:29:00Z",
         "category": "entertainment",
-        "summary": "The Kerala State Lottery Department announced the Karunya KR-778 lottery results on 05/12/2026. The draw took place at Gorky Bhavan in Thiruvananthapuram at 3 pm. The first prize winner, holding ticket number KD 465734, will receive ₹1 crore, subject to a 30% deduction. Additional prizes and details were also revealed during the announcement.",
-        "wordCount": 53
+        "summary": "'Avengers: Doomsday' has achieved over Rs 110 crore in advance bookings in India, setting a record ahead of its release in 11 days. The Marvel film is now pursuing the record held by Ranveer Singh’s 'Dhurandhar.' This strong pre-release performance highlights significant anticipation and interest among audiences for the upcoming superhero movie.",
+        "wordCount": 52
+      },
+      {
+        "title": "Aquarius Horoscope Today: December 6, 2026",
+        "url": "https://www.vogue.in/content/aquarius-horoscope-today-december-6-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e055135022eaa114c0cd/16:9/w_1280,c_limit/13-Aquarius_16;9.png",
+        "publishedAt": "2026-12-06T00:20:00Z",
+        "category": "entertainment",
+        "summary": "Aquarius individuals are encouraged to calm their restless minds as significant changes occur. It is essential to observe the external world with awareness while also being open-hearted. Sharing thoughts, feelings, and ideas with loved ones is emphasized, fostering deeper connections. This period invites introspection and communication, allowing for personal growth and enhanced relationships within one's social circle.",
+        "wordCount": 57
       }
     ]
   }
