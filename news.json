@@ -1,228 +1,208 @@
 {
-  "updatedAt": "2026-12-08T00:31:22.142Z",
+  "updatedAt": "2026-12-08T12:31:30.048Z",
   "categories": {
     "world": [
       {
-        "title": "Napoleon's sword to be auctioned",
-        "url": "https://m.rediff.com/news/commentary/2026/dec/07/napoleons-sword-to-be-auctioned/80a66c81aab2d2dadbc73e27b8aa0871",
+        "title": "yo indicted for murder in Chinese chef's NYC subway murder",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/08/liveupdates.htm",
         "source": "Rediff.com",
-        "image": "https://im.rediff.com/news/2026/dec/07napoleon.jpg",
-        "publishedAt": "2026-12-07T11:42:28Z",
+        "image": "https://im.rediff.com/worldrediff/pix/livelisting1.jpg",
+        "publishedAt": "2026-12-08T00:28:38Z",
         "category": "world",
-        "summary": "Napoleon Bonaparte's gold engraved sword, used during the Battle of Marengo in 1800, will be auctioned by Sotheby's on December 10 in Paris. The auction is expected to attract significant interest due to the sword's historical importance. This event highlights the ongoing fascination with Napoleon's legacy and the value of artifacts from his era in the collectibles market.",
+        "summary": "A 17-year-old has been indicted for the murder of a Chinese chef in a New York City subway incident. The indictment follows an investigation into the fatal attack, which has drawn significant media attention. Authorities are continuing to gather evidence and witness statements as the case progresses through the legal system, with the teenager facing serious charges.",
+        "wordCount": 57
+      },
+      {
+        "title": "Trump threatens to pull US troops from Asia, Europe, Africa, halt aid",
+        "url": "https://m.rediff.com/news/commentary/2026/dec/08/trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-aid/c217130f71487cca247cde044133cf03",
+        "source": "Rediff.com",
+        "image": "https://im.rediff.com/news/2026/nov/09donald-trump-3.jpg",
+        "publishedAt": "2026-12-08T00:13:17Z",
+        "category": "world",
+        "summary": "US President Donald Trump warned that a potential government shutdown could lead to the withdrawal of American troops from Asia, Europe, and Africa, as well as a halt to foreign aid. This statement reflects ongoing tensions regarding government funding and military presence abroad. The implications of such actions could significantly impact US foreign relations and military strategy globally.",
         "wordCount": 58
       },
       {
-        "title": "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister",
-        "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/ublrj8/article71784865.ece/alternates/LANDSCAPE_1200/2026-12-06T191728Z_1340275215_RC2ZBOATD7AV_RTRMADP_3_ISRAEL-POLITICS.JPG",
-        "publishedAt": "2026-12-07T11:08:10Z",
+        "title": "Bessent: US will rid Iranian regime of its oil revenue by end of month",
+        "url": "https://www.jpost.com/middle-east/iran-news/article-917452",
+        "source": "The Jerusalem Post",
+        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749726",
+        "publishedAt": "2026-12-08T00:00:21Z",
         "category": "world",
-        "summary": "Gadi Eisenkot, former military chief and leader of the centrist Yashar party, is positioned to become Israel's next Prime Minister, aiming to unseat Benjamin Netanyahu. His rise comes amid challenges in coalition-building and the need for security reforms. Eisenkot communicated his intentions to President Isaac Herzog just before his mandate expired on December 6, 2026.",
-        "wordCount": 55
-      },
-      {
-        "title": "Daily Current Affairs 7 December 2026",
-        "url": "https://www.insightsonindia.com/2026/12/07/upsc-current-affairs-7-december-2026/",
-        "source": "INSIGHTS IAS",
-        "image": "https://www.insightsonindia.com/wp-content/uploads/2015/09/cropped-cropped-FullSizeRender-6-32x32.jpg",
-        "publishedAt": "2026-12-07T10:50:25Z",
-        "category": "world",
-        "summary": "On December 7, 2026, current affairs for UPSC focus on topics including Swachh Survekshan, soil health, fertilizer subsidies, and solar manufacturing. President Droupadi Murmu awarded the tenth edition of Swachh Survekshan on November 11, 2026, highlighting the importance of civic responsibility in urban India. The results prompt discussions on improving urban governance and public participation in cleanliness initiatives.",
-        "wordCount": 58
+        "summary": "US Treasury Secretary Scott Bessent claimed that Iran will lose all its oil revenue by the end of the month, amid ongoing tensions regarding negotiations between Washington and Tehran. Bessent emphasized the impact of US leadership on Iran's economy, stating that 47 years of the regime's oil income would be eliminated. The US aims to increase pressure on Iran.",
+        "wordCount": 59
       }
     ],
     "business": [
       {
-        "title": "Fortis to acquire Gleneagles India in Rs.2,333 crore deal; IHH to infuse another Rs.2,000 crore",
-        "url": "https://www.moneycontrol.com/news/business/fortis-to-acquire-gleneagles-india-in-rs-2-333-crore-deal-ihh-to-infuse-another-rs-2-000-crore-14098131.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/06/20260626025622_fortis.jpg",
-        "publishedAt": "2026-12-07T12:28:42Z",
+        "title": "‘SIM-binding’ rules: How does it impact WhatsApp, other messaging apps",
+        "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-down-january-1-sim-binding-rules-explained-how-does-it-affect-users/article71786312.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/incoming/nwhcuy/article71786323.ece/alternates/LANDSCAPE_1200/image%2010.jpeg",
+        "publishedAt": "2026-12-08T00:30:00Z",
         "category": "business",
-        "summary": "Fortis Healthcare announced the acquisition of a 99.2 percent stake in Gleneagles Healthcare India Pvt. Ltd. for Rs.2,333 crore. This deal provides Fortis access to six hospitals with approximately 900 operational beds in Mumbai, Bengaluru, Hyderabad, and Chennai, as well as potential for brownfield expansion of over 400 additional beds. IHH will also invest Rs.2,000 crore.",
+        "summary": "Messaging apps like WhatsApp, Telegram, and Signal must comply with new 'SIM-binding' rules set by the Department of Telecommunications (DoT) by December 31, 2026. These regulations require users to link their accounts to a mobile SIM card, impacting user privacy and accessibility. The enforcement of these rules aims to enhance security and accountability within these platforms.",
         "wordCount": 56
       },
       {
-        "title": "Fortis to acquire Gleneagles India in Rs.2,333 crore deal; IHH to infuse another Rs.2,000 crore",
-        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/fortis-to-acquire-gleneagles-india-in-rs-2-333-crore-deal-ihh-to-infuse-another-rs-2-000-crore-14098131.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/06/20260626025622_fortis.jpg",
-        "publishedAt": "2026-12-07T12:28:42Z",
-        "category": "business",
-        "summary": "Fortis Healthcare will acquire Gleneagles India for Rs. 2,333 crore, gaining access to six hospitals with approximately 900 operational beds in Mumbai, Bengaluru, Hyderabad, and Chennai. Additionally, IHH Healthcare will invest another Rs. 2,000 crore to support the acquisition. The deal also presents opportunities for brownfield expansion, potentially adding over 400 more beds to the facilities.",
-        "wordCount": 56
-      },
-      {
-        "title": "'No deal on terms, valuation': SpaceX, Tesla end merger talks in major setback for Elon Musk",
-        "url": "https://timesofindia.indiatimes.com/business/international-business/no-deal-on-terms-valuation-spacex-tesla-end-merger-talks-in-major-setback-for-elon-musk/articleshow/136528332.cms",
+        "title": "China's AI lab Deepseek that shocked Wall Street, wiping trillions of dollars in one day, admits using Nvidia tech that was part of CEO Jensen Huang's 'secret promise' to Beijing",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/chinas-ai-lab-deepseek-that-shocked-wall-street-wiping-trillions-of-dollars-in-one-day-admits-using-nvidia-tech-that-was-part-of-ceo-jensen-huangs-secret-promise-to-beijing/articleshow/136544848.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136528349,width-1280,height-720,imgsize-73374,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-07T11:59:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136544855,width-1280,height-720,imgsize-42352,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-08T00:21:00Z",
         "category": "business",
-        "summary": "Tesla announced on Monday the termination of merger discussions with SpaceX, marking a significant setback for Elon Musk. The talks, which aimed at a potential business combination, ended without an agreement on terms or valuation. This decision concludes the negotiations between the two companies, both led by Musk, and highlights challenges in aligning their strategic interests.",
-        "wordCount": 56
+        "summary": "China's AI lab DeepSeek caused a significant market downturn in January 2025, impacting major American tech stocks. Nvidia CEO Jensen Huang testified before the Senate Banking Committee about the alleged smuggling of AI chips to China, revealing that DeepSeek utilized Nvidia technology linked to a \"secret promise\" made to Beijing. The incident raised concerns over national security and technology transfer.",
+        "wordCount": 60
+      },
+      {
+        "title": "US State Department Payment Tool 'SHIFTS' Shuts Down After Hack: Report",
+        "url": "https://www.ndtv.com/world-news/us-state-department-payment-tool-shifts-shuts-down-after-hack-report-12431806",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/6n2nnqx9w_shifts_625x300_08_December_26.jpeg",
+        "publishedAt": "2026-12-07T23:10:23Z",
+        "category": "business",
+        "summary": "The US State Department's payment tool, known as SHIFTS, was shut down following a breach that occurred two weeks ago. NBC News reported the incident, citing sources familiar with the matter. The tool is used for sending money globally, and the shutdown was a precautionary measure in response to the security breach. Further details about the hack remain undisclosed.",
+        "wordCount": 59
       }
     ],
     "technology": [
       {
-        "title": "December Smartphone Launches: iQOO 16, OnePlus Turbo 7, Vivo S70 And More Phones Expected",
-        "url": "https://www.news18.com/tech/december-smartphone-launches-iqoo-16-oneplus-turbo-7-vivo-s70-and-more-phones-expected-cx-amz-10456465.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/10/Smartphones-shipments-2026-10-796b1de1ac181539e5ead8c35fa7bc14-1200x675.jpg",
-        "publishedAt": "2026-12-07T12:14:44Z",
+        "title": "‘Rayman’, the European videogame reinventing tradition with an eye on the industry’s future",
+        "url": "https://english.elpais.com/technology/2026-12-07/rayman-the-european-videogame-reinventing-tradition-with-an-eye-on-the-industrys-future.html",
+        "source": "EL PAÍS English",
+        "image": "https://imagenes.elpais.com/resizer/v2/RN5UWIKJBFGZNLCUBVYE7QAH7U.jpg?auth=b847f716f5b32928e89b6210a61821cecf58a619b616bb1d2b390481b32c79ae&width=1200",
+        "publishedAt": "2026-12-07T20:34:38Z",
         "category": "technology",
-        "summary": "December will see multiple smartphone launches from brands including iQOO, OnePlus, Vivo, Oppo, and Motorola. These companies are set to unveil new devices, contributing to a busy month in the smartphone industry. Anticipated models include the iQOO 16, OnePlus Turbo 7, and Vivo S70, among others, as manufacturers aim to capture consumer interest during the holiday season.",
-        "wordCount": 57
+        "summary": "Ubisoft Milan Studio is reinventing the classic game \"Rayman Legends\" with a new version titled \"Rayman Legends: Retold,\" 13 years after the original's release by Michel Ancel. The studio resembles an artisan workshop, showcasing 3D models of characters from the series. This project aims to blend traditional gaming elements with modern industry trends, enhancing the gaming experience for players.",
+        "wordCount": 59
       },
       {
-        "title": "Motorola Signature 27 Set To Launch In India On December 9: 200MP Camera, Key Features Revealed",
-        "url": "https://www.news18.com/tech/motorola-signature-27-set-to-launch-in-india-on-december-9-200mp-camera-key-features-revealed-cx-amz-10456464.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/10/Motorola-Power-27-2026-10-111ce7d32d634e75198c7b31640e3f8f-1200x675.jpg",
-        "publishedAt": "2026-12-07T12:12:57Z",
+        "title": "Forget Google Zero, The Real Threat Is Discover Zero",
+        "url": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
+        "source": "Search Engine Journal",
+        "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/zero.webp",
+        "publishedAt": "2026-12-07T20:00:30Z",
         "category": "technology",
-        "summary": "Motorola will launch its Signature 27 flagship smartphone in India on December 9. The device features a 200MP periscope camera and is powered by a Snapdragon flagship processor. This launch marks an expansion of Motorola's premium smartphone portfolio in the Indian market, highlighting the company's commitment to offering high-end specifications and advanced camera technology to consumers.",
-        "wordCount": 56
-      },
-      {
-        "title": "Realme reaffirms commitment to its Indian channel partners, rubbishes ‘shutdown rumours’",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/realme-reaffirms-commitment-to-its-indian-channel-partners-rubbishes-shutdown-rumours/articleshow/136527890.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136527927,width-1280,height-720,imgsize-289490,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-07T11:45:00Z",
-        "category": "technology",
-        "summary": "Realme has reaffirmed its commitment to its channel partners in India, stating that there are no changes to existing partnerships. The company clarified it has no intentions of dropping or replacing any partners. This announcement comes in response to rumors regarding a potential shutdown, emphasizing Realme's dedication to maintaining its current business relationships in the Indian market.",
-        "wordCount": 57
+        "summary": "Publishers are increasingly concerned about traffic loss due to search engine changes. While many focus on Google Search, the real issue may be the decline of Google Discover, which could potentially reach near-zero traffic levels. Recent updates from Google, including click data and query groups for AI citations in Search Console, highlight the evolving landscape of online content visibility.",
+        "wordCount": 59
       }
     ],
     "sports": [
       {
-        "title": "'There is no better feeling than representing your country. I want to play for India again': Krunal Pandya",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/there-is-no-better-feeling-than-representing-your-country-i-want-to-play-for-india-again-krunal-pandya-exclusive/articleshow/136528089.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136528851,width-1280,height-720,imgsize-166940,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-07T12:30:00Z",
+        "title": "Heather Knight retires from professional cricket",
+        "url": "https://www.cricinfo.com/story/former-england-captain-heather-knight-retires-professional-cricket-1565993",
+        "source": "Cricinfo",
+        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/424600/424696.6.jpg",
+        "publishedAt": "2026-12-08T00:00:57Z",
         "category": "sports",
-        "summary": "Krunal Pandya expressed his desire to represent India again, highlighting the pride he feels in doing so. The Baroda captain has achieved significant success, including five Indian Premier League titles and two Syed Mushtaq Ali Trophy victories. Pandya's accomplishments in domestic cricket have solidified his reputation as a skilled all-rounder, and he aims to return to the national team.",
-        "wordCount": 59
+        "summary": "Heather Knight, the former captain of the England Women's cricket team, has announced her retirement from professional cricket following her final stint in the Women's Big Bash League (WBBL). Knight, a World Cup-winning player, confirmed her decision on December 7, 2026. Her retirement marks the end of a significant chapter in her cricketing career.",
+        "wordCount": 54
       },
       {
-        "title": "Full Scorecard of South Africa vs Bangladesh 3rd ODI 2026 - Score Report",
-        "url": "https://www.espn.in/cricket/series/24484/scorecard/1525666/south-africa-vs-bangladesh-3rd-odi-24484",
-        "source": "ESPN India",
-        "image": "https://a.espncdn.com/combiner/i?img=/i/espn/espn_logos/espncricinfo.png",
-        "publishedAt": "2026-12-07T12:20:30Z",
+        "title": "RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026",
+        "url": "https://www.cricbuzz.com/player-match-performance/match/148001/player/19243/bowling",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/i1/c582022/i.jpg?d=high&p=det",
+        "publishedAt": "2026-12-07T22:52:30Z",
         "category": "sports",
-        "summary": "The 3rd ODI between South Africa and Bangladesh in 2026 featured a detailed score report available on ESPN.in. South Africa scored 271 runs for 9 wickets, with notable performances from several batsmen. The match included various extras totaling 11 runs. The scorecard highlights individual contributions, including boundaries and strike rates, reflecting the competitive nature of the game.",
-        "wordCount": 57
+        "summary": "In the third ODI of the Bangladesh tour of South Africa in 2026, Mohammad Naim showcased impressive batting skills, scoring 21 runs in one over. He executed a powerful slog sweep over deep mid-wicket, contributing significantly to his team's performance. Live scores, match schedules, and player rankings can be followed on Cricbuzz, providing comprehensive cricket coverage.",
+        "wordCount": 56
       },
       {
-        "title": "Man Utd furious with Premier League after receiving Leny Yoro injury update",
-        "url": "https://metro.co.uk/2026/12/07/man-utd-furious-premier-league-receiving-leny-yoro-injury-update-29838619/",
-        "source": "Metro.co.uk",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323278517-7b0e_1796665533.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
-        "publishedAt": "2026-12-07T12:12:00Z",
+        "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
+        "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-report",
+        "source": "Cricinfo",
+        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426100/426168.6.jpg",
+        "publishedAt": "2026-12-07T21:37:00Z",
         "category": "sports",
-        "summary": "Manchester United is upset with the Premier League for allegedly failing to protect players after a delayed kick-off for their match against Coventry City. The club claims this delay contributed to the injury of Leny Yoro. United expressed concerns over player safety and the league's responsibility, highlighting their frustration with the handling of the situation.",
-        "wordCount": 55
+        "summary": "South Africa defeated Bangladesh by three runs in a closely contested match. South Africa scored 274 for 7, with Qeshile contributing 90 runs and Stubbs adding 56. Bangladesh, despite Naim's century of 102 and Jaker's 67, managed 271 for 9. Stubbs also took three wickets, helping the injury-hit hosts secure the victory in the 2026/27 series.",
+        "wordCount": 56
       }
     ],
     "health": [
       {
-        "title": "Insights from Dr. Ambrish Mithal, ETHealthworld",
-        "url": "https://health.economictimes.indiatimes.com/news/industry/glp-1-drugs-are-more-than-weight-loss-injections-public-perception-is-stuck-on-the-kilos-lost-dr-ambrish-mithal/136523141",
-        "source": "ET HealthWorld",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136523141,imgsize-13180,width-1200,height=627,overlay-ethealth,resizemode-75/industry/glp-1-drugs-are-more-than-weight-loss-injections-public-perception-is-stuck-on-the-kilos-lost-dr-ambrish-mithal.jpg",
-        "publishedAt": "2026-12-07T09:59:42Z",
+        "title": "Before the first breath, beyond the 50th birthday: Why conversation around vaccination must not stop?",
+        "url": "https://timesofindia.indiatimes.com/life-style/parenting/first-year/before-the-first-breath-beyond-the-50th-birthday-why-conversation-around-vaccination-must-not-stop/articleshow/136524833.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136524927,width-1280,height-720,imgsize-800979,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-08T00:30:00Z",
         "category": "health",
-        "summary": "Dr. Ambrish Mithal highlights the dual perception of GLP-1 therapies, viewed by doctors as disease-modifying drugs and by the public primarily as weight loss solutions. He emphasizes their potential benefits in managing diabetes, cardiovascular risks, and obesity-related conditions. Mithal also calls for nutritional assessments and practical clinical protocols to ensure effective use as these therapies gain popularity.",
-        "wordCount": 57
+        "summary": "Vaccination is essential for lifelong disease protection, starting even before birth and continuing through childhood and into older age. Discussions around vaccination must persist to ensure comprehensive immunity at all life stages. India has developed a robust immunization framework, emphasizing the importance of maintaining awareness and access to vaccines to safeguard health throughout an individual's life.",
+        "wordCount": 56
       },
       {
-        "title": "When Medicines Stop Being Enough: How Advanced Therapies Are Changing The Treatment of Movement Disorders",
-        "url": "https://www.etvbharat.com/en/health/advanced-therapies-beyond-medicines-for-movement-disorders-enn26120702936",
-        "source": "ETV Bharat",
-        "image": "https://imgs.etvbharat.com/etvbharat/prod-images/07-12-2026/1200-675-28285551-thumbnail-16x9-iv-drip.jpg",
-        "publishedAt": "2026-12-07T09:08:30Z",
+        "title": "Single dose of a new therapy candidate offers long-lasting seizure control",
+        "url": "https://www.news-medical.net/news/20261207/Single-dose-of-a-new-therapy-candidate-offers-long-lasting-seizure-control.aspx",
+        "source": "News-Medical",
+        "image": "https://www.news-medical.net/image-handler/picture/2015/7/image_28620e4b6b0047f7ab9154b41d739db1-620x480.jpg",
+        "publishedAt": "2026-12-07T17:27:00Z",
         "category": "health",
-        "summary": "Neurologist Dr. Shreyashi Jha discusses advancements in treating movement disorders, including Parkinson's disease, through techniques like Deep Brain Stimulation and infusion therapy. These therapies offer hope for patients experiencing symptoms such as difficulty walking, balancing, and speaking. Infusion therapy provides a continuous drug delivery system, potentially improving the quality of life for those affected by these debilitating conditions.",
-        "wordCount": 58
-      },
-      {
-        "title": "WHO issues guidelines on Type 1 diabetes in adults",
-        "url": "https://medicalbuyer.co.in/who-issues-guidelines-on-type-1-diabetes-in-adults/",
-        "source": "Medical Buyer",
-        "image": "https://medicalbuyer.co.in/wp-content/uploads/2026/12/WHO-issues-guidelines-on-Type-1-diabetes-in-adults.jpg",
-        "publishedAt": "2026-12-07T08:47:16Z",
-        "category": "health",
-        "summary": "The World Health Organisation (WHO) has issued its first guidelines for the diagnosis and management of Type 1 diabetes in adults. Released on November 12, the guidelines aim to address challenges in accessing affordable insulin and regular blood sugar monitoring. The WHO emphasizes the importance of these resources for improving the health and well-being of adults with Type 1 diabetes.",
-        "wordCount": 60
+        "summary": "A new therapy candidate has shown potential for long-lasting seizure control following a single dose in preclinical studies. This research was conducted in collaboration with FutureNeuro researchers at RCSI University of Medicine and Health Sciences and the Copenhagen-based biotech company, Neumirna Therapeutics. The findings suggest promising advancements in treatment options for seizure management.",
+        "wordCount": 53
       }
     ],
     "science": [
       {
-        "title": "NASA astronaut prepares to run a marathon on the space station",
-        "url": "https://universemagazine.com/en/nasa-astronaut-prepares-to-run-a-marathon-on-the-space-station/",
-        "source": "Universe Space Tech",
-        "image": "https://universemagazine.com/wp-content/uploads/2026/12/addition-nasa-space-st.jpg",
-        "publishedAt": "2026-12-07T12:05:28Z",
+        "title": "NASA's Roman telescope returns first images from space",
+        "url": "https://www.gulfcoastnewsnow.com/article/nasa-nancy-grace-roman-telescope-returns-first-images-from-space/74632415",
+        "source": "Gulf Coast News and Weather",
+        "image": "https://kubrick.htvapps.com/htv-prod/images/729d4fae-1b89-4519-9d7d-e9e6d075989b.jpeg?crop=1.00xw%3A0.802xh%3B0%2C0.128xh&resize=1200%3A*",
+        "publishedAt": "2026-12-07T23:37:00Z",
         "category": "science",
-        "summary": "NASA astronaut Anil Menon plans to run a marathon aboard the International Space Station, utilizing a special treadmill designed to simulate gravity. This unique challenge allows him to experience the physical demands of a marathon despite the zero-gravity environment. Menon's initiative highlights the adaptability of astronauts in maintaining fitness and pursuing personal goals while in space.",
-        "wordCount": 56
+        "summary": "NASA's Nancy Grace Roman Space Telescope has returned its first images from space following its launch in August. The telescope, equipped with a large lens, is designed for deep-space research and operates in infrared. It has settled into a region of space shared with other telescopes, marking a significant milestone in its mission to explore the universe.",
+        "wordCount": 57
       },
       {
-        "title": "Bats may have originated in Europe 65 million years ago, 103 species help scientists trace their past",
-        "url": "https://timesofindia.indiatimes.com/science/wildlife/bats-may-have-originated-in-europe-65-million-years-ago-103-species-help-scientists-trace-their-past/articleshow/136522509.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136522803,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-07T11:22:00Z",
+        "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+        "url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/incoming/fd0gpz/article71789049.ece/alternates/LANDSCAPE_1200/NASA_Roman_Telescope_129_7.jpg",
+        "publishedAt": "2026-12-07T22:17:25Z",
         "category": "science",
-        "summary": "Bats may have originated in Europe approximately 65 million years ago, according to a study involving 103 species. Researchers analyzed fossil evidence from various locations, which provided conflicting information about their ancestry. This research aims to clarify the evolutionary history of bats, a task that has proven challenging due to the diverse and widespread nature of these mammals.",
-        "wordCount": 58
+        "summary": "NASA's Roman Space Telescope has released its first images, showcasing the vast beauty of the universe. Launched in August 2026, this $4.3 billion observatory is set to enhance our understanding of cosmic structures. The images highlight intricate details and expansive vistas, marking a significant milestone in astronomical exploration and promising to deepen insights into the universe's mysteries.",
+        "wordCount": 57
       },
       {
-        "title": "old dinosaur from Brazil still held traces of its blood inside its bones, a new study claims",
-        "url": "https://www.futura-sciences.com/en/a-115-million-year-old-dinosaur-from-brazil-still-held-traces-of-its-blood-inside-its-bones-a-new-study-claims-ac1_902363/",
-        "source": "Futura, le média qui explore le monde",
-        "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/11/david-vives-4s_c1r7mSmQ-unsplash-1-e1793963249106.jpg",
-        "publishedAt": "2026-12-07T11:15:38Z",
+        "title": "NASA's $4 Billion Roman Telescope Unveils First Images, Including a 1",
+        "url": "https://finance.biggo.com/news/71e7d301-3084-4f41-b76e-e46fec7656be",
+        "source": "BigGo Finance",
+        "image": "https://img.biggo.com/XfKug0HZwjGDRRdWKTm8blnr4mM024HEgUfZ-3qXdOE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzcxZTdkMzAxLTMwODQtNGY0MS1iNzZlLWU0NmZlYzc2NTZiZV8xNzk2Njc5NDAyX2RlZmF1bHQud2VicA.jpg",
+        "publishedAt": "2026-12-07T21:35:00Z",
         "category": "science",
-        "summary": "A study claims that the fossilized leg bones of the small meat-eating dinosaur Aratasaurus museunacionali, which lived in northeastern Brazil 115 million years ago, contain traces of blood. Researchers identified tiny structures resembling red blood cells and chemical remnants of heme. However, another paleontologist expressed skepticism regarding these findings, questioning the evidence of preserved blood in the bones.",
-        "wordCount": 58
+        "summary": "NASA has unveiled the first science images from the Nancy Grace Roman Space Telescope, a $4 billion observatory launched on August 30. After 99 days of travel toward its final orbital position, the telescope is already providing data at a rapid rate, which astronomers find promising for future research and exploration of the universe.",
+        "wordCount": 54
       }
     ],
     "entertainment": [
       {
-        "title": "Abhishek Bachchan feels it is unfair to judge King from ‘two songs’ and compare it to Pathaan, says he felt bad punching Shah Rukh Khan",
-        "url": "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-feels-it-is-unfair-to-judge-king-from-two-songs-and-compare-it-to-pathaan-says-he-felt-bad-punching-shah-rukh-khan-101796644736498.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/AB_SRK_1796645952377_eOIV_1796645959712_uEb7_b3c1a5a9-3c24-47d1-ac1d-25f855d96da1_doQH.jpg",
-        "publishedAt": "2026-12-07T12:27:59Z",
+        "title": "Horoscope Today: December 8, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-8-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-08T00:30:00Z",
         "category": "entertainment",
-        "summary": "Abhishek Bachchan expressed that it is unfair to judge Shah Rukh Khan's film King based on just two songs, especially in comparison to Pathaan. He shared his personal connection to the project, stating he joined largely due to his long-standing relationship with Suhana Khan, whom he has known since childhood. Suhana is making her film debut in this project.",
-        "wordCount": 59
+        "summary": "On December 8, 2026, horoscopes suggest that Pisces should focus on building wisely, paying close attention to details. It is advised to examine budgets, plans, and visions thoroughly to identify any potential loopholes. The cosmos encourages careful planning and consideration, emphasizing the importance of being meticulous in financial and strategic matters to ensure successful outcomes.",
+        "wordCount": 55
       },
       {
-        "title": "The neuroscience behind gaslighting",
-        "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-        "source": "Psyche",
-        "image": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=jpeg",
-        "publishedAt": "2026-12-07T11:00:00Z",
+        "title": "Taurus Horoscope Today: December 8, 2026",
+        "url": "https://www.vogue.in/content/taurus-horoscope-today-december-8-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912dd65ee2e104d623d6d33/16:9/w_1280,c_limit/2-Taurus_16;9.png",
+        "publishedAt": "2026-12-08T00:20:00Z",
         "category": "entertainment",
-        "summary": "Recent insights into neuroscience suggest a potential pathway for victims of gaslighting to regain their sense of reality. Traditional Freudian theories are deemed unscientific, prompting researchers to explore new explanations. Understanding the psychological mechanisms behind gaslighting may aid recovery, allowing individuals to reconstruct their perception of truth and navigate the emotional complexities of manipulative relationships more effectively.",
-        "wordCount": 57
+        "summary": "Taurus individuals are encouraged to focus on their personal values amidst external distractions. While it may seem others have better opportunities, it's important to recognize what truly matters to you. The horoscope suggests tuning in to your inner self and appreciating your unique strengths. Emphasizing self-awareness can lead to a more fulfilling perspective on current circumstances.",
+        "wordCount": 56
       },
       {
-        "title": "Complete list of nominations",
-        "url": "https://www.goldderby.com/film/2026/2027-golden-globe-awards-nominations-complete-list/",
-        "source": "Gold Derby",
-        "image": "https://www.goldderby.com/wp-content/uploads/2026/12/Golden-Globes.jpg?w=650",
-        "publishedAt": "2026-12-07T11:00:00Z",
+        "title": "Sagittarius Horoscope Today: December 8, 2026",
+        "url": "https://www.vogue.in/content/sagittarius-horoscope-today-december-8-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e052ee2e104d623d6d35/16:9/w_1280,c_limit/10-Sagittarius_16;9.png",
+        "publishedAt": "2026-12-08T00:20:00Z",
         "category": "entertainment",
-        "summary": "The Odyssey has made headlines by securing a record 19 nominations at the Critics Choice Awards, setting a new benchmark. It is also a strong contender at the Golden Globes, where it received significant recognition. As anticipation builds, questions arise about whether The Odyssey can surpass the all-time record of 11 nominations in the upcoming awards season.",
-        "wordCount": 57
+        "summary": "Sagittarius individuals are experiencing a significant journey, marked by rapid progress. They are encouraged to reflect on their choices and focus, emphasizing the importance of being present in their current lives. This period invites them to appreciate their growth and the decisions that have shaped their path, suggesting a time of clarity and self-awareness in their personal development.",
+        "wordCount": 58
       }
     ]
   }
