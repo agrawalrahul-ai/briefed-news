@@ -1,228 +1,218 @@
 {
-  "updatedAt": "2026-12-09T12:31:33.862Z",
+  "updatedAt": "2026-12-10T00:31:25.420Z",
   "categories": {
     "world": [
       {
-        "title": "Bengladesh Minorities Protest: Bangladesh minorities protest Jamaat",
-        "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-minorities-protest-jamaat-e-islami-mp-amir-hamza-remarks-kalema-order/articleshow/136576687.cms",
+        "title": "'US doesn't want Ukraine to win': Zelenskyy's blunt message as Trump threatens to halt aid",
+        "url": "https://timesofindia.indiatimes.com/world/europe/us-doesnt-want-ukraine-to-win-zelenskyys-blunt-message-as-trump-threatens-to-halt-aid/articleshow/136592904.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136576717,width-1280,height-720,imgsize-1385710,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-09T00:22:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136593016,width-1280,height-720,imgsize-64090,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-09T12:26:00Z",
         "category": "world",
-        "summary": "Minority community organizations in Dhaka protested against comments made by Amir Hamza, an MP from the hardline Jamaat-e-Islami party, which they deemed communal and inflammatory. The protests were also in response to a government directive affecting public offices and educational institutions. The demonstrations highlight ongoing tensions regarding minority rights and freedom of expression in Bangladesh.",
-        "wordCount": 55
+        "summary": "Ukrainian President Volodymyr Zelenskyy stated that the United States does not want Ukraine to win its war against Russia. His comments come amid rising tensions with former President Donald Trump, who has threatened to halt U.S. aid to Ukraine. Zelenskyy emphasized that a Ukrainian victory would mean a loss for Russia, highlighting the stakes of ongoing support.",
+        "wordCount": 57
       },
       {
-        "title": "To Fund Childcare, Free Buses, Mamdani Seeks $8 Billion Tax Hike On New York's Richest",
-        "url": "https://www.ndtv.com/world-news/new-york-mayor-zohran-mamdani-seeks-8-billion-tax-hike-on-richest-residents-big-companies-12437007",
+        "title": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
+        "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b19133000c18-1796805424.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-09T12:00:00Z",
+        "category": "world",
+        "summary": "Beirut roads and key areas reopened after Hezbollah supporters' protests, which marked the ninth and largest day of demonstrations. The protests had significantly disrupted traffic in and around Lebanon's capital. On Wednesday, supporters mobilized and set up roadblocks, intensifying their actions. The reopening of roads follows a period of escalating tensions and widespread mobilization by Hezbollah's base.",
+        "wordCount": 57
+      },
+      {
+        "title": "Mysterious Disease, Rise Of Superhumans, Putin's Exit And More",
+        "url": "https://www.ndtv.com/offbeat/baba-vangas-2027-predictions-mysterious-disease-rise-of-superhumans-putins-exit-and-more-12439915",
         "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-01/o7huk2uc_zohran-mamdani_625x300_02_January_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-08T22:41:32Z",
+        "image": "https://c.ndtvimg.com/2025-09/4gkon56o_baba-vanga_625x300_25_September_25.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-09T11:55:06Z",
         "category": "world",
-        "summary": "New York Mayor Zohran Mamdani has proposed an $8 billion tax increase targeting the city's wealthiest residents and businesses. He suggests a two percentage point rise in the income tax rate for individuals earning between $1 million and $2.5 million, and a three percentage point increase for those with higher incomes. This proposal may create tensions with centrist Democrats.",
-        "wordCount": 59
-      },
-      {
-        "title": "Afghanistan strikes Pakistan facility in Balochistan province; 24 ‘killed or wounded’",
-        "url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/wozxca/article71793276.ece/alternates/LANDSCAPE_1200/2026-02-26T200445Z_803661176_RC2VTJAAEUT4_RTRMADP_3_AFGHANISTAN-PAKISTAN.JPG",
-        "publishedAt": "2026-12-08T22:06:31Z",
-        "category": "world",
-        "summary": "Afghanistan's Defence Ministry announced airstrikes on a facility in Pakistan's Balochistan province, claiming the action was in retaliation for recent Pakistani airstrikes. The Afghan government reported that the strikes resulted in 24 casualties, either killed or wounded. They also issued a warning of potential further military actions, escalating tensions between the two neighboring countries.",
+        "summary": "As 2027 nears, online reports are circulating predictions attributed to the late Bulgarian mystic Baba Vanga. These forecasts include a mysterious disease, a potential global economic crisis, and significant political changes in Russia. However, there is no documented list of her predictions, leading to speculation and interpretations about her alleged foresight regarding future events.",
         "wordCount": 54
       }
     ],
     "business": [
       {
-        "title": "Stock Market Today: All You Need To Know Going Into Trade On Dec 9",
-        "url": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-9-12436557",
-        "source": "NDTV Profit",
-        "image": "https://c.ndtvimg.com/2026-12/ri4me4pk7_bb_625x300_08_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-08T23:30:01Z",
+        "title": "KTM 160 Duke Reached Showrooms With Quickshifter, TCS - Launch Soon",
+        "url": "https://www.rushlane.com/ktm-160-duke-reached-showrooms-with-quickshifter-tcs-launch-soon-12563152.html",
+        "source": "RushLane",
+        "image": "https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-cover.jpg",
+        "publishedAt": "2026-12-09T12:17:30Z",
         "category": "business",
-        "summary": "Indian equity benchmarks Nifty and Sensex are expected to open positively on December 9, despite negative signals from major Asian markets. Key stocks are in focus, along with significant brokerage recommendations and a comprehensive trade setup. Investors are advised to monitor market movements closely as trading begins, taking into account various factors influencing the stock market landscape today.",
-        "wordCount": 58
+        "summary": "The updated KTM 160 Duke has begun arriving in showrooms prior to its official launch. This model includes advanced features such as a Quickshifter and Traction Control, enhancing its appeal. KTM India aims to make its most affordable motorcycle more attractive by incorporating these technological and safety improvements, positioning it competitively in the market.",
+        "wordCount": 54
       },
       {
-        "title": "WhatsApp introduces a new feature to warn users about scams",
-        "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
-        "source": "GSMArena.com",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-scam-alert/-952x498w6/gsmarena_00.jpg",
-        "publishedAt": "2026-12-08T22:01:02Z",
+        "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+        "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+        "source": "TechCrunch",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
+        "publishedAt": "2026-12-09T12:15:01Z",
         "category": "business",
-        "summary": "WhatsApp has introduced a new feature called Scam Alert, aimed at warning users about potential scams from unknown contacts. This feature operates entirely on-device and ensures that all messages remain protected with end-to-end encryption. Currently, Scam Alert is being rolled out on iOS and Android platforms in regions where English is predominantly spoken.",
-        "wordCount": 53
+        "summary": "Spotify announced it is laying off 400 employees, approximately 5% of its workforce, as part of a restructuring effort aimed at reducing costs and enhancing efficiency. The company plans to implement structural changes that may affect an additional 250 roles in the coming year. These adjustments include an overhaul of its leadership structure and modifications to its internship program.",
+        "wordCount": 59
       },
       {
-        "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-        "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-        "source": "Decrypt",
-        "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/06/decrypt-style-angry-man-gID_7.png",
-        "publishedAt": "2026-12-08T21:46:03Z",
+        "title": "Fed interest rate decision December 2026: Live updates",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+        "source": "CNBC",
+        "image": "https://image.cnbcfm.com/api/v1/image/108364335-1789647767748-US_Federal_Reserve_Chair_Kevin_Warsh_Holds_Press_C-2295666677-Getty.jpg?v=1796761281&w=1920&h=1080",
+        "publishedAt": "2026-12-09T12:03:00Z",
         "category": "business",
-        "summary": "Cloudflare CEO Matthew Prince has sparked backlash from the cryptocurrency community by suggesting that breaking Bitcoin’s cryptographic security might not need a quantum computer. His vague warnings have drawn criticism from industry figures, leading to a Community Note that questions the validity of his claims. This incident has reignited ongoing debates regarding the security of Bitcoin.",
+        "summary": "The Federal Reserve is set to announce its interest rate decision for December 2026, with live updates available on economic projections and their implications for markets and consumers. Former official Warsh is expected to raise rates, despite potential opposition from the current administration. This decision marks a significant moment in monetary policy under President Trump's influence.",
         "wordCount": 56
       }
     ],
     "technology": [
       {
-        "title": "Honor Magic9 Pro Max poses in a new color launching soon",
-        "url": "https://www.notebookcheck.net/Honor-Magic9-Pro-Max-poses-in-a-new-color-launching-soon.1471792.0.html",
-        "source": "Notebookcheck",
-        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Honor-Magic-9-Pro-Max-Lucky-Red-featured.jpg",
-        "publishedAt": "2026-12-08T23:21:00Z",
+        "title": "Motorola launches Signature 27 flagship smartphone at Rs 1,34,999",
+        "url": "https://indiantelevision.com/mam/motorola-launches-signature-27-flagship-smartphone-at-rs-134999/",
+        "source": "Indian Television Dot Com",
+        "image": "https://indiantelevision.com/wp-content/uploads/2026/12/motorola1-1000x600.jpg",
+        "publishedAt": "2026-12-09T12:14:17Z",
         "category": "technology",
-        "summary": "Honor is set to launch a fourth color option for its Magic 9 Pro Max smartphone later this month. The flagship device was initially released in September in China, available in three colors. The new color has been teased, generating interest among consumers. Further details about the color and its features are expected to be revealed soon.",
+        "summary": "Motorola has launched its flagship smartphone, the Signature 27, priced at Rs 1,34,999. The device features a 200MP periscope camera capable of 100x zoom, an AI assistant for multitasking across applications, and a robust 7,000mAh battery designed for extended use. This launch underscores Motorola's commitment to premium smartphone offerings in the competitive market.",
+        "wordCount": 53
+      },
+      {
+        "title": "Samsung's social media is mocking the iPhone Duo's durability problems again",
+        "url": "https://www.androidpolice.com/samsungs-social-media-is-going-after-the-iphone-duo-again/",
+        "source": "Android Police",
+        "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/08/samsung-galaxy-z-fold-8-helicopter-view.JPG?w=1600&h=900&fit=crop",
+        "publishedAt": "2026-12-09T11:54:47Z",
+        "category": "technology",
+        "summary": "Samsung Indonesia's social media is targeting Apple by highlighting durability issues with the iPhone Duo. While the posts do not directly name Apple's devices, the implications are clear. This marks another instance of Samsung using humor to critique its competitor, raising questions about whether these jabs are lighthearted or indicative of deeper concerns regarding Apple's product quality.",
         "wordCount": 57
       },
       {
-        "title": "RCE in Microsoft IIS",
-        "url": "https://watchtowr.com/intelligence/nemesiis-microsoft-iis-remote-code-execution-cve-2026-142748/",
-        "source": "watchTowr",
-        "image": "https://watchtowr.com/wp-content/uploads/nemesiis-microsoft-iis-remote-code-execution-cve-2026-142748.png",
-        "publishedAt": "2026-12-08T20:01:00Z",
+        "title": "Samsung’s new Galaxy S26 Defence Edition is a heavily modified Galaxy S26 designed for soldiers",
+        "url": "https://tech.yahoo.com/phones/articles/samsung-galaxy-s26-defence-edition-112107797.html",
+        "source": "Yahoo Tech",
+        "image": "https://s.yimg.com/lo/mysterio/api/6d1f7c409d2211cba9ea59a160d8f0efc2fffb93b1bd758b2db6637b6dc0818f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechradar_949%2F26186ffb268c7fddd326594e3e06f0f5.jpg_up.jpg",
+        "publishedAt": "2026-12-09T11:21:07Z",
         "category": "technology",
-        "summary": "A Remote Code Execution vulnerability, identified as NemesIIS (CVE-2026-142748), has been discovered in Microsoft IIS, allowing attackers to execute code remotely. A fix is available through a .NET update. The proactive threat intelligence team monitors current exploitations and provides timely information on vulnerabilities, ensuring users are informed about potential risks and necessary actions to mitigate them.",
-        "wordCount": 56
-      },
-      {
-        "title": "Xbox Streams GTA VI Directly to Samsung Smart TVs, No Console Needed",
-        "url": "https://finance.biggo.com/news/e64787d2-dc86-43d8-97f8-d34763df25b9",
-        "source": "BigGo Finance",
-        "image": "https://img.biggo.com/PI_1CGFSMwY5mEyw5DeZWeWRvjJreyfHhK3xWX6ireM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2U2NDc4N2QyLWRjODYtNDNkOC05N2Y4LWQzNDc2M2RmMjViOV8xNzk2NzU4NzI5X2RlZmF1bHQuanBn.jpg",
-        "publishedAt": "2026-12-08T19:35:00Z",
-        "category": "technology",
-        "summary": "Microsoft has made Grand Theft Auto VI available on Xbox Cloud Gaming for Samsung smart TVs, enabling users to stream the game without needing an Xbox console. This expansion allows Samsung TV owners to access the popular title directly through their devices. The announcement was made by Samsung, highlighting the growing trend of cloud gaming accessibility.",
-        "wordCount": 56
+        "summary": "Samsung has introduced the Galaxy S26 Defence Edition, a modified version of the Galaxy S26 tailored for military use. This device includes features such as Night Vision Goggle Mode and enhanced durability for challenging environments. The phone aims to support soldiers in various operations, providing specialized tools for tactical situations. The launch highlights Samsung's commitment to defense technology.",
+        "wordCount": 58
       }
     ],
     "sports": [
       {
-        "title": "How MS Dhoni's 'decisions made in anger' lesson changed a World Cup-winning captain's life",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/how-ms-dhonis-decisions-made-in-anger-lesson-changed-a-world-cup-winning-captains-life/articleshow/136568045.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136568453,width-1280,height-720,imgsize-58159,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-09T00:30:00Z",
+        "title": "Christian Eriksen, 34, retires from football",
+        "url": "https://www.espn.in/football/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
+        "source": "ESPN India",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0922%2Fr1549371_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-09T12:22:00Z",
         "category": "sports",
-        "summary": "Mumbai batter Ayush Mhatre credits MS Dhoni for teaching him the importance of remaining calm and making thoughtful decisions. Mhatre emphasizes that Dhoni's approach to decision-making, particularly avoiding choices made in anger, has significantly impacted his life. Dhoni, who retired from IPL on November 17, will assume the role of CSK team mentor starting in the 2027 season.",
+        "summary": "Christian Eriksen has announced his retirement from professional soccer at the age of 34. The Danish midfielder stated that the decision is \"entirely\" his own and clarified that \"no doctor\" advised him to stop playing. Eriksen previously experienced two collapses on the field due to heart issues, which raised concerns about his health and future in the sport.",
         "wordCount": 58
       },
       {
-        "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-        "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T215427Z_1776072701_UP1EMC81O6MO0_RTRMADP_3_SOCCER-CHAMPIONS-BAR-MCI-1796767213.jpg?resize=1920%2C1440",
-        "publishedAt": "2026-12-08T23:06:29Z",
+        "title": "Player Ratings: Bayern Munich 3-5 Slavia Prague",
+        "url": "https://www.bavarianfootballworks.com/bayern-munich-champions-league/287406/player-ratings-bayern-munich-3-5-slavia-prague-champions-league",
+        "source": "Bavarian Football Works",
+        "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/12/gettyimages-2308362564.jpg?quality=90&strip=all&crop=0%2C10.784208000604%2C100%2C78.431583998792&w=1200",
+        "publishedAt": "2026-12-09T11:45:00Z",
         "category": "sports",
-        "summary": "Barcelona secured a 2-1 victory over Manchester City in the Champions League, with Raphinha scoring the decisive goal. Fermin Lopez opened the scoring for Barcelona, followed by Erling Haaland equalizing for City. Raphinha's goal in the 78th minute ensured Barcelona's provisional position at the top of the Champions League standings after this league phase match.",
-        "wordCount": 55
-      },
-      {
-        "title": "Man Utd vs RB Leipzig live streams: TV Channels, kick-off time and predictions",
-        "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-rb-leipzig-champions-league-2026-27",
-        "source": "FourFourTwo",
-        "image": "https://cdn.mos.cms.futurecdn.net/C2Uv3E6GTLbmVAKENJ2j8B-2560-80.jpg",
-        "publishedAt": "2026-12-08T20:37:30Z",
-        "category": "sports",
-        "summary": "Manchester United will face RB Leipzig in the 2026/27 Champions League, aiming for consecutive wins. The match follows United's recent 3-1 victory over Coventry City in the Premier League. Fans can watch the game through various live streams and TV channels, with details on how to access the broadcast available for viewers worldwide. Kick-off time is yet to be confirmed.",
-        "wordCount": 60
+        "summary": "Bayern Munich suffered a 5-3 defeat against Slavia Prague at the Allianz Arena, marking a significant setback in their Champions League campaign. The match showcased Bayern's struggles, as they were outworked and outplayed throughout. This loss has raised concerns about their performance and prospects moving forward, leaving fans with a memorable yet disappointing experience.",
+        "wordCount": 54
       }
     ],
     "health": [
       {
-        "title": "Dietary fiber’s impact on health and how to maximize potential benefits",
-        "url": "https://peterattiamd.com/dietary-fibers-impact-on-health/",
-        "source": "Peter Attia MD",
-        "image": "https://peterattiamd.com/wp-content/uploads/2026/12/December2026_Fiber_SocialImage-1024x576.png",
-        "publishedAt": "2026-12-08T22:30:24Z",
+        "title": "Psoriasis Drugs and Cardiovascular Events in Older Adults",
+        "url": "https://www.emjreviews.com/dermatology/news/two-psoriasis-therapies-linked-to-fewer-cardiovascular-events/",
+        "source": "EMJ",
+        "image": "https://www.emjreviews.com/wp-content/uploads/2026/12/AdobeStock_1216492168_821x497.jpg",
+        "publishedAt": "2026-12-09T11:59:57Z",
         "category": "health",
-        "summary": "Dietary fiber plays a crucial role in health, with various types offering distinct benefits. To maximize these advantages, it's essential to prioritize specific fibers based on individual health goals. For example, soluble fiber can aid in weight management and heart health, while insoluble fiber supports digestive health. Understanding these differences helps in making informed dietary choices for improved overall well-being.",
-        "wordCount": 60
-      },
-      {
-        "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
-        "url": "https://www.thehindu.com/news/international/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting/article71792837.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/61qpgx/article71792900.ece/alternates/LANDSCAPE_1200/2026-12-08T163139Z_716880124_RC2BQOATZTQA_RTRMADP_3_HEALTH-EBOLA-CONGO-USA.JPG",
-        "publishedAt": "2026-12-08T16:50:23Z",
-        "category": "health",
-        "summary": "The World Health Organization (WHO) has warned that ongoing armed conflict in eastern Congo may lead to a resurgence of Ebola cases in areas where the outbreak was previously under control. The fighting could hinder response efforts and jeopardize the safety of communities already affected by the disease, according to a WHO official's statement on December 8, 2026.",
+        "summary": "A recent study found that older adults with psoriasis experienced fewer cardiovascular events when treated with methotrexate or TNF inhibitors. Psoriasis is associated with increased cardiovascular morbidity and mortality, suggesting that shared inflammatory pathways may contribute to these risks. The findings highlight the potential benefits of these treatments in managing both psoriasis and cardiovascular health in older patients.",
         "wordCount": 58
       },
       {
-        "title": "Jaslok Hospital claims improvement in Parkinson’s patients with gait freeze through change in brain implant setting",
-        "url": "https://www.thehindubusinessline.com/companies/jaslok-hospital-claims-improvement-in-parkinsons-patients-with-gait-freeze-through-change-in-brain-implant-setting/article71792303.ece",
-        "source": "BusinessLine",
-        "image": "https://bl-i.thgim.com/public/incoming/5zukfl/article71792733.ece/alternates/LANDSCAPE_1200/IMG_iStock-1331692557.jp_2_1_G79IBV8P.jpg",
-        "publishedAt": "2026-12-08T16:00:39Z",
+        "title": "Subcutaneous IL-23 Inhibitor Induction for Moderately to Severely Active Crohn’s Disease",
+        "url": "https://www.emjreviews.com/gastroenterology/symposium/subcutaneous-il-23-inhibitor-induction-for-moderately-to-severely-active-crohns-disease/",
+        "source": "EMJ",
+        "image": "https://www.emjreviews.com/wp-content/uploads/2026/12/Gastro_SRA_Subcutaneous-IL-23-Inhibitor-Induction-for-Moderately-to-Severely-Active-Crohns-Disease_Web.jpg",
+        "publishedAt": "2026-12-09T11:39:56Z",
         "category": "health",
-        "summary": "Jaslok Hospital in Mumbai reports a breakthrough in treating gait freeze and tremors in Parkinson’s patients by adjusting the settings of existing deep brain stimulation (DBS) implants. This change in anodic stimulation has shown improvement without requiring additional surgery. The findings are based on a clinical study, marking a significant advancement in non-invasive treatment options for Parkinson’s symptoms.",
-        "wordCount": 58
+        "summary": "A recent presentation at the American College of Gastroenterology Annual Meeting 2026 discussed the use of subcutaneous IL-23 inhibitors for treating moderately to severely active Crohn’s Disease (CD). CD is a chronic inflammatory bowel disease that leads to significant bowel damage and affects patients' quality of life. The study highlights potential therapeutic advancements in managing this condition.",
+        "wordCount": 57
+      },
+      {
+        "title": "Next-generation tuberculosis vaccines",
+        "url": "https://www.insightsonindia.com/2026/12/09/next-generation-tuberculosis-vaccines/",
+        "source": "INSIGHTS IAS",
+        "image": "https://www.insightsonindia.com/wp-content/uploads/2015/09/cropped-cropped-FullSizeRender-6-32x32.jpg",
+        "publishedAt": "2026-12-09T10:50:20Z",
+        "category": "health",
+        "summary": "On December 8, 2026, the WHO-ICMR Global Stakeholder Summit in New Delhi emphasized the need for sustainable financing and equitable access to next-generation tuberculosis (TB) vaccines. Key vaccines discussed include M72/AS01E and MTBVAC, addressing limitations of the BCG vaccine. The summit aimed to enhance vaccine development and address India's significant tuberculosis burden for UPSC preparation.",
+        "wordCount": 55
       }
     ],
     "science": [
       {
-        "title": "The same physics that holds matter together could explain why the universe is expanding faster",
-        "url": "https://www.plataformamedia.com/en/2026/12/09/the-same-physics-that-holds-matter-together-could-explain-why-the-universe-is-expanding-faster/",
-        "source": "Plataforma Media",
-        "image": "https://cdn.plataformamedia.com/2021/08/espaco.jpg",
-        "publishedAt": "2026-12-08T20:25:21Z",
+        "title": "Tardigrades Could Survive on Mars for Over 1,000 Years, but Toxic Soil and Radiation Are Weak Points",
+        "url": "https://finance.biggo.com/news/f48bd70b-fcc7-4b31-be8b-3d6c13a49ea1",
+        "source": "BigGo Finance",
+        "image": "https://img.biggo.com/mR03Ge3yXmYMy3HfRg9COJ4Dbz_Ne1kBAheQy-xALL0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2Y0OGJkNzBiLWZjYzctNGIzMS1iZThiLTNkNmMxM2E0OWVhMV8xNzk2ODE5NTI5X2RlZmF1bHQuanBn.jpg",
+        "publishedAt": "2026-12-09T12:25:00Z",
         "category": "science",
-        "summary": "Researchers from the University of British Columbia and the University of Sheffield have proposed a new explanation for dark energy. They suggest that the force holding atomic nuclei together may also drive the universe's accelerating expansion. This theory could potentially resolve the mystery without the need for new particles or unknown fields, offering a fresh perspective on cosmic expansion.",
-        "wordCount": 59
+        "summary": "An international research team found that tardigrades, microscopic organisms known for their resilience, could survive in a dormant state on Mars for over 1,000 years. Experiments exposed them to simulated Martian soil and atmosphere. Despite their durability, the study identified toxic soil and radiation as significant challenges to their survival on the planet.",
+        "wordCount": 53
       },
       {
-        "title": "A topotactic phase transition in the uranium oxide system",
-        "url": "https://www.nature.com/articles/s43246-026-01401-9?error=cookies_not_supported&code=466153ee-7a80-4e31-838e-71fb46ba5d88",
-        "source": "Nature",
-        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-        "publishedAt": "2026-12-08T18:37:58Z",
+        "title": "How a brain surgery left a man seeing cat features on humans",
+        "url": "https://theprint.in/science/how-a-brain-surgery-left-a-man-seeing-cat-features-on-humans/3122116/",
+        "source": "ThePrint",
+        "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/facial-distortion.png",
+        "publishedAt": "2026-12-09T12:17:15Z",
         "category": "science",
-        "summary": "Researchers have demonstrated a reversible topotactic phase transition in uranium oxides, transforming cubic UO2 into orthorhombic U3O8 using polyepitaxial thin film deposition. This transition involves over 35% expansion/contraction and clarifies a long-standing puzzle in crystallography. The findings enhance understanding of crystallographic transformations and may be applicable to other compounds, advancing knowledge in important physico-chemical processes.",
-        "wordCount": 55
+        "summary": "A Dartmouth-led study reports on a 28-year-old man named Karl who developed a rare condition following brain surgery. Each morning, the first face he sees imprints on all subsequent faces throughout the day, causing him to perceive people as cat-human hybrids. This phenomenon significantly alters his visual perception, highlighting the complexities of brain function and face recognition.",
+        "wordCount": 57
       },
       {
-        "title": "Nonlinear optical response of astaxanthin and lycopene adsorbed on a bare Ag18 cluster modelled by DFT and TD-DFT",
-        "url": "https://www.nature.com/articles/s41598-026-83599-9?error=cookies_not_supported&code=3ec9e97c-d87f-4f21-832e-a689e1fdfb6d",
-        "source": "Nature",
-        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-        "publishedAt": "2026-12-08T17:55:43Z",
+        "title": "ESA Seeks €260M to Launch European Human Spaceflight Programme",
+        "url": "https://www.globalbankingandfinance.com/esa-open-contributions-countries-build-human-spaceflight/",
+        "source": "Global Banking & Finance Review",
+        "image": "https://www.globalbankingandfinance.com/i/cloud-64f470c9-dd91-4968-8044-ad8d7ec702ee/width=1200,height=630,quality=80,format=auto,fit=cover/",
+        "publishedAt": "2026-12-09T11:56:55Z",
         "category": "science",
-        "summary": "This study investigates the adsorption of carotenoids lycopene and astaxanthin on a neutral Ag18 nanocluster, focusing on their optical response and nonlinear optical (NLO) properties. Lycopene binds via a terminal olefinic carbon, while astaxanthin coordinates through its carbonyl oxygen. The findings reveal relationships between carotenoid functional groups, adsorption geometry, and NLO response, providing insights for designing optical materials.",
-        "wordCount": 58
+        "summary": "The European Space Agency (ESA) is seeking €260 million to initiate a human spaceflight program. This funding will support the development of a crewed spacecraft, enhancing Europe’s capabilities in space exploration. The initiative aims to achieve greater autonomy in space missions and decrease dependence on United States providers for crewed spaceflight services.",
+        "wordCount": 52
       }
     ],
     "entertainment": [
       {
-        "title": "Horoscope Today: December 9, 2026",
-        "url": "https://www.vogue.in/content/horoscope-today-december-9-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
-        "publishedAt": "2026-12-09T00:30:00Z",
+        "title": "Ranveer Singh's 'Dhurandhar: The Revenge' beats Ranbir Kapoor's 'Ramayana' to claim the crown of 2026's most popular film, with 'Bethlehem Kudumba Unit' the only Malayalam film to make the cut",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-singhs-dhurandhar-the-revenge-beats-ranbir-kapoors-ramayana-to-claim-the-crown-of-2026s-most-popular-film-with-bethlehem-kudumba-unit-the-only-malayalam-film-to-make-the-cut/articleshow/136592066.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136592500,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-09T12:15:00Z",
         "category": "entertainment",
-        "summary": "Tonight's new moon in Sagittarius influences Aries, encouraging adaptability and growth. Ideas or possibilities initiated during Aries season are now entering a phase of development. This lunar event prompts reflection and action, urging individuals to embrace change and pursue new opportunities. Each zodiac sign may experience unique insights and guidance based on their astrological alignments during this time.",
-        "wordCount": 58
-      },
-      {
-        "title": "Gemini Horoscope Today: December 9, 2026",
-        "url": "https://www.vogue.in/content/gemini-horoscope-today-december-9-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e04cf280aa95e93d0629/16:9/w_1280,c_limit/3-Gemini_16;9.png",
-        "publishedAt": "2026-12-09T00:20:00Z",
-        "category": "entertainment",
-        "summary": "On December 9, 2026, Gemini individuals are encouraged to reflect on their challenging journey since 2012. Despite facing numerous obstacles, they are urged to continue moving forward. The horoscope suggests that while life has presented difficulties, resilience is key. Embracing the lessons learned during tough times may lead to personal growth and a brighter outlook ahead.",
+        "summary": "Ranveer Singh's film 'Dhurandhar: The Revenge' has been named the most popular Indian movie of 2026, surpassing Ranbir Kapoor's 'Ramayana.' Additionally, 'Pritam and Pedro' topped the streaming chart. The rankings were released by a website detailing the most popular Indian movies and web series for the year, with 'Bethlehem Kudumba Unit' being the sole Malayalam entry.",
         "wordCount": 56
       },
       {
-        "title": "Libra Horoscope Today: December 9, 2026",
-        "url": "https://www.vogue.in/content/libra-horoscope-today-december-9-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e04d23f3d66ec7d06816/16:9/w_1280,c_limit/8-Libra_16;9.png",
-        "publishedAt": "2026-12-09T00:20:00Z",
+        "title": "New Details Emerge After Rs 50,000-Clothes Stolen From Janhvi Kapoor's Home",
+        "url": "https://www.ndtv.com/india-news/man-who-stole-janhvi-kapoors-clothes-is-mentally-distressed-says-mother-12439819",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/6ul7gh03e_janhvi-kapoors-home_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-09T11:40:15Z",
         "category": "entertainment",
-        "summary": "On December 9, 2026, Libra individuals are encouraged to reflect on their personal growth over the past year. They have confronted their fears and embraced their true selves. The upcoming new moon is expected to bring a sense of groundedness and completion, suggesting a time for renewal and self-acceptance as they move forward in their journey.",
-        "wordCount": 56
+        "summary": "Nitish Sadanandan Kalarickal, a 33-year-old driver from Kerala, was arrested for stealing Rs 50,000 worth of clothes from actress Janhvi Kapoor's home in Mumbai. Police discovered a photo of Kapoor as his phone wallpaper, suggesting possible obsession. Kalarickal's mother attributed his actions to mental distress, raising concerns about his psychological state during the incident.",
+        "wordCount": 54
+      },
+      {
+        "title": "Katrina Kaif kisses Vicky Kaushal in a rare romantic PIC as they celebrate 5th wedding anniversary, netizens call them, 'most beautiful couple' - See inside",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/katrina-kaif-kisses-vicky-kaushal-in-a-rare-romantic-pic-as-they-celebrate-5th-wedding-anniversary-netizens-call-them-most-beautiful-couple-see-inside/articleshow/136590478.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136590947,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-09T11:27:00Z",
+        "category": "entertainment",
+        "summary": "Katrina Kaif and Vicky Kaushal are celebrating their fifth wedding anniversary. Vicky shared an unseen picture of the couple in the morning, while Katrina posted a series of rare romantic photos on Instagram to commemorate the occasion. Netizens have praised the couple, calling them the \"most beautiful couple.\" The couple's anniversary celebration has garnered significant attention online.",
+        "wordCount": 57
       }
     ]
   }
