@@ -1,228 +1,218 @@
 {
-  "updatedAt": "2026-12-13T12:31:27.063Z",
+  "updatedAt": "2026-12-14T00:31:22.715Z",
   "categories": {
     "world": [
       {
-        "title": "From tech giants to varsities, 54k US employers reliant on H-1B visa talent",
-        "url": "https://timesofindia.indiatimes.com/world/us/from-tech-giants-to-varsities-54k-us-employers-reliant-on-h-1b-visa-talent/articleshow/136689495.cms",
+        "title": "Rishi Sunak hints at contesting 2029 UK general election, says voters' support made decision easy",
+        "url": "https://timesofindia.indiatimes.com/world/uk/rishi-sunak-hints-at-contesting-2029-uk-general-election-says-voters-support-made-decision-easy/articleshow/136700258.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136689510,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-12T21:20:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136700527,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T12:01:00Z",
         "category": "world",
-        "summary": "Over 54,000 employers in the U.S., including tech companies and universities, rely on H-1B visa talent, highlighting its significant role in the economy. The H-1B visa program is pivotal in discussions surrounding skilled immigration and outsourcing. Starting February 2027, the U.S. will increase wage thresholds for H-1B visas and green cards, impacting employers and foreign workers.",
-        "wordCount": 56
+        "summary": "Former British Prime Minister Rishi Sunak has announced his intention to contest the upcoming UK general election in 2029. He cited the warmth and ongoing support from voters in North Yorkshire as a significant factor in his decision. Sunak's commitment to run reflects his confidence in his connection with constituents and his desire to continue serving in a political capacity.",
+        "wordCount": 60
       },
       {
-        "title": "Trump to sign Vietnam trade deal, host Xi for private dinner at G20 summit; India announcement possible",
-        "url": "https://timesofindia.indiatimes.com/world/us/trump-to-sign-vietnam-trade-deal-host-xi-for-private-dinner-at-g20-summit-india-announcement-possible/articleshow/136689044.cms",
+        "title": "'Won't sell illusions': Israel's new FM says Palestinian state not feasible in the coming years",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/wont-sell-illusions-israels-new-fm-says-palestinian-state-not-feasible-in-the-coming-years/articleshow/136700354.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136689075,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-12T19:49:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136700354,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T12:00:00Z",
         "category": "world",
-        "summary": "US President Donald Trump is set to sign a trade agreement with Vietnam during the G20 summit. Additionally, he will host Chinese President Xi Jinping for a private dinner at the summit's conclusion. Discussions may also include potential announcements regarding India. The events highlight ongoing diplomatic engagements between the United States, Vietnam, and China amid global economic considerations.",
-        "wordCount": 58
+        "summary": "Israel's new foreign minister, Yair Lapid, stated on Saturday that the establishment of a Palestinian state is not feasible in the near future. He attributed this stance to ongoing security concerns and insufficient public support within Israel. Lapid emphasized that he would not promote unrealistic expectations regarding the peace process or the creation of a Palestinian state.",
+        "wordCount": 57
       },
       {
-        "title": "Su-57 Fifth Gen. Fighter Chief Test Pilot Ranks Flight Performance Against Su-27, Su-30, Su-35",
-        "url": "https://militarywatchmagazine.com/article/su57-fifth-gen-chief-test-pilot-ranks-flight-performance",
-        "source": "Military Watch Magazine",
-        "image": "https://militarywatchmagazine.com/storage/media/0025/25838/conversions/87gu-og.jpg",
-        "publishedAt": "2026-12-12T18:50:00Z",
+        "title": "Netanyahu supporters flood Tel Aviv streets, demand ouster of new Israel government",
+        "url": "https://indianexpress.com/article/world/israel-tel-aviv-protests-benjamin-netanyahu-supporters-clash-police-gadi-eisenkot-government-11003888/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2026/12/Israel-protest-new.jpg",
+        "publishedAt": "2026-12-13T11:55:52Z",
         "category": "world",
-        "summary": "At the Zhuhai Air Show, Sukhoi chief test pilot Sergey Bogodan compared the flight performance of the new Su-57 fifth generation fighter with earlier Russian models, including the Su-27, Su-30, and Su-35. He highlighted the advancements in the Su-57's capabilities, emphasizing its superior maneuverability and technology, which enhance its effectiveness in modern aerial combat scenarios.",
-        "wordCount": 55
+        "summary": "Supporters of former Prime Minister Benjamin Netanyahu protested in Tel Aviv against Prime Minister Gadi Eisenkot's new government. Demonstrators blocked highways and clashed with police, resulting in injuries to five officers, including one struck by stones. The crowd set off fireworks and chanted anti-Arab slogans, highlighting tensions surrounding the current political landscape in Israel.",
+        "wordCount": 54
       }
     ],
     "business": [
       {
-        "title": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
-        "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_lxpykiim98.jpg",
-        "publishedAt": "2026-12-13T00:00:00Z",
+        "title": "Why are coffee prices falling ahead of the harvest season, worrying Kodagu planters?",
+        "url": "https://www.kodaguexpress.com/article/why-are-coffee-prices-falling-ahead-of-the-harvest-season-wo",
+        "source": "The Kodagu Express",
+        "image": "https://wmdyifydvvtbnwloiifm.supabase.co/storage/v1/object/public/story-images/f2cfa4bb-a0d6-41b0-bdde-a86366c1a1d1/1797164337580-coffee-loss-price-fall.webp",
+        "publishedAt": "2026-12-13T12:20:43Z",
         "category": "business",
-        "summary": "IATA reports that airlines will face an 18% increase in fuel spending in 2027, primarily due to the expiration of inexpensive hedges that previously mitigated costs. Although jet fuel prices are expected to rise by less than 4%, the end of these hedges, linked to crude oil, will significantly impact overall fuel expenses for airlines.",
+        "summary": "Coffee prices in Karnataka have dropped by 5-19% since the start of the 2026-27 marketing year, with robusta prices falling to Rs 8,000-Rs 7,000 per bag in Kodagu. This decline, attributed to a broader downturn in the international market, has raised concerns among growers as they approach the harvesting season, impacting their financial outlook.",
+        "wordCount": 54
+      },
+      {
+        "title": "Meet Priyanka Naithani, the 27-year-old entrepreneur who teamed up with her mother to make compostable plastics break down from within; their US startup secured $300,000 and she made Forbes 30 Under 3",
+        "url": "https://timesofindia.indiatimes.com/world/us/meet-priyanka-naithani-the-27-year-old-entrepreneur-who-teamed-up-with-her-mother-to-make-compostable-plastics-break-down-from-within-their-us-startup-secured-300000-and-she-made-forbes-30-under-30/articleshow/136676972.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136677064,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T10:30:00Z",
+        "category": "business",
+        "summary": "Priyanka Naithani, a 27-year-old entrepreneur, has partnered with her mother to develop compostable plastics that can decompose without needing industrial composting facilities. Their startup has secured $300,000 in funding, and Naithani has been recognized in Forbes' 30 Under 30 list. This innovation aims to enhance the environmental benefits of compostable materials in various settings.",
+        "wordCount": 54
+      },
+      {
+        "title": "A 16-Year-Old Built An AI Side Hustle Overnight-It Made $23,000 In 24 Hours",
+        "url": "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652",
+        "source": "NDTV Profit",
+        "image": "https://c.ndtvimg.com/2026-12/clyxojpep_ai_625x300_13_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-13T10:14:39Z",
+        "category": "business",
+        "summary": "A 16-year-old from Idaho, Evan Coxon, developed a web app called Ride FX using Higgsfield AI, allowing users to upload videos and receive AI-generated versions. The app generated nearly $23,000 in sales within 24 hours, according to CNBC. Although sales have since declined, Coxon intends to replicate this success with new projects in the future.",
         "wordCount": 55
-      },
-      {
-        "title": "3 Engineering stocks eye robotics and physical AI. One already has Rs 900 cr in orders",
-        "url": "https://www.financialexpress.com/market/stock-insights/3-engineering-stocks-eye-robotics-and-physical-ai-one-already-has-rs-900-cr-in-orders/4408280/",
-        "source": "The Financial Express",
-        "image": "https://images.financialexpressdigital.com/2026/12/tobo.jpg",
-        "publishedAt": "2026-12-12T23:45:00Z",
-        "category": "business",
-        "summary": "Three Indian engineering companies are expanding into robotics and physical AI as the market grows. One company, a leader in automotive components and precision engineering, has secured orders worth Rs 900 crore. These firms are developing capabilities in the evolving robotics and automation ecosystem, aiming to capitalize on the increasing demand for humanoids and industrial automation solutions.",
-        "wordCount": 57
-      },
-      {
-        "title": "Mercedes Halted This SUV In India Last Year; Now It Returns With 631 Km Electric Range, 320 KW Charging, At A Price Of...",
-        "url": "https://www.news18.com/auto/mercedes-halted-this-suv-in-india-last-year-now-it-returns-with-631-km-electric-range-320-kw-charging-at-a-price-of-ws-lrt-10464471.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/12/3116091_1797104781510-1200x675.jpg",
-        "publishedAt": "2026-12-12T19:50:32Z",
-        "category": "business",
-        "summary": "Mercedes-Benz is set to reintroduce the second-generation GLB EV in India, featuring a 631 km electric range and 320 kW charging capabilities. The vehicle, which was previously halted in the market, will be showcased at the Bharat Mobility Global Expo scheduled for February 2027. Pricing details have not yet been disclosed.",
-        "wordCount": 51
       }
     ],
     "technology": [
       {
-        "title": "I stopped chasing Snapdragon benchmarks after a year with my Pixel 9 Pro XL proved reliability wins",
-        "url": "https://www.androidpolice.com/i-stopped-chasing-snapdragon-benchmarks-after-a-year-with-my-pixel-9-pro-xl-proved-reliability-wins/",
-        "source": "Android Police",
-        "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/08/google-pixel-9-pro-xl-cameras-on-the-back-showing-the-g-logo.jpg?w=1600&h=900&fit=crop",
-        "publishedAt": "2026-12-12T22:00:10Z",
+        "title": "Samsung Galaxy S27 Ultra: Privacy Display may get a substantial upgrade after all",
+        "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-Privacy-Display-may-get-a-substantial-upgrade-after-all.1476824.0.html",
+        "source": "Notebookcheck",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Ultra-Privacy-Display-doch-mit-substantiellem-Upgrade.jpg",
+        "publishedAt": "2026-12-13T07:45:00Z",
         "category": "technology",
-        "summary": "After a year with the Google Pixel 9 Pro XL, the author shifted focus from chasing Snapdragon benchmarks to valuing reliability. Previously, they prioritized processor performance, influenced by many Android users who revered benchmark scores. However, the experience with the Pixel demonstrated that consistent performance outweighs the need for the fastest device, leading to a change in perspective.",
-        "wordCount": 58
-      },
-      {
-        "title": "All map locations in Sea of Sorrow (Hollow Knight Silksong)",
-        "url": "https://www.sportskeeda.com/esports/all-map-locations-sea-sorrow-hollow-knight-silksong",
-        "source": "Sportskeeda",
-        "image": "https://staticg.sportskeeda.com/editor/2026/12/33cef-17971083463296-1920.jpg",
-        "publishedAt": "2026-12-12T21:00:00Z",
-        "category": "technology",
-        "summary": "The Sea of Sorrow DLC in Hollow Knight Silksong features numerous islands, reefs, and shipwrecks, presenting various map locations for players to explore. Accessing these locations can be achieved through different methods, including purchasing a map bundle from a vendor. Players will need to navigate the diverse terrain to fully experience the content offered in this expansion.",
+        "summary": "Samsung's upcoming Galaxy S27 Ultra may feature significant enhancements to its Privacy Display, according to a recent leaker. This upgrade aims to improve screen privacy for users, particularly in public settings. The Galaxy S26 Ultra was the first to incorporate this technology, allowing users to activate it manually or automatically to protect sensitive information, despite some trade-offs.",
         "wordCount": 57
       },
       {
-        "title": "RX 7900 XTX With the vodka-RDNA fork, it achieved 41 FPS in Grand Theft Auto VI with ray tracing at 1080p.",
-        "url": "https://en.gamegpu.com/news/igry/rx-7900-xtx-s-forkom-vodka-rdna-pokazala-41-fps-v-grand-theft-auto-vi-s-trassirovkoj-luchej-v-1080p",
-        "source": "GameGPU",
-        "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/12/maxbolts_056_gpu.webp#joomlaImage://local-images/1_2026/NEWS/Q4/Dec/12/maxbolts_056_gpu.webp?width=1920&height=1080",
-        "publishedAt": "2026-12-12T19:13:19Z",
+        "title": "Update Now to Stay Safe",
+        "url": "https://dailypioneer.com/technology/cert-in-issues-critical-chrome-warning-flags-security-flaws-in-microsoft-products",
+        "source": "The Pioneer",
+        "image": "https://media.assettype.com/dailypioneer%2Fimport%2Fuploads%2F2020%2Fstory%2Fimages%2Fmedium%2FR300_update-google-chrome-browser-now-to-avoid-hackers--cert-in-2020-07-21.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-13T07:08:30Z",
         "category": "technology",
-        "summary": "An independent developer, VGLALALA, released a vodka-RDNA fork that resolves shader crashes in Grand Theft Auto VI on AMD Radeon graphics cards. The RX 7900 XTX achieved 41.6 FPS with ray tracing at 1080p while running the console version of the game designed for Xbox Series. This development enhances compatibility for PC gamers using AMD hardware.",
-        "wordCount": 56
+        "summary": "India's cybersecurity agency CERT-In has issued a critical warning regarding vulnerabilities in Google Chrome and several Microsoft products. Users are urged to update their software immediately to mitigate risks of cyberattacks and data breaches. The alerts highlight the potential for attackers to exploit these weaknesses, emphasizing the importance of prompt action to ensure digital safety.",
+        "wordCount": 55
+      },
+      {
+        "title": "Samsung Galaxy S27 Ultra launch: 5,700mAh battery, 60W charging and upgraded privacy display tipped",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/technology/samsung-galaxy-s27-ultra-launch-5-700mah-battery-60w-charging-and-upgraded-privacy-display-tipped-article-14102603.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/03/20260311081450_r434.jpeg",
+        "publishedAt": "2026-12-13T06:44:21Z",
+        "category": "technology",
+        "summary": "The Samsung Galaxy S27 Ultra is expected to feature a 5,700mAh silicon-carbon battery and 60W wired charging. Additionally, it will include an upgraded privacy display. Reports indicate that larger battery cells are currently being tested for the upcoming Galaxy S28 model. These enhancements aim to improve performance and user experience in Samsung's flagship smartphone line.",
+        "wordCount": 55
       }
     ],
     "sports": [
       {
-        "title": "'Your performances and methods will be questioned': Zaheer Khan's pointed take as Gautam Gambhir faces heat",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/your-performances-and-methods-will-be-questioned-zaheer-khans-pointed-take-as-gautam-gambhir-faces-heat/articleshow/136684146.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136684283,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-13T00:30:00Z",
+        "title": "BCCI issues advisory on media interactions following Gambhir PC",
+        "url": "https://www.cricbuzz.com/cricket-news/141263/bcci-issues-advisory-on-media-interactions-following-gambhir-pc-cricbuzzcom",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1146128/the-advisory-comes-in-the-aftermath-of-gambhirs-explosive-presser.jpg",
+        "publishedAt": "2026-12-13T12:22:30Z",
         "category": "sports",
-        "summary": "Zaheer Khan, former Indian cricketer, stated that criticism is an inherent aspect of a coach's responsibilities. He emphasized that coaches, including Gautam Gambhir, face continuous scrutiny regarding their decisions and performance outcomes. Khan's comments come amid Gambhir's recent challenges as a coach, highlighting the pressures associated with the role and the expectations placed on coaching staff in cricket.",
-        "wordCount": 58
-      },
-      {
-        "title": "USD 10,000 spent on knife, thousands more on gun skins: The curious world of chess champion Javokhir Sindarov",
-        "url": "https://timesofindia.indiatimes.com/sports/chess/usd-10000-spent-on-knife-thousands-more-on-gun-skins-the-curious-world-of-chess-champion-javokhir-sindarov/articleshow/136678545.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136680215,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-13T00:30:00Z",
-        "category": "sports",
-        "summary": "Chess champion Javokhir Sindarov has gained attention for spending USD 10,000 on a knife skin and thousands more on gun skins. His unique interests reflect a blend of gaming culture and chess. Sindarov's choices highlight the intersection of competitive gaming and personal expression, showcasing how players invest in virtual aesthetics alongside their skills in traditional games like chess.",
-        "wordCount": 58
-      },
-      {
-        "title": "‘He’s an incredible professional’ - Hansi Flick hails Jules Kounde and Barcelona’s subs after Malaga win",
-        "url": "https://www.barcablaugranes.com/barcelona-la-liga/140740/incredible-professional-hansi-flick-hails-jules-kounde",
-        "source": "Barca Blaugranes",
-        "image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2309535042.jpg?quality=90&strip=all&crop=0%2C10.72942653151%2C100%2C78.541146936981&w=1200",
-        "publishedAt": "2026-12-13T00:00:00Z",
-        "category": "sports",
-        "summary": "Hansi Flick praised Jules Kounde and Barcelona's substitutes following their victory over Malaga. He commended Kounde for his hard work and consistent performance in his first season, noting his positive attitude even when not on the field. Flick emphasized that Kounde embraces challenges and is progressing well, highlighting the player's professionalism and commitment to the team's success.",
+        "summary": "The Board of Control for Cricket in India (BCCI) has released a three-page advisory for players and support staff regarding media interactions. The guidelines emphasize the importance of avoiding personal remarks during press conferences. This advisory follows recent incidents, aiming to maintain professionalism and decorum in media engagements. The document outlines specific protocols to ensure appropriate communication.",
         "wordCount": 57
+      },
+      {
+        "title": "Barcelona academy talents in line for a first-team opportunity against Real Zaragoza - report",
+        "url": "https://barcauniversal.com/barcelona-academy-talents-in-line-for-a-first-team-opportunity-against-real-zaragoza-report/",
+        "source": "Barca Universal",
+        "image": "https://barcauniversal.com/wp-content/uploads/2026/12/fc-barcelona-v-rc-celta-de-vigo-laliga-ea-sports-2026-27-10-1000x600.jpg",
+        "publishedAt": "2026-12-13T12:15:48Z",
+        "category": "sports",
+        "summary": "Barcelona will face Real Zaragoza in the Copa del Rey on Tuesday, following their recent 6-0 victory over Malaga in La Liga. The team aims to assert their dominance in a tournament they last won in the 2024/25 season. Reports suggest that several academy talents may be given opportunities to play in this upcoming match.",
+        "wordCount": 55
+      },
+      {
+        "title": "India vs Sri Lanka, 1st ODI Live Updates: Ishan Kishan departs as SL script mini-comeback after Rohit, Virat wickets",
+        "url": "https://www.hindustantimes.com/cricket/india-vs-sri-lanka-1st-odi-live-score-ind-vs-sl-updates-today-match-december-13-from-visakhapatnam-101797144225677.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/CRICKET-IND-SRI-ODI-43_1797163097394_Giv1_1797163157714_3ep9_622f428c-6ec7-462e-83f2-7f323681dbe6_rjIu.jpg",
+        "publishedAt": "2026-12-13T12:08:58Z",
+        "category": "sports",
+        "summary": "In the 1st ODI between India and Sri Lanka, Ishan Kishan returned to the crease as India aimed for over 350 runs. However, the team's momentum slowed after the dismissals of key players, including Rohit Sharma and Virat Kohli. Sri Lanka capitalized on this situation, staging a mini-comeback as India struggled to maintain their scoring pace.",
+        "wordCount": 56
       }
     ],
     "health": [
       {
-        "title": "Can Toxic Air Aggravate Lupus And Rheumatoid Arthritis? Doctors Explain How Pollution Affects People With Autoimmune Diseases",
-        "url": "https://www.timesnownews.com/health/can-toxic-air-aggravate-lupus-and-rheumatoid-arthritis-doctors-explain-how-pollution-affects-people-with-autoimmune-diseases-article-156660263",
-        "source": "Times Now",
-        "image": "https://images.timesnownews.com/thumb/msid-156660258,thumbsize-99105,width-1280,height-720,resizemode-75/156660258.jpg",
-        "publishedAt": "2026-12-13T00:30:00Z",
+        "title": "Toxic air can worsen lupus and rheumatoid arthritis, doctors warn",
+        "url": "https://www.indianewsnetwork.com/en/toxic-air-can-worsen-lupus-rheumatoid-arthritis-doctors-warn-20261213",
+        "source": "India News Network",
+        "image": "https://www.jagranimages.com/images/2026/09/14/template/image/PM-25-rheumatoid-arthritis-1789366660390.webp",
+        "publishedAt": "2026-12-13T10:11:28Z",
         "category": "health",
-        "summary": "Winter air pollution can exacerbate symptoms in individuals with autoimmune diseases like lupus and rheumatoid arthritis. Toxic particles may intensify inflammation, leading to increased disease flares and heightened health risks. Doctors emphasize that while many experience mild irritation from pollution, those with autoimmune conditions may face more severe reactions, highlighting the need for awareness and protective measures.",
-        "wordCount": 57
+        "summary": "Doctors warn that air pollution can exacerbate autoimmune diseases, particularly lupus and rheumatoid arthritis. Polluted air increases inflammation and the risk of flare-ups for affected individuals. Symptoms like scratchy throats, watery eyes, and tight chests may intensify on hazy days, posing significant health risks for vulnerable patients. Awareness of these effects is crucial for managing these conditions effectively.",
+        "wordCount": 58
       },
       {
-        "title": "Diabetes Eye Health: 7 Warning Signs & Vision Loss Risks",
-        "url": "https://www.bhaskarenglish.in/lifestyle/news/diabetes-eye-health-signs-vision-loss-warning-symptoms-139966673.html",
-        "source": "Bhaskar English",
-        "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/1884/2026/12/12/zkk_diabetes_lead_to_the_loss_of_eyesigh_en_1797074818_66843.jpg",
-        "publishedAt": "2026-12-12T23:00:00Z",
+        "title": "Jaundice, fatigue and dark urine: Liver specialist shares warning signs you should not ignore",
+        "url": "https://www.hindustantimes.com/lifestyle/health/jaundice-fatigue-and-dark-urine-liver-specialist-shares-warning-signs-you-should-not-ignore-101797152517500.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/photo-1649073586373-b6d49022d567_1777119075518_1797152747562_eig2_36fc5817-5467-426e-909e-c23a0e625a9c_KsLJ.jpg",
+        "publishedAt": "2026-12-13T09:50:53Z",
         "category": "health",
-        "summary": "A report in The Lancet Diabetes & Endocrinology highlights that approximately 10.1 crore people in India have diabetes, a metabolic disorder characterized by elevated blood sugar levels. The article emphasizes the importance of recognizing seven warning signs related to diabetes eye health, as the condition can pose significant risks to eyesight. Consulting a specialist is advised for early intervention.",
-        "wordCount": 59
+        "summary": "Liver issues can manifest subtly, often overlooked as fatigue, discomfort, or low energy. Warning signs include jaundice, dark urine, appetite loss, upper-right abdominal pain, pale stools, swelling, and easy bruising. These symptoms may indicate liver trouble and should prompt medical consultation. Early detection is crucial, as liver disease can progress unnoticed until more severe symptoms develop.",
+        "wordCount": 56
       },
       {
-        "title": "The air we breathe at home: Why indoor air quality matters for our health more than we realise",
-        "url": "https://timesofindia.indiatimes.com/etimes/wellness/the-air-we-breathe-at-home-why-indoor-air-quality-matters-for-our-health-more-than-we-realise/articleshow/136674336.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136674367,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-12T22:30:00Z",
+        "title": "Perijove Variant Fuels COVID-19 Surge Across 21 US States, CDC Reports",
+        "url": "https://dailypioneer.com/world/new-omicron-descendant-perijove-variant-spreads-as-covid-19-rises-in-us",
+        "source": "The Pioneer",
+        "image": "https://media.assettype.com/dailypioneer%2Fimport%2Fuploads%2F2021%2Fstory%2Fimages%2Fmedium%2FR300_new-covid-19-variant-with-high-spike-mutations-confirmed-in-south-africa-2021-11-25.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-13T09:43:29Z",
         "category": "health",
-        "summary": "Indoor air quality significantly impacts health, often overlooked compared to outdoor pollution. While people notice external pollutants like vehicle smoke and factory emissions, the air inside homes can also be problematic. Factors such as dust, mold, and chemicals contribute to indoor air pollution, potentially leading to health issues. Awareness and improvement of indoor air quality are essential for overall well-being.",
-        "wordCount": 60
+        "summary": "The CDC reports a surge in COVID-19 infections across 21 US states, attributed to the new Omicron-descendant variant, Perijove. Data indicates rising infection trends and increased viral activity detected in wastewater surveillance. The findings highlight the variant's rapid spread, prompting health officials to monitor the situation closely as cases continue to rise in affected areas.",
+        "wordCount": 55
       }
     ],
     "science": [
       {
-        "title": "A microphone 115 meters under Yellowstone Lake caught 66 CO₂ bubble pings in three hours, clues that could help explain hydrothermal explosions",
-        "url": "https://timesofindia.indiatimes.com/world/us/a-microphone-115-meters-under-yellowstone-lake-caught-66-co-bubble-pings-in-three-hours-clues-that-could-help-explain-hydrothermal-explosions/articleshow/136653896.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136654583,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-12T20:30:00Z",
+        "title": "Turtle fossil found in Karnataka is from before India was part of Asia",
+        "url": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/sci-tech/science/9amf4i/article71810412.ece/alternates/LANDSCAPE_1200/ujvp_a_2728672_f0002_oc.jpg",
+        "publishedAt": "2026-12-13T10:03:52Z",
         "category": "science",
-        "summary": "A microphone positioned 115 meters beneath Yellowstone Lake recorded 66 CO₂ bubble pings within three hours. This data may provide insights into hydrothermal explosions in the area. The underwater hydrophone detected streams of rising CO₂ bubbles from the lake's hydrothermal floor, contributing to the understanding of geological activity in Yellowstone. The findings could have significant implications for volcanic research.",
-        "wordCount": 59
-      },
-      {
-        "title": "Could the Next Generation of Satellites Be Made Out of Wood?",
-        "url": "https://www.zmescience.com/space/could-the-next-generation-of-satellites-be-made-out-of-wood/",
-        "source": "ZME Science",
-        "image": "https://cdn.zmescience.com/wp-content/uploads/2026/12/WoodSatty-scaled.jpg",
-        "publishedAt": "2026-12-12T19:01:53Z",
-        "category": "science",
-        "summary": "Four wooden samples are set to spend six months outside the International Space Station to assess their durability in space conditions. The samples, measuring about four inches across, were included in a cargo shipment that arrived on December 1, which contained approximately 11,000 pounds of supplies and equipment. Researchers aim to evaluate the wood's strength after exposure.",
+        "summary": "A new turtle species fossil was discovered near Upparahatti village in Karnataka, dating back to a time when India was not part of Asia, approximately 66 million years ago. Researchers identified it as the fourth known member of the extinct turtle group Kurmademydini, providing insights into the evolution of animals on the Indian subcontinent during that period.",
         "wordCount": 57
       },
       {
-        "title": "Quantum chaos may turn one tiny part of system into precise stopwatch",
-        "url": "https://interestingengineering.com/science/quantum-chaos-precise-stopwatch",
-        "source": "Interesting Engineering",
-        "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/quantum-stopwatch.jpg",
-        "publishedAt": "2026-12-12T15:47:00Z",
+        "title": "Mycorrhiza: Types, Hosts and Colonisation Methods",
+        "url": "https://casrai.org/guides/mycorrhiza",
+        "source": "CASRAI",
+        "image": "https://casrai.org/api/og?title=Mycorrhiza%3A%20Types%2C%20Hosts%20and%20Colonisation%20Methods&eyebrow=Guide&type=guide",
+        "publishedAt": "2026-12-13T03:40:31Z",
         "category": "science",
-        "summary": "Research indicates that even in chaotic quantum systems, a small segment can maintain precise timing. As particles interact, information disperses, complicating predictions about the system's overall behavior. However, this study reveals that a specific portion of the system retains a sharp sense of time, potentially functioning as an effective stopwatch despite the surrounding unpredictability.",
+        "summary": "Mycorrhiza is a symbiotic relationship between plant roots and soil fungi, facilitating nutrient exchange, primarily phosphorus for carbon. There are four main types of mycorrhiza, with specific host plants. The article discusses methods for clearing, staining, and scoring root colonization, while also noting limitations of these methods in demonstrating certain aspects of mycorrhizal interactions.",
         "wordCount": 54
       }
     ],
     "entertainment": [
       {
-        "title": "Predictions for all sun signs from December 13 to 19",
-        "url": "https://www.deccanherald.com/astrology/weekly-horoscope-december-13-to-december-19-2026-check-horoscope-for-all-sun-signs-4252280",
-        "source": "Deccan Herald",
-        "image": "https://media.assettype.com/deccanherald%2F2026-12-12%2Fv4qopacu%2Fistockphoto-2254934631-612x612.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
-        "publishedAt": "2026-12-13T00:30:00Z",
+        "title": "Karan Johar reveals why 'Koffee With Karan' is ending despite 'huge' numbers; says actors are now afraid of PR nightmares and no longer candid",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-reveals-why-koffee-with-karan-is-ending-despite-huge-numbers-says-actors-are-now-afraid-of-pr-nightmares-and-no-longer-candid/articleshow/136699832.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136700042,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T11:39:00Z",
         "category": "entertainment",
-        "summary": "Astrological predictions for all twelve sun signs from December 13 to 19, 2026, are provided in a weekly horoscope. The forecast includes insights and guidance based on cosmic influences, highlighting significant events and themes for each sign. The predictions aim to help individuals navigate the week ahead with awareness of astrological trends affecting their lives.",
-        "wordCount": 55
+        "summary": "Filmmaker Karan Johar announced that the ninth season of 'Koffee With Karan' will be its last, despite strong ratings. He cited the increasing fear among celebrity guests of potential social media backlash as a reason for the decline in candid conversations. Johar noted that this shift has impacted the show's dynamic, leading to its conclusion after this season.",
+        "wordCount": 58
       },
       {
-        "title": "Horoscope Today: December 13, 2026",
-        "url": "https://www.vogue.in/content/horoscope-today-december-13-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
-        "publishedAt": "2026-12-13T00:30:00Z",
+        "title": "Living together but growing apart? Imtiaz Ali raises some uncomfortable questions about marriage",
+        "url": "https://timesofindia.indiatimes.com/relationships/living-together-but-growing-apart-imtiaz-ali-raises-some-uncomfortable-questions-about-marriage/articleshow/136699767.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136699767,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T11:34:00Z",
         "category": "entertainment",
-        "summary": "On December 13, 2026, horoscopes suggest that individuals should pay attention to the night sky and constellations. For Aquarius, there may be feelings of co-dependence, which could lead to discomfort. It is advised to reflect on these emotions and seek balance. Each sign is encouraged to connect with their astrological influences for guidance and self-awareness.",
-        "wordCount": 55
+        "summary": "Imtiaz Ali explores the complexities of marriage in his films, questioning the dynamics of relationships where partners live together yet may feel emotionally distant. He highlights the importance of friendship within marriage, emphasizing that strong bonds allow for open communication, support during difficult times, and the ability to navigate conflicts without fear of losing each other.",
+        "wordCount": 56
       },
       {
-        "title": "Aries Horoscope Today: December 13, 2026",
-        "url": "https://www.vogue.in/content/aries-horoscope-today-december-13-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/16:9/w_1280,c_limit/1-Aries_16;9.png",
-        "publishedAt": "2026-12-13T00:20:00Z",
+        "title": "Watch: ENA Reveals 2027 K-Drama Lineup With First Look Teaser",
+        "url": "https://www.soompi.com/article/1896742wpp/watch-ena-reveals-2027-k-drama-lineup-with-first-look-teaser",
+        "source": "Soompi",
+        "image": "https://0.soompi.io/wp-content/uploads/2026/12/13185610/ena-1-.png",
+        "publishedAt": "2026-12-13T11:31:20Z",
         "category": "entertainment",
-        "summary": "On December 13, 2026, Aries individuals are encouraged to adopt a broader perspective on current challenges. While feelings of disconnection from the cosmos and oneself may arise, it is important to recognize the support available. By zooming out and reassessing the situation, Aries can gain clarity and reconnect with their inner self and the universe.",
-        "wordCount": 55
+        "summary": "On December 12, ENA announced its 2027 K-drama lineup, showcasing a variety of upcoming stories. The announcement included a teaser that provided first looks at the new dramas set to premiere next year. Fans can anticipate a diverse range of narratives, highlighting ENA's commitment to delivering engaging content in the K-drama genre for the upcoming year.",
+        "wordCount": 56
       }
     ]
   }
