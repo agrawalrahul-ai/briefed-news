@@ -1,228 +1,218 @@
 {
-  "updatedAt": "2026-12-15T00:31:17.262Z",
+  "updatedAt": "2026-12-15T12:31:21.684Z",
   "categories": {
     "world": [
       {
-        "title": "Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast",
-        "url": "https://www.ndtv.com/world-news/satellite-images-show-houses-in-ruins-massive-damage-after-serbia-blast-12462348",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/33u5h6sa0_serbia-before-after_625x300_14_December_26.jpeg",
-        "publishedAt": "2026-12-14T12:20:54Z",
-        "category": "world",
-        "summary": "Satellite images reveal extensive destruction at the Prva Iskra explosives factory near Belgrade, Serbia, following early-morning blasts on Saturday. The explosions resulted in at least 14 fatalities and over 1,770 injuries. Before and after images depict numerous buildings reduced to rubble, with craters replacing structures. The incident has prompted investigations and responses from local authorities and emergency services.",
-        "wordCount": 58
-      },
-      {
-        "title": "'Deeply worrisome': MEA condemns attacks on commercial ships as 2 Indian sailors remain missing",
-        "url": "https://timesofindia.indiatimes.com/india/2-indian-crew-members-missing-after-vessel-incident-near-oman/articleshow/136727559.cms",
+        "title": "'He does not listen': World leaders slam Putin over Ukraine war at G20 plenary chaired by Trump",
+        "url": "https://timesofindia.indiatimes.com/world/europe/he-does-not-listen-world-leaders-slam-putin-over-ukraine-war-at-g20-plenary-chaired-by-trump/articleshow/136740043.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136727649,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-14T12:06:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136742701,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-14T22:30:00Z",
         "category": "world",
-        "summary": "The Ministry of External Affairs (MEA) condemned the attack on a UAE-flagged dhow near Khasab, Oman, which had 11 Indian crew members on board. Two Indian sailors remain missing following the incident. This attack is part of a troubling trend of assaults on commercial vessels with Indian nationals in the Gulf region, raising significant concerns for their safety.",
+        "summary": "World leaders criticized Russian President Vladimir Putin during the G20 summit in Florida, focusing on the ongoing Russia-Ukraine war. The discussions highlighted concerns over Putin's lack of engagement and responsiveness to international calls for peace. The summit, chaired by former President Donald Trump, underscored the significant tensions surrounding the conflict and the impact on global relations.",
+        "wordCount": 56
+      },
+      {
+        "title": "\"We Have Free Trade Access To 3.5 Billion Consumers\": Carney On India-Canada Deal",
+        "url": "https://www.ndtv.com/world-news/we-have-free-trade-access-to-3-5-billion-consumers-carney-on-india-canada-deal-12464601",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/i3wg0rya1_pm-modi-mark-carney_625x300_15_December_26.jpeg",
+        "publishedAt": "2026-12-14T22:02:19Z",
+        "category": "world",
+        "summary": "Canadian Prime Minister Mark Carney announced at the G20 Summit that Canada has secured over 50 trade agreements, providing access to 3.5 billion consumers and three-quarters of global GDP. He specifically thanked Indian Prime Minister Narendra Modi for their recent partnership in the trade deal. Carney highlighted the significance of these agreements in enhancing Canada’s global trade presence.",
         "wordCount": 58
       },
       {
-        "title": "Russia's Sarmat nuclear missile enters combat duty: What makes Putin's 'Satan II' so powerful?",
-        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/world/russia-s-sarmat-nuclear-missile-enters-combat-duty-what-makes-putin-s-satan-ii-so-powerful-article-14103500.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261214113747_russia-missile-2.jpg",
-        "publishedAt": "2026-12-14T11:38:17Z",
+        "title": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
+        "url": "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation",
+        "source": "Middle East Eye",
+        "image": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-defence-minister-AFP-2026.jpg",
+        "publishedAt": "2026-12-14T21:38:00Z",
         "category": "world",
-        "summary": "Russian President Vladimir Putin announced that the RS-28 Sarmat missile, known as Satan II, has officially entered combat duty. This missile is engineered to transport multiple nuclear warheads across intercontinental distances and plays a significant role in Russia's ongoing nuclear modernization efforts. The Sarmat is considered a crucial component of the country's strategic military capabilities.",
-        "wordCount": 55
+        "summary": "Saudi Arabia's defense minister expressed disappointment after receiving minimal support from the Trump administration to counter Houthi attacks. During discussions, President Trump emphasized the importance of Saudi Arabia joining the Abraham Accords, seeking normalization with Israel. The lack of concrete assurances for military assistance highlights ongoing tensions in the region and the complexities of U.S.-Saudi relations amid broader geopolitical interests.",
+        "wordCount": 60
       }
     ],
     "business": [
       {
-        "title": "Baba Kalyani Family Dispute : Supreme Court Proposes To Appoint Ex-CJI As Arbitrator",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-kalyani-family-dispute-mediation-failure-former-chief-justice-of-india-proposed-as-sole-arbitrator-gag-order-on-parties-no-mudslinging-562494",
-        "source": "Live Law",
-        "image": "https://www.livelaw.in/h-upload/2026/12/14/717390-babasaheb-neelkanth-kalyani-and-sc.jpg",
-        "publishedAt": "2026-12-14T11:48:19Z",
-        "category": "business",
-        "summary": "The Supreme Court proposed appointing a former Chief Justice of India as the sole arbitrator to address ongoing property disputes involving industrialist Babasaheb Neelkanth Kalyani, his sister Sugandha Hiremath, and other family members. This move aims to resolve the long-standing issues surrounding the family's property disagreements, which have persisted for an extended period.",
-        "wordCount": 53
-      },
-      {
-        "title": "Myntra faces potential $535 million penalty over alleged ‘dummy company’ used to bypass FDI rules",
-        "url": "https://www.moneycontrol.com/news/business/myntra-faces-potential-535-million-penalty-over-alleged-dummy-company-used-to-bypass-fdi-rules-14103519.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2024/06/20240627153836_flipkart1.jpg",
-        "publishedAt": "2026-12-14T11:26:19Z",
-        "category": "business",
-        "summary": "Myntra, a fashion retailer owned by Walmart, faces a potential penalty of $535 million for allegedly using a \"dummy company\" to circumvent foreign direct investment (FDI) regulations in India. The Enforcement Directorate (ED) has also implicated early investors, including Tiger Global and Accel, in violating these rules. Myntra must respond to the allegations by December 17.",
-        "wordCount": 56
-      },
-      {
-        "title": "Gold, Silver Rates Today December 14 Live Updates: MCX Silver Slips 2%, Gold 1%; Check City-Wise 24K, 22K, 18K Gold Prices, Silver Rates",
-        "url": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-14-check-18k-24k-22k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-12459701",
+        "title": "Seven Stocks To Buy Today, December 15: Ashok Leyland, Cams, Just Dial, M&M, And More",
+        "url": "https://www.ndtvprofit.com/markets/seven-stocks-to-buy-today-december-15-ashok-leyland-jk-tyre-coromandel-just-dial-cams-mahindra-and-mahindra-zydus-lifesciences-12464253",
         "source": "NDTV Profit",
-        "image": "https://c.ndtvimg.com/2026-12/7fwxxjkfs_gold-silver-live-rates_625x300_14_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-14T11:12:49Z",
+        "image": "https://c.ndtvimg.com/2026-12/jm2urkwd4_seven-stocks-to-buy-today_625x300_15_December_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-14T23:50:49Z",
         "category": "business",
-        "summary": "On December 14, gold and silver prices in India showed slight fluctuations. The price of 24-karat gold was reported at varying rates across major cities, including Delhi, Mumbai, Chennai, Kolkata, and Bengaluru. MCX silver prices decreased by 2%, while gold prices fell by 1%. Updates on 18K, 22K, and 24K gold rates were also provided.",
+        "summary": "Market analysts have recommended seven stocks to buy on December 15, 2026. The suggested stocks include Ashok Leyland, JK Tyre & Industries, Coromandel International, Just Dial, CAMS, Mahindra & Mahindra, and Zydus Lifesciences. These recommendations span various sectors, including automobile, tyre, fertiliser, internet services, financial services, and pharmaceuticals, indicating diverse investment opportunities for potential buyers.",
         "wordCount": 55
+      },
+      {
+        "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+        "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+        "source": "The Hindu",
+        "image": "https://th-i.thgim.com/public/incoming/xpwrxa/article71813786.ece/alternates/LANDSCAPE_1200/TH01-STANDALONEG3HGSB5AD.3.jpg.jpg",
+        "publishedAt": "2026-12-14T17:56:33Z",
+        "category": "business",
+        "summary": "Retail inflation in India rose to 6.2% in November 2026, marking a 25-month high and remaining above the Reserve Bank of India’s 6% tolerance level for the second consecutive month. Food inflation contributed significantly, reaching 9.04%. Meanwhile, wholesale inflation persisted in double digits at 11.9%, raising concerns about potential further tightening of monetary policy.",
+        "wordCount": 54
       }
     ],
     "technology": [
       {
-        "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon - 'don't wait too long,' recommends the firm's social media team",
-        "url": "https://tech.yahoo.com/computing/articles/sapphire-japan-warns-amd-radeon-122639883.html",
-        "source": "Yahoo Tech",
-        "image": "https://s.yimg.com/lo/mysterio/api/83e5b4b860edbd04eacc498dd4e71b3e8ce9c71cf945a0392dc6cbe511dd19be/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_hardware_319%2F6fda4600159944e3b8cf8c1f2b08426a.jpg",
-        "publishedAt": "2026-12-14T12:26:39Z",
+        "title": "NYT Strands hints and answers for Tuesday, December 15 (game #1017)",
+        "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-15-december-2026",
+        "source": "TechRadar",
+        "image": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
+        "publishedAt": "2026-12-15T00:00:00Z",
         "category": "technology",
-        "summary": "Sapphire Japan has indicated that prices for AMD Radeon graphics cards are likely to increase soon. The company's social media team advised customers not to delay their purchases, hinting at an impending price hike. This announcement follows ongoing fluctuations in the graphics card market, prompting consumers to consider buying before potential increases take effect.",
-        "wordCount": 54
+        "summary": "The New York Times Strands game, released on December 15, offers players a new word challenge similar to Wordle and Spelling Bee. The article provides hints and answers to assist players in solving game #1017, including a spangram. Additionally, it encourages readers to explore other word-based games like NYT Connections for further entertainment.",
+        "wordCount": 53
       },
       {
-        "title": "realme Reveals realme 17 Ultra Exterior Design With Rear Breathing Light and Metal Frame",
-        "url": "https://newswav.com/article/realme-reveals-realme-17-ultra-exterior-design-with-rear-breathing-light-an-A2612_puS4Bv",
-        "source": "Newswav",
-        "image": "https://ohsem.me/wp-content/uploads/2026/12/realme-17-ultra-design-kv.jpg",
-        "publishedAt": "2026-12-14T12:22:00Z",
+        "title": "Quordle hints and answers for Tuesday, December 15 (game #1786)",
+        "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-15-december-2026",
+        "source": "TechRadar",
+        "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
+        "publishedAt": "2026-12-15T00:00:00Z",
         "category": "technology",
-        "summary": "realme has unveiled the exterior design of its upcoming realme 17 Ultra in Kuala Lumpur on December 14, 2026. This model features a rear breathing light and a metal frame, marking it as the first \"Ultra\" variant in the brand's lineup. The announcement follows the recent introduction of realme's new brand slogan, \"Own Your Game.\"",
-        "wordCount": 55
-      },
-      {
-        "title": "Sattva Group partners with Pantone for six signature project colours",
-        "url": "https://www.afaqs.com/news/mktg/sattva-group-partners-with-pantone-for-six-signature-project-colours-12907707",
-        "source": "afaqs!",
-        "image": "https://img-cdn.publive.online/fit-in/1200x675/afaqs/media/media_files/2026/12/14/sattva-2026-12-14-17-39-34.jpg",
-        "publishedAt": "2026-12-14T12:16:53Z",
-        "category": "technology",
-        "summary": "Sattva Group has partnered with Pantone Color Institute to create six signature colours for its residential projects in Bengaluru and Hyderabad. Each project will feature a unique Pantone colour, name, and narrative, inspired by the local surroundings and heritage. This collaboration aims to enhance the identity of Sattva's developments, reflecting the cultural essence of the regions.",
+        "summary": "Quordle offers daily puzzles, with new games released at midnight in each time zone. Players may find themselves engaging with either the current day's puzzle or the previous day's. The article provides hints and answers for Quordle game #1786, along with access to past solutions. Users seeking assistance with clues can find support for their gameplay.",
         "wordCount": 56
+      },
+      {
+        "title": "Samsung's rollable phone could be called Z Flex",
+        "url": "https://www.androidpolice.com/samsungs-rollable-phone-could-be-called-z-flex/",
+        "source": "Android Police",
+        "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/10/samsung-galaxy-z-fold-8-and-ultra-stack-1.jpg?w=1600&h=900&fit=crop",
+        "publishedAt": "2026-12-14T23:11:43Z",
+        "category": "technology",
+        "summary": "Samsung is reportedly developing a rollable phone, potentially named Z Flex. This innovation follows the trend of rollable screens showcased by various brands at major tech events like CES and Mobile World Congress. While many of these devices remain concepts, Samsung's efforts indicate a significant advancement in mobile technology, aiming to create phones that can transform in functionality and design.",
+        "wordCount": 60
       }
     ],
     "sports": [
       {
-        "title": "Flick talks Espart, Pedri, Balde, Cubarsi, Gordon ahead of Real Zaragoza vs Barcelona",
-        "url": "https://barcauniversal.com/flick-talks-espart-pedri-balde-cubarsi-gordon-ahead-of-real-zaragoza-vs-barcelona/",
-        "source": "Barca Universal",
-        "image": "https://barcauniversal.com/wp-content/uploads/2026/08/birmingham-city-v-fc-barcelona-pre-season-friendly-7-1000x600.jpg",
-        "publishedAt": "2026-12-14T12:26:05Z",
-        "category": "sports",
-        "summary": "Hansi Flick announced that Barcelona will implement several changes for their Copa del Rey Round of 32 match against Real Zaragoza. He confirmed that Xavi Espart will not participate, despite returning to training. Additionally, Flick provided a positive update on Pedri, expressing hope that the midfielder will be available for the upcoming La Liga fixture on Saturday.",
-        "wordCount": 57
-      },
-      {
-        "title": "Vijay Hazare Trophy 2026 Highlights: Vaibhav Sooryavanshi Ton In Vain As Bihar Go Down Fighting vs TN",
-        "url": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-live-score-updates-rishabh-pant-vaibhav-sooryavanshi-mohammed-shami-12459787",
-        "source": "NDTV Sports",
-        "image": "https://c.ndtvimg.com/2026-11/j0pr968k_vaibhav-sooryavanshi_625x300_26_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-14T12:25:01Z",
-        "category": "sports",
-        "summary": "Bihar lost to Tamil Nadu by four runs in the Vijay Hazare Trophy 2026. Despite Vaibhav Sooryavanshi's impressive 102 runs off 42 balls and Piyush Singh's unbeaten 123, Bihar fell short. Tamil Nadu batted first, scoring 422/6, setting a challenging target. Bihar's efforts were commendable, but they could not secure the win in a thrilling contest.",
-        "wordCount": 56
-      },
-      {
-        "title": "From nightclub arrest to England recall: Brydon Carse returns to Test and ODI squads",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/from-nightclub-arrest-to-england-recall-brydon-carse-returns-to-test-and-odi-squads/articleshow/136726934.cms",
+        "title": "Vaibhav Sooryavanshi scripts history with unique List A hat-trick of sub-50-ball centuries",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshi-scripts-history-with-unique-list-a-hat-trick-of-sub-50-ball-centuries/articleshow/136736169.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136727284,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-14T11:54:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136736389,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-15T00:25:00Z",
         "category": "sports",
-        "summary": "England has recalled fast bowler Brydon Carse to their Test and ODI squads, nearly four months after his arrest following a nightclub incident in Derby. Carse, 31, returns to the senior international setup, highlighting his resilience and potential impact on the team. His inclusion comes as England prepares for upcoming matches, seeking to strengthen their bowling lineup.",
+        "summary": "Vaibhav Sooryavanshi, a 15-year-old captain from Bihar, has made history in List A cricket by achieving a unique hat-trick of centuries, each scored in under 50 balls. This remarkable feat highlights his exceptional batting skills and sets a new benchmark in the format. Sooryavanshi's performance has garnered attention and showcases his potential in the sport.",
+        "wordCount": 55
+      },
+      {
+        "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+        "url": "https://www.cricinfo.com/story/pathum-nissanka-signs-psl-remain-part-ipl-auction-1567033",
+        "source": "Cricinfo",
+        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/416700/416728.6.jpg",
+        "publishedAt": "2026-12-14T22:31:16Z",
+        "category": "sports",
+        "summary": "Pathum Nissanka, the Sri Lankan batter, has signed a three-season deal worth USD 1.2 million with Karachi Kings in the Pakistan Super League (PSL). Despite this commitment, he will still be eligible for the upcoming Indian Premier League (IPL) auction. Nissanka's addition to the Kings marks a significant move in his professional cricket career.",
+        "wordCount": 54
+      },
+      {
+        "title": "ACB warns of reciprocal NOC action over ECB's APL stance",
+        "url": "https://www.cricbuzz.com/cricket-news/141281/afghanistan-cricket-board-warns-of-reciprocal-noc-action-over-ecbs-apl-stance",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1063620/the-ecb-opted-against-granting-nocs-to-eight-players-from-taking-part-in-the-apl.jpg",
+        "publishedAt": "2026-12-14T17:40:07Z",
+        "category": "sports",
+        "summary": "The Afghanistan Cricket Board (ACB) announced it will deny No-Objection Certificates (NOCs) to its players for The Hundred if the England and Wales Cricket Board (ECB) continues to withhold NOCs from eight Afghan players for the Afghanistan Premier League (APL). This reciprocal action highlights ongoing tensions between the two cricket boards regarding player participation in international leagues.",
         "wordCount": 57
       }
     ],
     "health": [
       {
-        "title": "How Deep Brain Reorienting Helps Trauma Survivors",
-        "url": "https://m.rediff.com/news/report/mind-body-treatment-may-help-people-with-ptsd-study/20261214.htm",
-        "source": "Rediff.com",
-        "image": "https://im.rediff.com/worldrediff/pix/rediff_icon_red.png",
-        "publishedAt": "2026-12-14T12:27:01Z",
+        "title": "Abbott Launches Next Generation Hepatitis C Test",
+        "url": "https://www.tradingview.com/news/moodys:b2e32e504dc24:0-abbott-launches-next-generation-hepatitis-c-test/",
+        "source": "TradingView",
+        "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+        "publishedAt": "2026-12-14T23:40:42Z",
         "category": "health",
-        "summary": "A study on 'deep brain reorienting' (DBR) indicates it may assist trauma survivors with post-traumatic stress disorder (PTSD) in processing traumatic memories as past events. Involving 124 adults, the research found significant reductions in PTSD symptoms and enhanced brain connectivity following DBR sessions, providing new insights into addressing early physical and neurological responses to trauma.",
+        "summary": "Abbott has introduced the Alinity Anti-HCV Next assay in India, designed to enhance hepatitis C screening. This next-generation test aims to improve early detection of the virus, enabling laboratories to identify infections sooner. The initiative supports timely diagnosis and treatment, ultimately contributing to better health outcomes for patients affected by hepatitis C.",
+        "wordCount": 52
+      },
+      {
+        "title": "Winter Heart attacks Rise in Kashmir",
+        "url": "https://kashmirconvener.com/winter-heart-attacks-rise-in-kashmir/",
+        "source": "Kashmir Convener",
+        "image": "https://kashmirconvener.com/wp-content/uploads/2026/12/heart-attack-21-10-2024-1729479622-1024x576.jpg",
+        "publishedAt": "2026-12-14T17:29:08Z",
+        "category": "health",
+        "summary": "Kashmir is experiencing a rise in heart attack cases this winter, prompting concern from cardiologists about the increasing number of cardiac emergencies among younger individuals. The Health Minister has urged the public to take precautions, while specialists have highlighted deficiencies in emergency care facilities. The situation calls for improved awareness and better healthcare resources to address these rising health issues.",
+        "wordCount": 60
+      },
+      {
+        "title": "5 cheap and easy habits to ward off blood sugar spikes",
+        "url": "https://www.fox13news.com/news/5-cheap-easy-habits-ward-off-blood-sugar-spikes",
+        "source": "FOX 13 Tampa Bay",
+        "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1200/630/insulin-monitor-.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-14T17:10:37Z",
+        "category": "health",
+        "summary": "Research indicates that adopting five affordable habits can help prevent blood sugar spikes and lower the risk of type 2 diabetes. The CDC reports that around 115.2 million Americans have prediabetes, with 80% unaware of their condition. Projections suggest that by 2060, about 220,000 American children and teens will be diagnosed with type 2 diabetes.",
         "wordCount": 55
-      },
-      {
-        "title": "Why India’s healthcare system must rethink recovery and long",
-        "url": "https://www.expresshealthcare.in/news/why-indias-healthcare-system-must-rethink-recovery-and-long-term-care/456227/",
-        "source": "Express Healthcare",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/14171435/Vishal-Lathwal-CEO-Apollo-Homecare.jpg",
-        "publishedAt": "2026-12-14T11:44:44Z",
-        "category": "health",
-        "summary": "India’s healthcare system has improved access to medical treatment and hospital infrastructure, enhancing survival rates for previously life-threatening conditions. However, the focus on saving lives within hospitals often overshadows the need for comprehensive recovery strategies. Addressing post-treatment care and long-term health management is essential for ensuring sustained health outcomes and improving the overall effectiveness of the healthcare system.",
-        "wordCount": 58
-      },
-      {
-        "title": "Are bedtime sounds actually helpful for getting to sleep?",
-        "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
-        "source": "Psyche",
-        "image": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
-        "publishedAt": "2026-12-14T11:00:00Z",
-        "category": "health",
-        "summary": "Researchers are exploring the effectiveness of various sounds, including white noise and sonic devices, as sleep aids. Ana Carolina, a University of São Paulo researcher, struggles with insomnia, which has intensified over the years. The study aims to determine whether these auditory tools can improve sleep quality and help individuals like Ana find relief from their sleep difficulties.",
-        "wordCount": 58
       }
     ],
     "science": [
       {
-        "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
-        "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
-        "source": "European Spaceflight",
-        "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-Habitat.webp",
-        "publishedAt": "2026-12-14T11:57:58Z",
+        "title": "India’s prototype ‘mini’ neutrino observatory tracks elusive muons near the equator",
+        "url": "https://researchmatters.in/news/indias-prototype-mini-neutrino-observatory-tracks-elusive-muons-near-the-equator",
+        "source": "Research Matters",
+        "image": "https://researchmatters.in/tenancy/assets/uploads/2026/12/1797265565_observatory.webp",
+        "publishedAt": "2026-12-15T00:30:00Z",
         "category": "science",
-        "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement to develop a lunar habitat for NASA's planned Moon base. This agreement, signed on December 8 at the Italian Embassy in Washington, also allows Italy to secure flight opportunities for two of its astronauts. The collaboration aims to enhance international efforts in lunar exploration and habitation.",
-        "wordCount": 57
+        "summary": "India's prototype neutrino observatory has conducted a study on subatomic particles, revealing how Earth's magnetic equator acts as a protective barrier against space radiation. The research utilized an 85-tonne detector located in Madurai, Tamil Nadu, to track muons, which are produced by cosmic rays interacting with the atmosphere. This study enhances understanding of cosmic radiation's effects on Earth.",
+        "wordCount": 58
       },
       {
-        "title": "Valorization of orange peel waste through green hydrothermal synthesis of carbon nanoparticles with enhanced antibacterial activity",
-        "url": "https://www.nature.com/articles/s41598-026-80616-9?error=cookies_not_supported&code=f4855b37-479b-4b1e-83bd-69925bd9ecad",
-        "source": "Nature",
-        "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-80616-9/MediaObjects/41598_2026_80616_Fig1_HTML.png",
-        "publishedAt": "2026-12-14T11:57:08Z",
+        "title": "Ahmedabad: Stargazers camp out for meteor shower",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-stargazers-camp-out-for-meteor-shower/articleshow/136738860.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136738859,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-15T00:15:00Z",
         "category": "science",
-        "summary": "Carbon nanoparticles (CNPs) were synthesized from orange peel waste using a green hydrothermal method at 180 °C for 12 hours. Characterization confirmed their structural features, including notable antibacterial activity against various bacteria. The mechanism involves membrane disruption and oxidative stress. This study highlights the potential of orange peel-derived CNPs as a sustainable antimicrobial agent for healthcare and environmental applications.",
-        "wordCount": 59
+        "summary": "Stargazers from Ahmedabad and Surat camped in rural Gujarat to observe the Geminid meteor shower, seeking darker skies away from city light pollution. Events were organized by local clubs to promote astronomy. Kunj Patel, an Ahmedabad businessman, camped with friends and family in Rethal on Sanand-Nalsarovar Road to enjoy the celestial display peaking on December 13.",
+        "wordCount": 56
       },
       {
-        "title": "Science is pushing artificial intelligence while journals still use typewriters",
-        "url": "https://www.researchinformation.info/analysis-opinion/science-is-pushing-artificial-intelligence-while-its-journals-still-use-typewriters/",
-        "source": "Research Information",
-        "image": "https://www.researchinformation.info/wp-content/uploads/2026/12/Claudio_Nastruzzi.jpeg",
-        "publishedAt": "2026-12-14T10:57:49Z",
+        "title": "Scientists zero in on a nearby planet that could support life",
+        "url": "https://tech.yahoo.com/science/articles/scientists-zero-nearby-planet-could-220016427.html",
+        "source": "Yahoo Tech",
+        "image": "https://s.yimg.com/lo/mysterio/api/3df32ebba1ee7ad6e40691bf6b7f9bff43231559e5f6aee4ac2ccdead78cfcfb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgeekspin_390%2F7713e69ee565beed4de321ece9f7bf74.jpg",
+        "publishedAt": "2026-12-14T22:00:16Z",
         "category": "science",
-        "summary": "Research on artificial intelligence (AI) is rapidly advancing, with 6,090 review articles indexed by Scopus in 2026 alone. However, the publishing process remains outdated, as many academic journals still rely on traditional methods, likened to using typewriters. This disparity highlights the challenges in keeping pace with technological advancements in the field of AI research and publication practices.",
-        "wordCount": 57
+        "summary": "Scientists have identified Proxima b, a rocky planet located over four light-years from Earth, as a potential candidate for supporting life. It orbits Proxima Centauri, the closest star to our solar system. While the discovery of extraterrestrial life would be monumental, the environmental conditions on Proxima b are challenging, raising questions about its habitability for life as we know it.",
+        "wordCount": 60
       }
     ],
     "entertainment": [
       {
-        "title": "Nandi Awards 2012-2016 Winners List: Prabhas, SS Rajamouli Win Big",
-        "url": "https://www.ndtv.com/entertainment/nandi-awards-2012-2016-winners-list-prabhas-ss-rajamouli-win-big-12461953",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/0o6drlmgb_prabhas_625x300_14_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-14T12:14:41Z",
+        "title": "Horoscope Today: December 15, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-15-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-15T00:30:00Z",
         "category": "entertainment",
-        "summary": "The Nandi Awards for Telugu cinema from 2012 to 2016 were announced by the state government at a ceremony held at Dr BR Ambedkar Kala Vedika in Vijayawada. Notable winners include Prabhas and director SS Rajamouli, among others. The awards celebrate achievements in various categories, highlighting significant contributions to the Telugu film industry during this period.",
-        "wordCount": 56
+        "summary": "On December 15, 2026, horoscopes suggest a time of positive change for many zodiac signs. Individuals may experience a sense of fulfillment as previous efforts yield results. New opportunities may arise, accompanied by the arrival of supportive people in their lives. This period encourages embracing these developments and recognizing the potential for growth and success in various aspects.",
+        "wordCount": 58
       },
       {
-        "title": "Shraddha Kapoor Wants to Work With Aneet Padda After Saiyaara Actress Praises Eetha: ‘It’s High Time’",
-        "url": "https://dpiff.in/news/shraddha-kapoor-aneet-padda-work-together-eetha-stree-3/",
-        "source": "Dadasaheb Phalke International Film Festival | DPIFF",
-        "image": "https://dpiff.in/wp-content/uploads/2026/12/3CA73C8C-9399-44C7-B478-CF8FFBE7C809.png",
-        "publishedAt": "2026-12-14T12:07:00Z",
+        "title": "'Maatrubhumi' box office collection day 11 vs 'Ramayana: Rise of a Legend' day 40: Salman Khan's film crosses Rs 40 crore in India; Ranbir Kapoor, Yash's film earns Rs 1.50 crore; worldwide total near",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-11-vs-ramayana-rise-of-a-legend-day-40-salman-khans-film-crosses-rs-40-crore-in-india-ranbir-kapoor-yashs-film-earns-rs-1-50-crore-worldwide-total-nears-rs-1950-crore/articleshow/136743411.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136743420,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-15T00:30:00Z",
         "category": "entertainment",
-        "summary": "Shraddha Kapoor has expressed interest in collaborating with actress Aneet Padda following Padda's praise for Kapoor's performance in Eetha. The two actresses exchanged compliments on Instagram, prompting Kapoor to encourage writers to create a project featuring them together. Speculation about a potential Stree 3 project has arisen, although no official announcements have been made regarding future collaborations.",
-        "wordCount": 57
+        "summary": "Salman Khan's film 'Maatrubhumi: May War Rest In Peace' earned Rs 54 lakh net in India on December 14, bringing its total domestic net collection to Rs 33 crore. In comparison, Ranbir Kapoor and Yash's 'Ramayana: Rise of a Legend' has accumulated Rs 1.50 crore, with a worldwide total nearing Rs 40 crore after 40 days of release.",
+        "wordCount": 58
       },
       {
-        "title": "Imran Khan's Comeback Film Adhure Hum Adhure Tum To Premiere On Netflix On December 24, First Posters Out",
-        "url": "https://www.news18.com/movies/bollywood/imran-khans-comeback-film-adhure-hum-adhure-tum-with-bhumi-pednekar-gurfateh-pirzada-to-premiere-on-netflix-on-december-24-ws-kl-10466604.html",
-        "source": "News18",
-        "image": "https://images.news18.com/ibnlive/uploads/2026/12/Adhure-Hum-Adhure-Tum-Imran-Khan-2026-12-da474027cbdef788559f9756e5445ceb-1200x675.jpg",
-        "publishedAt": "2026-12-14T12:04:14Z",
+        "title": "Aries Horoscope Today: December 15, 2026",
+        "url": "https://www.vogue.in/content/aries-horoscope-today-december-15-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/16:9/w_1280,c_limit/1-Aries_16;9.png",
+        "publishedAt": "2026-12-15T00:20:00Z",
         "category": "entertainment",
-        "summary": "Imran Khan will return to the screen in the romantic comedy \"Adhure Hum Adhure Tum,\" directed by Danish Aslam, known for \"Break Ke Baad.\" The film also features Bhumi Pednekar and Gurfateh Pirzada. It is set to premiere on Netflix on December 24, with the first posters released recently, marking Khan's comeback in the rom-com genre.",
-        "wordCount": 56
+        "summary": "On December 15, 2026, Aries may feel a sense of urgency with many tasks ahead. Prioritizing what is most important is advised. The cosmic influences are favorable, suggesting support in endeavors despite Jupiter being in retrograde. This period offers opportunities for building and progress, encouraging Aries to focus on their top priorities while navigating challenges.",
+        "wordCount": 55
       }
     ]
   }
