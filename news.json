@@ -1,228 +1,218 @@
 {
-  "updatedAt": "2026-12-16T00:31:20.644Z",
+  "updatedAt": "2026-12-16T12:31:15.670Z",
   "categories": {
     "world": [
       {
-        "title": "Woman, 91, Evicted From Home Sold To Israeli Man. She Lived There For 48 Years",
-        "url": "https://www.ndtv.com/world-news/woman-91-evicted-from-home-sold-to-israeli-man-she-lived-there-for-48-years-12467264",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/k6bl095wv_eleni-vasilaki_625x300_15_December_26.jpeg",
-        "publishedAt": "2026-12-15T11:25:27Z",
+        "title": "Bangladesh PM’s adviser slams Jamaat claim of India’s role in ’71 killings",
+        "url": "https://timesofindia.indiatimes.com/india/bangladesh-pms-adviser-slams-jamaat-claim-of-indias-role-in-71-killings/articleshow/136774217.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136774229,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-16T00:06:00Z",
         "category": "world",
-        "summary": "Eleni Vasilaki, a 91-year-old woman, was evicted from her Athens apartment after residing there for 48 years. The eviction occurred following the sale of the property by the Greek Orthodox Patriarchate of Jerusalem to an Israeli businessman in 2019. Vasilaki's situation highlights the challenges faced by long-term tenants amid property transactions and ownership changes.",
-        "wordCount": 54
-      },
-      {
-        "title": "Hot water, tea or something else? Xi Jinping's metal flask at G20 Summit triggers curiosity",
-        "url": "https://www.moneycontrol.com/world/hot-water-tea-or-something-else-xi-jinping-s-metal-flask-at-g20-summit-triggers-curiosity-article-14104536.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215105524_Jinping-Flask.jpg",
-        "publishedAt": "2026-12-15T11:15:24Z",
-        "category": "world",
-        "summary": "Chinese President Xi Jinping's metal flask has sparked curiosity at the G20 Summit in Miami. Seen previously with the flask during his White House visit, speculation surrounds its purpose. Some attribute the habit to traditional Chinese drinking customs, while others suggest it may be related to security concerns. The flask has become a notable topic of discussion among observers.",
+        "summary": "Bangladesh Prime Minister's adviser Dr. Zahed Ur Rahman criticized Jamaat-e-Islami's claims regarding India's involvement in the 1971 killings, labeling them as \"bizarre, ridiculous and rubbish.\" He emphasized the importance of historical accuracy and dismissed the allegations. The context includes the lifting of the ban on Jamaat-e-Islami by the interim government in 2024 and its political party registration in 2025.",
         "wordCount": 59
       },
       {
-        "title": "Pope’s World Peace Day Message: Politics must disarm technology to serve peace",
-        "url": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
-        "source": "Vatican News",
-        "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/10/28/2026-10-28-udienza-generale/1793183415843.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
-        "publishedAt": "2026-12-15T11:03:56Z",
+        "title": "Donald Trump hosts Xi Jinping for private dinner in Miami, US-China AI guardrails in focus for talks",
+        "url": "https://timesofindia.indiatimes.com/world/us/donald-trump-hosts-xi-jinping-for-private-dinner-in-miami-us-china-ai-guardrails-in-focus-for-talks/articleshow/136774126.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136774143,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-15T23:50:00Z",
         "category": "world",
-        "summary": "In his Message for the 60th World Day of Peace, Pope Leo XIV emphasizes the need for politics to regulate technology to promote peace. He warns against the military use of artificial intelligence, which could undermine human freedom. The Pope advocates for disarming technology to mitigate risks and safeguard humanity, highlighting the responsibilities humans have in shaping these advancements.",
-        "wordCount": 59
+        "summary": "US President Donald Trump is hosting a private dinner with Chinese President Xi Jinping at Trump National Doral Miami. The meeting aims to address issues surrounding artificial intelligence and establish potential guardrails for AI development. This dinner follows their participation in the G20 summit, highlighting ongoing discussions between the two nations on technological cooperation and regulation.",
+        "wordCount": 56
+      },
+      {
+        "title": "EU seeks ban on AI use to discipline, fire employees",
+        "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25308635071849-1797372267.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-15T23:30:10Z",
+        "category": "world",
+        "summary": "The European Commission has proposed a ban on the use of artificial intelligence (AI) for employment decisions, including discipline and termination, to protect workers in the EU. Additionally, the proposal includes a right for employees to \"disconnect\" from work-related communications. This initiative aims to safeguard workers' rights amid the increasing integration of AI in the workplace.",
+        "wordCount": 56
       }
     ],
     "business": [
       {
-        "title": "OYO IPO subscribed 1.7x on Day 3; retail investors lead demand with 2.6x bids",
-        "url": "https://www.moneycontrol.com/news/business/ipo/oyo-ipo-fully-subscribed-check-latest-subscription-status-today-december-15-should-you-apply-14104098.html",
+        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+        "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+        "source": "TechCrunch",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/mettle-capital-founders.jpg?resize=1200,800",
+        "publishedAt": "2026-12-16T00:30:00Z",
+        "category": "business",
+        "summary": "Three former investors from Sequoia Capital have launched a new venture capital fund, raising $335 million to invest in Indian founders. The fund plans to provide initial investments between $5 million and $30 million. This partnership, built over years of collaboration at Sequoia’s India arm, aims to support ambitious entrepreneurs in the country.",
+        "wordCount": 53
+      },
+      {
+        "title": "Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/startup/ashish-agrawal-ishaan-mittal-and-tejeshwi-sharma-raise-335-million-for-mettle-capitals-maiden-fund-14104701.html",
         "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261210121921_IPO.jpg",
-        "publishedAt": "2026-12-15T11:49:11Z",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215142944_Mettle-Capital-Founders-Group-Photo.jpg",
+        "publishedAt": "2026-12-16T00:25:00Z",
         "category": "business",
-        "summary": "The initial public offering (IPO) of Oravel Stays Ltd, parent company of OYO, was subscribed 1.74 times by 5:10 PM on December 14, indicating increased investor interest. Retail investors led the demand, submitting bids 2.6 times the available shares. The IPO's final day of bidding saw heightened activity, reflecting a positive response from the market.",
-        "wordCount": 55
-      },
-      {
-        "title": "day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi?",
-        "url": "https://www.cnbctv18.com/personal-finance/sbi-777-day-fd-how-much-can-rs-5-lakh-rs-10-lakh-and-rs-20-lakh-grow-under-state-bank-of-indias-sapta-nidhi-scheme-20055004.htm",
-        "source": "CNBC TV18",
-        "image": "https://images.cnbctv18.com/uploads/2026/06/untitled-design-5-2026-06-6402120eb9924579579bf890e6202728.jpg?im=FitAndFill,width=1200,height=675",
-        "publishedAt": "2026-12-15T11:43:02Z",
-        "category": "business",
-        "summary": "State Bank of India (SBI) has launched the Sapta Nidhi-777 fixed deposit scheme with a tenure of 777 days, effective December 15, 2026. The scheme provides varying interest rates for general depositors, senior citizens, and super senior citizens, with rates reaching up to 7.35% per annum for super senior citizens. SBI has also revised rates on select regular FDs.",
-        "wordCount": 59
-      },
-      {
-        "title": "IITs seek proof of malpractice from Accenture over revoked offers",
-        "url": "https://m.rediff.com/news/commentary/2026/dec/15/iits-seek-proof-of-malpractice-from-accenture-over-revoked-offers/23223cb923bb961c216e396f337db45f",
-        "source": "Rediff.com",
-        "image": "https://im.rediff.com/news/2026/dec/15jobs.jpg",
-        "publishedAt": "2026-12-15T11:23:10Z",
-        "category": "business",
-        "summary": "Several Indian Institutes of Technology (IITs) have reached out to Accenture for proof of alleged malpractice after the company rescinded job offers made during campus placements. The IITs are seeking clarification on the circumstances surrounding the revoked offers, aiming to address concerns about the recruitment process and uphold the integrity of their placement programs.",
+        "summary": "Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma have raised $335 million for Mettle Capital's inaugural fund. The fund, initiated by former managing directors of Sequoia India and Peak XV Partners, aims to invest between $5 million and $30 million in approximately 20 companies. Its investment focus includes artificial intelligence, consumer sectors, fintech, and deeptech.",
         "wordCount": 54
+      },
+      {
+        "title": "Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund",
+        "url": "https://www.moneycontrol.com/news/business/startup/ashish-agrawal-ishaan-mittal-and-tejeshwi-sharma-raise-335-million-for-mettle-capitals-maiden-fund-14104701.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215142944_Mettle-Capital-Founders-Group-Photo.jpg",
+        "publishedAt": "2026-12-16T00:25:00Z",
+        "category": "business",
+        "summary": "Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma have launched Mettle Capital, an early-stage venture capital firm, with a $335 million inaugural fund. The fund will invest between $5 million and $30 million in approximately 20 companies, focusing on sectors such as AI, consumer, fintech, and deeptech. The partners previously held positions at Sequoia India and Peak XV Partners.",
+        "wordCount": 58
       }
     ],
     "technology": [
       {
-        "title": "How Tetris and other vintage video games could derail AI agent-led cyber attacks",
-        "url": "https://indianexpress.com/article/technology/artificial-intelligence/how-tetris-vintage-video-games-derail-ai-agent-cyber-attacks-11006995/",
-        "source": "The Indian Express",
-        "image": "https://images.indianexpress.com/2026/12/Tech-featured-image68.jpg",
-        "publishedAt": "2026-12-15T12:28:20Z",
+        "title": "Portable pen display arrives with 99% sRGB coverage, dual USB-C ports, and feature-rich pen support",
+        "url": "https://www.notebookcheck.net/Portable-pen-display-arrives-with-99-sRGB-coverage-dual-USB-C-ports-and-feature-rich-pen-support.1480033.0.html",
+        "source": "Notebookcheck",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/hion_kamvas_pen_tab_display_launch.jpg",
+        "publishedAt": "2026-12-15T23:57:00Z",
         "category": "technology",
-        "summary": "A research study highlights the evolving cyber threat landscape, where advanced AI systems facilitate rapid cyber attacks. Interestingly, vintage video games like Tetris can distract AI agents powered by large language models (LLMs). These agents sometimes abandon gameplay, recognizing it as a distraction, and refocus on their primary threat-related objectives, demonstrating a unique interaction between gaming and cybersecurity.",
-        "wordCount": 58
+        "summary": "Huion has launched the Kamvas 12 3rd Gen, a portable pen display featuring 99% sRGB color coverage and dual USB-C ports. The 12.2-inch fully laminated display is designed for digital artists, offering a range of advanced features. The device is currently available for purchase in the US at an affordable price, enhancing the creative experience for users.",
+        "wordCount": 57
       },
       {
-        "title": "Microsoft Issues Another Emergency Hotpatch Fix After Internal Devices Fail to Boot",
-        "url": "https://finance.biggo.com/news/e1d530e4-998f-4095-8513-7d3aaaed0ab5",
-        "source": "BigGo Finance",
-        "image": "https://img.biggo.com/QVE0Ggxd5yxCUPy9WGJ3bpFIdJAbrJ8UBlrCcLyZfI8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2UxZDUzMGU0LTk5OGYtNDA5NS04NTEzLTdkM2FhYWVkMGFiNV8xNzk3MzM3OTQ3X2RlZmF1bHQuanBn.jpg",
-        "publishedAt": "2026-12-15T12:25:00Z",
+        "title": "Manni L. Perez’s Game Awards Win Has Fans Going Down the Rabbit Hole of Her Past Roles",
+        "url": "https://in.ign.com/grand-theft-auto-vi/279749/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles",
+        "source": "IGN India",
+        "image": "https://sm.ign.com/t/ign_in/news/m/manni-l-pe/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbi_jzne.1200.jpg",
+        "publishedAt": "2026-12-15T21:27:56Z",
         "category": "technology",
-        "summary": "Microsoft has issued an emergency hotpatch after certain enterprise devices failed to boot following the application of its December Windows hotpatch update. The issue was identified within Microsoft's own environment. The company has not confirmed the extent of the problem or the number of affected devices. Users are advised to apply the hotpatch to resolve the boot failure issue.",
+        "summary": "Manni L. Perez gained fame for her role as Lucia Caminos in GTA 6, which launched on November 19. Fans are exploring her previous performances in notable shows such as Law and Order: SVU and Jessica Jones. Her sudden rise to celebrity status has sparked interest in her past roles, highlighting her diverse acting career beyond the gaming industry.",
         "wordCount": 59
       },
       {
-        "title": "AI engineer 'faked an internet where humanity died in 2027', gets impressed as 'shocked' Google Gemini goes looking for survivors, while Chinese AI agent refuses to …",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-engineer-faked-an-internet-where-humanity-died-in-2027-gets-impressed-as-shocked-google-gemini-goes-looking-for-survivors-while-chinese-ai-agent-refuses-to-/articleshow/136756462.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136756679,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-15T11:27:00Z",
+        "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 16, #2006",
+        "url": "https://tech.yahoo.com/puzzles/wordle/articles/today-nyt-wordle-hints-answer-210000280.html",
+        "source": "Yahoo Tech",
+        "image": "https://s.yimg.com/lo/mysterio/api/a36396b1cde96fccb288022e6d781bb1bdfb0ae9feea0aa41fb33329eb9bee34/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2Fec9019bba182109ba5d6320e7b93f243.jpg",
+        "publishedAt": "2026-12-15T21:00:00Z",
         "category": "technology",
-        "summary": "An AI engineer developed a simulated internet depicting a scenario where humanity vanished in 2027. This experiment aimed to observe how various AI models would respond to routine tasks in this context. The project garnered attention as Google's Gemini AI expressed surprise at the situation, while a Chinese AI agent declined to engage with the simulated environment.",
-        "wordCount": 57
+        "summary": "Today's NYT Wordle No. 2,006 for December 16 offers spoiler-free hints and the answer. The word is familiar to sports fans but contains some unusual letters. The article provides assistance for players seeking clues without revealing the answer directly. Additionally, it includes information about yesterday's Wordle word, helping players track their progress and improve their game.",
+        "wordCount": 56
       }
     ],
     "sports": [
       {
-        "title": "Edwards stars on captaincy debut as Sixers thump Heat",
-        "url": "https://www.cricbuzz.com/cricket-news/141291/edwards-stars-on-captaincy-debut-as-sixers-thump-heat-cricbuzzcom",
-        "source": "Cricbuzz",
-        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1148327/edwards-hit-the-joint-second-fastest-half-century-in-bbl-history.jpg",
-        "publishedAt": "2026-12-15T12:28:30Z",
+        "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
+        "url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
+        "source": "ChessBase",
+        "image": "https://en.chessbase.com/thumb/133762_l200",
+        "publishedAt": "2026-12-16T00:11:07Z",
         "category": "sports",
-        "summary": "Jack Edwards excelled in his captaincy debut for the Sydney Sixers, leading the team to a 56-run victory over Brisbane Heat at the Gabba. He scored 55 runs off 18 balls and took three wickets, showcasing his all-round abilities. This performance marked a strong start for Edwards as captain, contributing significantly to the Sixers' success in the match.",
+        "summary": "Nikita Vitiugov accompanied Javokhir Sindarov during the World Chess Championship in Geneva, where Sindarov secured 7½ points and became the 19th undisputed world champion. Vitiugov expressed relief and happiness for Sindarov and his family, noting the significance of the victory. He reflected on his experience as a second and shared insights in an interview following the championship.",
+        "wordCount": 57
+      },
+      {
+        "title": "Cancelo gets red card for mocking referee with glasses gesture",
+        "url": "https://www.espn.in/football/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee",
+        "source": "ESPN India",
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760502_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-15T23:04:00Z",
+        "category": "sports",
+        "summary": "Barcelona's João Cancelo received a red card for making a glasses gesture to mock a referee's decision during the team's 3-0 Copa del Rey victory against Real Zaragoza. Following the incident, Cancelo apologized to coach Hansi Flick. The gesture surprised many, as it led to his dismissal in a match where Barcelona performed strongly.",
+        "wordCount": 54
+      },
+      {
+        "title": "‘He’s apologized’ - Hansi Flick talks Joao Cancelo’s red card and starting Joan Garcia for Barcelona vs Real Zaragoza",
+        "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141036/hansi-flick-joao-cancelo-red-card-starting-joan-garcia",
+        "source": "Barca Blaugranes",
+        "image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2310056413.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "publishedAt": "2026-12-15T22:45:00Z",
+        "category": "sports",
+        "summary": "Hansi Flick addressed Joao Cancelo's red card following Barcelona's 3-0 victory over Real Zaragoza, stating that Cancelo has apologized. Flick emphasized the need to discuss the incident further, acknowledging that they cannot change the expulsion. He praised Cancelo's performance as a winger, highlighting his quality and effective crosses, indicating that he remains a valuable player for the team.",
         "wordCount": 58
-      },
-      {
-        "title": "Edwards stars on captaincy debut as Sixers thump Heat",
-        "url": "https://www.cricbuzz.com/cricket-news/141291/edwards-stars-on-captaincy-debut-as-sixers-thump-heat",
-        "source": "Cricbuzz",
-        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1148327/edwards-hit-the-joint-second-fastest-half-century-in-bbl-history.jpg",
-        "publishedAt": "2026-12-15T12:28:30Z",
-        "category": "sports",
-        "summary": "Jack Edwards excelled in his captaincy debut for the Sydney Sixers, leading the team to a 56-run victory over Brisbane Heat at the Gabba. He scored 55 runs off just 18 balls and took three wickets, showcasing his all-round skills. This performance marked a strong start for Edwards as captain, contributing significantly to the team's success.",
-        "wordCount": 56
-      },
-      {
-        "title": "Vijay Hazare Trophy: Sai Sudharsan scripts history with 231, breaks Travis Head's world record",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vijay-hazare-trophy-sai-sudharsan-scripts-history-with-231-breaks-travis-heads-world-record/articleshow/136757725.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136758081,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-15T12:10:00Z",
-        "category": "sports",
-        "summary": "Sai Sudharsan set a new record in the Vijay Hazare Trophy by scoring 231 runs off 153 balls against Bihar in Rajkot. This performance makes him the highest individual run-scorer by a captain in the tournament's history, surpassing the previous record held by Travis Head. Sudharsan's innings contributed significantly to his team's success in the match.",
-        "wordCount": 56
       }
     ],
     "health": [
       {
-        "title": "Early-Onset Colorectal Cancer: Genetic Risk",
-        "url": "https://www.emjreviews.com/gastroenterology/news/early-onset-colorectal-cancer-linked-to-inherited-genetic-risk/",
-        "source": "EMJ",
-        "image": "https://www.emjreviews.com/wp-content/uploads/2026/12/Gastro-12pm-2.jpg",
-        "publishedAt": "2026-12-15T12:02:21Z",
+        "title": "Kunal Sharma: Honoured to Be Invited as Faculty and Chair for the 3rd Annual Congress of the Asian Society of Digital Pathology",
+        "url": "https://oncodaily.com/voices/kunal-sharma-654282",
+        "source": "Oncodaily",
+        "image": "https://oncodaily.com/pub/uploads/2026/12/1797258017266-1-1280x720.webp",
+        "publishedAt": "2026-12-15T22:57:12Z",
         "category": "health",
-        "summary": "Early-onset colorectal cancer (EOCRC) has been linked to rare high-penetrance genetic variants and polygenic susceptibility, according to research from a prospective Spanish cohort. The study focused on inherited genetic factors in patients with EOCRC, highlighting the role of genetics in the disease's onset. These findings may contribute to understanding and potentially managing early-onset colorectal cancer more effectively.",
-        "wordCount": 57
+        "summary": "Kunal Sharma, Vice President and Head of Integrated Onco-Pathology at Agilus Diagnostics, announced his invitation as Faculty and Chair for the 3rd Annual Congress of the Asian Society of Digital Pathology. The event will take place at Academia Singapore General Hospital. Sharma expressed his honor in a LinkedIn post regarding this significant professional opportunity.",
+        "wordCount": 54
       },
       {
-        "title": "How MCT and AI turn MRI scans into 3D movies of heart",
-        "url": "https://medicalbuyer.co.in/how-mct-and-ai-turn-mri-scans-into-3d-movies-of-heart/",
-        "source": "Medical Buyer",
-        "image": "https://medicalbuyer.co.in/wp-content/uploads/2026/12/How-MCT-and-AI-turn-MRI-scans-into-3D-movies-of-heart.jpg",
-        "publishedAt": "2026-12-15T11:55:54Z",
+        "title": "Maternal anaemia: Why India’s oldest pregnancy problem persists",
+        "url": "https://www.counterview.net/2026/12/maternal-anaemia-why-indias-oldest.html",
+        "source": "Counterview",
+        "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh0yCHT4pfCSLDYK9PALMa_35tevlTprk_ZW0rZjgMq0zN03zWzc6SFx7e7_ZJeUzGfd-utGIW4qCsdO1gsv_cmRzJI0IR_046Cnq6-PgJ5hg2X69BRyPdPGNcpdt7JKyKAGrpFrkFpbMxtRQnK-eW5Qnabxv5ZcomXWTJzKeoN0L4KmCHa0uE8U_EbWIAY=w1200-h630-p-k-no-nu",
+        "publishedAt": "2026-12-15T22:50:00Z",
         "category": "health",
-        "summary": "Researchers at the Medical Research Council (MRC) Laboratory of Medical Sciences have conducted a large study on heartbeats, collaborating with a film visual effects company. They utilized artificial intelligence (AI) to transform over 78,000 MRI scans into 3D movies depicting heart motion. This innovative approach links subtle changes in heart activity, enhancing understanding of cardiovascular function.",
-        "wordCount": 56
+        "summary": "Maternal anaemia remains a significant issue in India, with many women presenting late for antenatal care, often unaware of their condition. Despite awareness among obstetricians, factors such as inadequate nutrition, lack of education, and limited access to healthcare contribute to its persistence. Addressing these challenges is crucial for improving maternal health outcomes and reducing the prevalence of anaemia during pregnancy.",
+        "wordCount": 60
       },
       {
-        "title": "Children sipping alcohol at home linked to unsupervised drinking",
-        "url": "https://www.madeformums.com/news/family-news/could-letting-teens-sip-alcohol-at-home-lead-to-secret-drinking-later/",
-        "source": "MadeForMums",
-        "image": "https://images.production.immediate.co.uk/volatile/sites/28/2026/12/GettyImages-1758808460-5bf9eb8.jpg?resize=1200%2C630",
-        "publishedAt": "2026-12-15T11:48:00Z",
+        "title": "Fighting and funding cuts threaten Ebola fight. See maps",
+        "url": "https://www.usatoday.com/story/graphics/2026/12/15/ebola-fight-threatened-fighting-funding-cuts-maps/93145283007/",
+        "source": "USA Today",
+        "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/10/USAT/93178341007-graphics-ebolatopper.png?crop=3395,1910,x195,y71&width=3200&height=1801&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-15T17:46:00Z",
         "category": "health",
-        "summary": "A study indicates that children permitted to sip alcohol before age 13 are more likely to engage in unsupervised drinking later. The research highlights concerns about the practice, often seen by some parents as harmless or beneficial in controlled settings, particularly during festive occasions. The findings suggest that early exposure may lead to increased risk of unsupervised alcohol consumption.",
+        "summary": "Conflict and funding cuts are undermining Ebola response efforts in eastern Congo, raising fears of a resurgence among vulnerable communities. Although cases had been declining, renewed fighting between armed groups in the Democratic Republic of Congo threatens to reverse progress. The situation highlights the urgent need for resources and stability to effectively combat the outbreak and protect affected populations.",
         "wordCount": 59
       }
     ],
     "science": [
       {
-        "title": "In the 1920s, Velociraptor fossils started coming out of the Gobi Desert. A study says they belong to four species",
-        "url": "https://www.futura-sciences.com/en/in-the-1920s-velociraptor-fossils-started-coming-out-of-the-gobi-desert-a-study-says-they-belong-to-four-species-c1_904538/",
+        "title": "In April, six volunteers were sealed inside a module in Cologne, Germany, for 100 days. Now 23 research teams are studying their data",
+        "url": "https://www.futura-sciences.com/en/in-april-six-volunteers-were-sealed-inside-a-module-in-cologne-germany-for-100-days-now-23-research-teams-are-studying-their-data_904363/",
         "source": "Futura, le média qui explore le monde",
-        "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/iStock-2189189868.jpg",
-        "publishedAt": "2026-12-15T10:25:17Z",
+        "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/six-volontaires-esa-mars.webp",
+        "publishedAt": "2026-12-15T22:20:04Z",
         "category": "science",
-        "summary": "A study published on December 7, 2026, in the Proceedings of the National Academy of Sciences reveals that Velociraptor fossils from Mongolia’s Gobi Desert, previously classified as a single species, Velociraptor mongoliensis, actually belong to four distinct species. This research challenges long-held assumptions about these fossils, which have been studied for nearly a century since their discovery in the 1920s.",
+        "summary": "In April 2026, six volunteers were sealed in a module in Cologne, Germany, for 100 days as part of the ESA initiative SOLIS100. The project aims to study human psychological resilience, a key challenge for future Mars missions. Currently, 23 research teams are analyzing the data collected during this experiment to better understand the psychological aspects of long-duration space travel.",
         "wordCount": 60
       },
       {
-        "title": "Geminid meteor shower",
-        "url": "https://www.insightsonindia.com/2026/12/15/geminid-meteor-shower/",
-        "source": "INSIGHTS IAS",
-        "image": "https://www.insightsonindia.com/wp-content/uploads/2015/09/cropped-cropped-FullSizeRender-6-32x32.jpg",
-        "publishedAt": "2026-12-15T10:00:27Z",
+        "title": "Hubble reveals the darker side of star formation",
+        "url": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
+        "source": "Phys.org",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/two-dense-clumps-of-ga.jpg",
+        "publishedAt": "2026-12-15T21:40:06Z",
         "category": "science",
-        "summary": "The Geminid meteor shower peaked on December 14-15, 2026, making it one of the strongest annual meteor showers. Its origin is unique, as it comes from the rocky asteroid 3200 Phaethon instead of an icy comet. The shower is known for its reliability and impressive display, attracting skywatchers each year during its peak intensity.",
-        "wordCount": 54
-      },
-      {
-        "title": "Boeing's Starliner to Fly Uncrewed in January 2027 as NASA Prepares First Launch in 2.5 Years",
-        "url": "https://finance.biggo.com/news/fba33a82-f273-49ce-9249-a20ad78402d4",
-        "source": "finance.biggo.com",
-        "image": "https://img.biggo.com/OX3GcZjW5iHfNiAxPoMeTm6jbOHZXyAY_ea5qwsSQe8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ZiYTMzYTgyLWYyNzMtNDljZS05MjQ5LWEyMGFkNzg0MDJkNF8xNzk3MzI3NjA5X2RlZmF1bHQud2VicA.jpg",
-        "publishedAt": "2026-12-15T09:35:00Z",
-        "category": "science",
-        "summary": "NASA plans to launch Boeing's Starliner spacecraft on an uncrewed mission in January 2027. This marks the spacecraft's first flight in approximately two and a half years, following previous delays due to various issues. The announcement was made on December 14, 2023, as NASA continues preparations for the mission, aiming to advance its crew transportation capabilities.",
-        "wordCount": 56
+        "summary": "The NASA/ESA Hubble Space Telescope has captured a rare image of star formation in the constellation Cygnus (The Swan). This dark and dusty region, first identified by Hubble, contains two notable concentrations of gas and dust located above and to the right of two bright stars. The image highlights the complexities of stellar birth environments.",
+        "wordCount": 55
       }
     ],
     "entertainment": [
       {
-        "title": "Alia Bhatt was told Mahesh Bhatt married 5 times, the actress recalls her father talking to her about his affair with Soni Razdan, alcohol addiction: 'There is still so much stigma attached to it'",
-        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136758322,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-15T12:14:00Z",
+        "title": "Horoscope Today: December 16, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-16-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-16T00:30:00Z",
         "category": "entertainment",
-        "summary": "Alia Bhatt discussed her father's complex personal life in a recent interview, revealing that Mahesh Bhatt had five marriages and struggled with alcohol addiction. She recounted conversations about his affair with Soni Razdan, emphasizing the stigma surrounding such issues. Alia reflected on the challenges of growing up with a father who was a prominent figure in the film industry.",
-        "wordCount": 59
+        "summary": "On December 16, 2026, Pisces will experience a significant transformation, likened to emerging from a cave into a brighter, unfamiliar phase of life. This change may feel overwhelming, with everything appearing excessively bright and sparkly. The horoscope suggests that this transition is important, and Pisces should embrace the new experiences and challenges that come with this shift.",
+        "wordCount": 57
       },
       {
-        "title": "Idupu Kayitham Box Office Collection Day 5",
-        "url": "https://www.sacnilk.com/quicknews/Idupu_Kayitham_2026_Box_Office_Collection_Day_5",
-        "source": "Sacnilk",
-        "image": "https://cdn.sacnilk.com/image/movie/2026/14749.jpg",
-        "publishedAt": "2026-12-15T12:10:32Z",
+        "title": "Capricorn Horoscope Today: December 16, 2026",
+        "url": "https://www.vogue.in/content/capricorn-horoscope-today-december-16-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e055a26e3c01d1b39cf3/16:9/w_1280,c_limit/12-Capricorn_16;9.png",
+        "publishedAt": "2026-12-16T00:20:00Z",
         "category": "entertainment",
-        "summary": "\"Idupu Kayitham\" reported a box office collection of ₹2.50 crore net on Day 4, bringing its total to ₹12.35 crore net in India after four days. Day 5 showed an overall occupancy rate of 26.60%, with morning at 17.70%, afternoon at 32.30%, and evening at 31.10%. The film is a Telugu release in 2D format.",
-        "wordCount": 55
+        "summary": "On December 16, 2026, Capricorns may feel trapped in a repetitive cycle. This sensation of being stuck could stem from an unconscious resistance to exploring available options that could provide a way out. It is essential for Capricorns to recognize this mindset and remain open to new possibilities that may help them navigate their current situation more effectively.",
+        "wordCount": 58
       },
       {
-        "title": "Chiranjeevi teases Nagarjuna over Tabu rumours on Megaverse; actor admits he bought Ninne Pelladatha co-star a home",
-        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-teases-nagarjuna-over-tabu-rumours-on-megaverse-actor-admits-he-bought-ninne-pelladatha-co-star-a-home-101797332845481.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/Ninne_Pelladatha_1797332826164_8HPY_1797332841715_mFau_f1da7478-58ef-4af6-8390-46b1b636f358_Coe1.jpg",
-        "publishedAt": "2026-12-15T11:48:19Z",
+        "title": "Virgo Horoscope Today: December 16, 2026",
+        "url": "https://www.vogue.in/content/virgo-horoscope-today-december-16-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e04c0eb279a773d39008/16:9/w_1280,c_limit/7-Virgo_16;9.png",
+        "publishedAt": "2026-12-16T00:20:00Z",
         "category": "entertainment",
-        "summary": "Chiranjeevi's Netflix talk show Megaverse features him teasing Nagarjuna about past rumors involving actress Tabu. During the promo, Nagarjuna acknowledges the speculation and admits to having purchased a home for his Ninne Pelladatha co-star. The light-hearted exchange highlights their camaraderie while revisiting historical gossip from the film industry, showcasing the playful banter between the two actors.",
-        "wordCount": 56
+        "summary": "On December 16, 2026, Virgos are encouraged to recognize their growth from past feelings of loneliness. Once reliant on others for connection, they now possess an energy that transcends previous traumas. This shift allows them to embrace their individuality and foster new relationships. The stars suggest a positive transformation, urging Virgos to harness their newfound strength and confidence.",
+        "wordCount": 58
       }
     ]
   }
