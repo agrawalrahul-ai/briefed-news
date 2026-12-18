@@ -1,218 +1,198 @@
 {
-  "updatedAt": "2026-12-18T00:31:23.451Z",
+  "updatedAt": "2026-12-18T12:31:24.324Z",
   "categories": {
     "world": [
       {
-        "title": "Indian executed in Saudi Arabia over drug smuggling",
-        "url": "https://www.siasat.com/indian-executed-in-saudi-arabia-over-drug-smuggling-3603143/",
-        "source": "The Siasat Daily",
-        "image": "https://cdn.siasat.com/wp-content/uploads/2026/12/Execution.jpg",
-        "publishedAt": "2026-12-17T12:13:39Z",
+        "title": "US Population Growth Slows Amid Trump's Immigration Crackdown",
+        "url": "https://www.ndtv.com/world-news/us-population-growth-slows-amid-trumps-immigration-crackdown-12480522",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/f33u0bayy_us-population_625x300_18_December_26.jpeg",
+        "publishedAt": "2026-12-17T22:15:04Z",
         "category": "world",
-        "summary": "Saudi Arabia executed Indian national Rohit Kumar on December 17 for attempting to smuggle methamphetamine into the Kingdom. The execution took place in the Eastern Province after Kumar was convicted of drug trafficking. The Saudi Press Agency reported the execution, highlighting the country's strict anti-drug laws and the severe penalties imposed on drug-related offenses.",
+        "summary": "The US Census Bureau reported a significant slowdown in population growth, with more people leaving the United States than arriving for the first time in decades. This change follows President Donald Trump's immigration policies, which included extensive raids, arrests, and deportations. The crackdown has contributed to a marked decline in immigration figures, impacting overall population trends.",
+        "wordCount": 56
+      },
+      {
+        "title": "2 Indian sailors missing after attack on vessel off Djibouti coast",
+        "url": "https://timesofindia.indiatimes.com/india/2-indian-sailors-missing-after-attack-on-vessel-off-djibouti-coast/articleshow/136833045.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136833183,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-17T21:15:00Z",
+        "category": "world",
+        "summary": "Two Indian sailors are missing following an attack on the Dominica-flagged commercial vessel MT LILAC off the coast of Djibouti. The vessel caught fire during the incident. The Indian government condemned the attack and is working to confirm the status of the missing sailors. Further details regarding the circumstances of the attack have not been disclosed.",
+        "wordCount": 56
+      },
+      {
+        "title": "'I love your country': Meloni hands her daughter's drawing to South Korea president at G20 - watch",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/i-love-your-country-meloni-hands-her-daughters-drawing-to-south-korea-president-at-g20-watch/articleshow/136830209.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136830374,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-17T18:01:00Z",
+        "category": "world",
+        "summary": "During the G20 summit in Florida, Italian Prime Minister Giorgia Meloni's daughter, Ginevra Giambruno, created a viral moment by presenting a drawing to South Korean President Yoon Suk-yeol. The gesture, described as a diplomatic exchange, highlighted the personal connections that can arise in international meetings. The incident quickly gained attention on social media platforms.",
         "wordCount": 54
-      },
-      {
-        "title": "Italy bans social media for children under 13 amid mental health concerns",
-        "url": "https://www.moneycontrol.com/world/italy-bans-social-media-for-children-under-13-amid-mental-health-concerns-article-14106324.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261008134920_Social-Media-1.jpg",
-        "publishedAt": "2026-12-17T12:08:30Z",
-        "category": "world",
-        "summary": "Italy has banned children under 13 from using social media, citing mental health concerns. The new regulations, part of a broader security decree by Prime Minister Giorgia Meloni's government, permit children aged 13 and 14 to access social media only through accounts linked to their parents. This move aligns Italy with other countries implementing similar restrictions on youth online access.",
-        "wordCount": 60
-      },
-      {
-        "title": "ITR refund delayed? Why taxpayers are yet to receive refunds and what they should do",
-        "url": "https://www.moneycontrol.com/news/business/personal-finance/itr-refund-delayed-why-taxpayers-are-yet-to-receive-refunds-and-what-they-should-do-14106079.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2025/07/20250720062311_P1.jpg",
-        "publishedAt": "2026-12-17T11:30:11Z",
-        "category": "world",
-        "summary": "The Income Tax Department has processed over 8.25 crore of the 8.7 crore income tax returns for Assessment Year 2026-27. Refunds may be delayed due to issues such as bank validation, income mismatches, outstanding tax demands, and pending verifications. Taxpayers experiencing delays should check their status and resolve any discrepancies to expedite the refund process.",
-        "wordCount": 55
       }
     ],
     "business": [
       {
-        "title": "Accenture posts stronger-than-expected Q1 revenue, retains FY27 growth forecast at 3-6%",
-        "url": "https://www.moneycontrol.com/news/business/information-technology/accenture-posts-stronger-than-expected-q1-revenue-retains-fy27-growth-forecast-at-3-6-14106311.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/09/20260930103138_accenturebbg.png",
-        "publishedAt": "2026-12-17T11:54:43Z",
+        "title": "BoJ raises rate by 25 bps to 1.50%, as expected",
+        "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200",
+        "source": "FXStreet",
+        "image": "https://editorial.fxsstatic.com/images/i/discover-60.png",
+        "publishedAt": "2026-12-18T00:30:00Z",
         "category": "business",
-        "summary": "Accenture reported Q1 revenue of $19.44 billion, surpassing expectations, and secured $21.45 billion in new bookings. The company’s global workforce grew by 1,086 employees, reaching a total of 815,477. Accenture maintained its fiscal year 2027 growth forecast, projecting an increase of 3-6%. The results reflect strong demand for IT services and consulting amid a competitive market.",
+        "summary": "The Bank of Japan (BoJ) raised the short-term interest rate by 25 basis points to 1.50% from 1.25% after its two-day monetary policy review meeting on Friday. This decision was anticipated by market analysts and reflects the BoJ's ongoing adjustments to its monetary policy in response to economic conditions. The move aims to stabilize inflation and economic growth.",
+        "wordCount": 58
+      },
+      {
+        "title": "Lenders to SpiceJet: Commit fresh equity to keep flying",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/lenders-to-spicejet-commit-fresh-equity-to-keep-flying/articleshow/136831685.cms?from=mdr",
+        "source": "The Economic Times",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-94396,resizemode-75,msid-136831685/industry/transportation/airlines-/-aviation/lenders-to-spicejet-commit-fresh-equity-to-keep-flying.jpg",
+        "publishedAt": "2026-12-18T00:00:00Z",
+        "category": "business",
+        "summary": "SpiceJet's lenders have halted additional credit, including government-backed loans, until the airline injects new equity. Discussions are stalled as SpiceJet has not met the required borrower contribution for banks to consider further lending. The airline currently owes banks Rs 750 crore, with Rs 600 crore owed to Yes Bank and Rs 120 crore to Indian Bank.",
         "wordCount": 56
-      },
-      {
-        "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green",
-        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
-        "source": "BusinessLine",
-        "image": "https://bl-i.thgim.com/public/incoming/bxb7e7/article71276756.ece/alternates/LANDSCAPE_1200/iStock-1035988708.jpg",
-        "publishedAt": "2026-12-17T11:12:00Z",
-        "category": "business",
-        "summary": "The Nifty 50 index closed at 25,660.25, down 6.45 points or 0.03%, while the BSE Sensex ended at 83,586, gaining 49 points or 0.06%. Banking sector support helped trim earlier losses. The FMCG and Pharma sectors finished in positive territory. Overall, the Indian stock market showed mixed performance on December 17, 2026, with slight fluctuations.",
-        "wordCount": 55
-      },
-      {
-        "title": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues",
-        "url": "https://www.ndtv.com/world-news/microsoft-outage-outlook-teams-other-microsoft-365-apps-face-sign-in-issues-12477914",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2025-06/5b3ddhs_microsoft-_625x300_03_June_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-17T11:06:41Z",
-        "category": "business",
-        "summary": "Microsoft confirmed an outage affecting multiple Microsoft 365 applications, including Outlook and Teams, which prevented users from signing in. Affected individuals experienced repeated login prompts and HTTP 503 errors. This incident follows two previous outages, marking another technical disruption for the company. Microsoft is addressing the issue to restore access to its services for users.",
-        "wordCount": 55
       }
     ],
     "technology": [
       {
-        "title": "Watch9 Health Features",
-        "url": "https://www.geekman.in/galaxy-watch8-one-ui-9-watch-update/",
-        "source": "Geekman",
-        "image": "https://www.geekman.in/wp-content/uploads/2026/12/galaxy-watch8-sleep-tracking-vitals.webp",
-        "publishedAt": "2026-12-17T12:10:27Z",
+        "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+        "url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
+        "source": "Inc42",
+        "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/apple-repair-social-.png",
+        "publishedAt": "2026-12-17T20:52:44Z",
         "category": "technology",
-        "summary": "The Galaxy Watch8 in India has received new health features from One UI 9 Watch, including Vitals, Heart Health Score, Daily Cardio Load, and improved sleep apnea tools. These updates are available for free but require a Samsung phone for installation. Users can access detailed information about each feature and the update process through official channels.",
-        "wordCount": 56
+        "summary": "Apple has partnered with Servify to enhance repair options in India, allowing customers and service providers to order genuine Apple parts and tools through Servify's portal. This initiative is part of Apple's strategy to expand its services ecosystem and improve customer access to self-service repairs. The collaboration aims to streamline the repair process for Apple device users in India.",
+        "wordCount": 59
       },
       {
-        "title": "The 11 biggest games industry stories of 2026 | Year in Review",
-        "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
-        "source": "GamesIndustry.biz",
-        "image": "https://assetsio.gnwcdn.com/collage_1ZV5UQH.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-        "publishedAt": "2026-12-17T11:54:00Z",
+        "title": "Today's Wordle Hints & Answer - December 17, 2026 (Puzzle #2007)",
+        "url": "https://screenrant.com/todays-wordle-hints-answer-december-17-2026-puzzle-2007/",
+        "source": "ScreenRant",
+        "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/image-psd-15.jpg?w=1600&h=900&fit=crop",
+        "publishedAt": "2026-12-17T18:28:43Z",
         "category": "technology",
-        "summary": "In 2026, the gaming industry experienced significant changes, including layoffs at major companies, a surge in indie publishers, and the rise of the Godot open-source engine. Virtual reality saw a decline in popularity, while artificial intelligence continued to influence game development. Additionally, anticipation grew for titles like GTA 6, reflecting the evolving landscape of the gaming sector.",
+        "summary": "Today's Wordle puzzle for December 17, 2026, focuses on phonetic sounds rather than traditional letter-based clues. This shift in context may benefit players who excel with audio hints. The unique nature of the puzzle, combined with the need for repetition, could make the answer challenging to deduce. Players may find this approach different from previous Wordle experiences.",
         "wordCount": 57
-      },
-      {
-        "title": "All Fortnite Winterfest 2026 Cabin Presents and Skins",
-        "url": "https://beebom.com/fortnite-winterfest-2026-cabin-presents/",
-        "source": "Beebom",
-        "image": "https://static.beebom.com/wp-content/uploads/2026/12/Fortnite-Winterfest-2026-Key-Art.jpg",
-        "publishedAt": "2026-12-17T11:49:39Z",
-        "category": "technology",
-        "summary": "Fortnite Winterfest 2026 has begun, allowing players to unwrap presents daily from the Cozy Lodge until January 8, 2027. Each gift contains various skins and items. A guide is available detailing the specific presents associated with each Winterfest Cabin gift this year. Players can look forward to daily surprises throughout the event's duration.",
-        "wordCount": 53
       }
     ],
     "sports": [
       {
-        "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
-        "url": "https://www.cricbuzz.com/cricket-news/141328/we-were-very-confident-that-our-investment-will-grow-at-an-exponential-pace-gt-co-owner-jinal-mehta",
-        "source": "Cricbuzz",
-        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1149545/it-was-definitely-fueled-by-passion-but-there-was-a-business-angle-to-it-as-well-jinal-mehta-on-acquisition-of-67-percent-stakes-in-gt.jpg",
-        "publishedAt": "2026-12-17T12:05:56Z",
+        "title": "Immediate Reaction: Real Avilés 1-3 Real Madrid",
+        "url": "https://www.managingmadrid.com/real-madrid-cf-domestic-cups/116836/immediate-reaction-real-aviles-1-3-real-madrid",
+        "source": "Managing Madrid",
+        "image": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/12/gettyimages-2309810934.jpg?quality=90&strip=all&crop=0%2C10.727373918039%2C100%2C78.545252163922&w=1200",
+        "publishedAt": "2026-12-17T21:52:23Z",
         "category": "sports",
-        "summary": "Gujarat Titans co-owner Jinal Mehta discussed the team's entry into cricket in an interview with Cricbuzz. He emphasized that their investment was driven by both passion and business considerations. Mehta expressed confidence in the potential for exponential growth from their investment, highlighting the strategic approach taken by his family, which has a long-standing history in business.",
-        "wordCount": 56
+        "summary": "Real Madrid defeated Real Avilés 3-1 in the Copa del Rey. Real Avilés, a fourth division team, previously struggled against Real Madrid Castilla and faced relegation last season. They advanced to this round after defeating La Liga's Getafe. Despite their efforts, Real Madrid showcased their strength, securing a comfortable victory in the knockout stage of the tournament.",
+        "wordCount": 57
       },
       {
-        "title": "The making of Samant Jakhar, CSK's big-hitting bet",
-        "url": "https://www.cricbuzz.com/cricket-news/141327/ipl-2027-player-auction-chennai-super-kings-the-making-of-samant-jakhar-csks-big-hitting-bet-cricbuzzcom",
-        "source": "Cricbuzz",
-        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1149543/jakhar-with-his-coach-narinder-gulia-and-veteran-services-batter-rajat-paliwal.jpg",
-        "publishedAt": "2026-12-17T11:39:51Z",
-        "category": "sports",
-        "summary": "Samant Jakhar, initially viewed as a fast-bowling prospect, has transformed into a power-hitting all-rounder under the guidance of his coach, Narinder Gulia. Standing at 6'4\", Jakhar's skills have garnered attention, leading to a lucrative INR 5.2 crore deal with Chennai Super Kings for IPL 2027. His development highlights the potential of emerging cricket talents.",
-        "wordCount": 54
-      },
-      {
-        "title": "Will India participate in 2027 Asia Cup in Bangladesh?",
-        "url": "https://m.rediff.com/cricket/report/will-india-participate-in-2027-asia-cup-in-bangladesh/20261217.htm",
+        "title": "RCB Sold For Rs 16,660 Crore! New Owners Complete Takeover",
+        "url": "https://m.rediff.com/cricket/report/rcb-sold-for-rs-16660-crore-new-owners-complete-takeover/20261217.htm",
         "source": "Rediff.com",
-        "image": "https://im.rediff.com/1200-630/cricket/2026/dec/17india1.jpg",
-        "publishedAt": "2026-12-17T10:56:25Z",
+        "image": "https://im.rediff.com/1200-630/cricket/2026/mar/16rcb-squad1.jpg",
+        "publishedAt": "2026-12-17T18:22:34Z",
         "category": "sports",
-        "summary": "Bangladesh Cricket Board president Tamim Iqbal has expressed confidence that India will participate in the 2027 Asia Cup in Bangladesh, despite political tensions. He dismissed speculation regarding India's absence, emphasizing that the team will travel to Dhaka. This statement comes in response to uncertainty raised by the Pakistan Cricket Board about India's involvement in the tournament.",
-        "wordCount": 56
+        "summary": "The Aditya Birla Group, Times of India Group, Bolt Ventures, and Blackstone have finalized the acquisition of Royal Challengers Bengaluru's IPL and WPL teams from Diageo for Rs 16,660 crore. The announcement was made on Thursday, marking the completion of the takeover. This consortium aims to enhance the teams' performance and strengthen their presence in the leagues.",
+        "wordCount": 57
+      },
+      {
+        "title": "Punjab Kings to take legal action against 'good boy' Marco Jansen over IPL withdrawal",
+        "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-legal-action-marco-jansen-ipl-2027-withdrawal-3063596-2026-12-17",
+        "source": "India Today",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/marco-jansen-175956610-16x9_0.su3ihzkkm3uhcwwsouytscisv4oqokcaa1kmnfabho8?VersionId=2bCZ9HnyKXeM4YXxCkZvQuWMBhB7yDPW",
+        "publishedAt": "2026-12-17T16:00:35Z",
+        "category": "sports",
+        "summary": "Punjab Kings co-owner Ness Wadia announced plans for legal action against Marco Jansen following his late withdrawal from IPL 2027, despite being retained by the franchise. Wadia supports the BCCI's proposal for a lifetime ban on players who back out after committing to teams. The situation has raised concerns about player commitments in the league.",
+        "wordCount": 55
       }
     ],
     "health": [
       {
-        "title": "Dengue outbreak in Bangladesh claims three more lives, 2026 death toll reaches 550",
-        "url": "https://therahnuma.com/dengue-outbreak-in-bangladesh-claims-three-more-lives-2026-death-toll-reaches-550/",
-        "source": "The Rahnuma Daily",
-        "image": "https://therahnuma.com/wp-content/uploads/2026/12/dengue_mMq3Li3.png",
-        "publishedAt": "2026-12-17T12:30:18Z",
+        "title": "Neural correlates of cognitive alterations and hallucinations in Parkinson’s disease",
+        "url": "https://www.nature.com/articles/s41531-026-01653-9?error=cookies_not_supported&code=33f5b554-7804-4047-9528-6771063bfce7",
+        "source": "Nature",
+        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+        "publishedAt": "2026-12-17T23:54:15Z",
         "category": "health",
-        "summary": "Three additional deaths from dengue fever were reported in Bangladesh within 24 hours, raising the total fatalities for 2026 to 550. The outbreak continues to impact the country significantly, with health authorities monitoring the situation closely. The mosquito-borne disease has led to increased hospitalizations and public health concerns as efforts to control the spread remain ongoing.",
+        "summary": "A study on 53 Parkinson's disease patients examined the neural basis of hallucinations, ranging from minor to structured. Findings revealed altered functional connectivity between attention and default mode networks, predicting cognitive decline. Patients with hallucinations exhibited increased sensitivity to robotic procedures inducing presence hallucinations. The research emphasizes the significance of subcortical-cortical connectivity, particularly with the visual network, in cognitive alterations.",
+        "wordCount": 60
+      },
+      {
+        "title": "Vivek Subbiah: Largest Dataset of a RET Inhibitor in RET Fusion",
+        "url": "https://oncodaily.com/science/vivek-subbiah-655293",
+        "source": "Oncodaily",
+        "image": "https://oncodaily.com/pub/uploads/2026/09/424B8FFB-80E9-4A8E-A3C4-679D0A87BDB2.webp",
+        "publishedAt": "2026-12-17T22:53:54Z",
+        "category": "health",
+        "summary": "Vivek Subbiah announced the publication of the largest dataset on the RET inhibitor Selpercatinib, focusing on RET fusion-positive tumors beyond lung and thyroid cancers. The results, shared via LinkedIn, highlight tumor-agnostic findings that could impact treatment strategies. Subbiah leads the Early Phase Drug Development Program and the Rare Cancer Program at NYU Langone’s Perlmutter Cancer Center.",
         "wordCount": 56
       },
       {
-        "title": "Scientists have discovered an alternative pathway for glucose uptake in muscles that works without insulin",
-        "url": "https://www.unian.info/en/health/scientists-have-discovered-an-alternative-pathway-for-glucos-6509",
-        "source": "www.unian.info",
-        "image": "https://images.unian.info/2026/12/thumb-files/1200x0/1797434868-8253.webp",
-        "publishedAt": "2026-12-17T11:30:00Z",
+        "title": "Cold wave puts Kashmir hearts under strain: 49 heart attacks reported in 48 hours at Srinagar hospitals",
+        "url": "https://thekashmirhorizon.com/2026/12/18/cold-wave-puts-kashmir-hearts-under-strain-49-heart-attacks-reported-in-48-hours-at-srinagar-hospitals/",
+        "source": "The Kashmir Horizon",
+        "image": "https://thekashmirhorizon.com/wp-content/uploads/cold-wave.jpg",
+        "publishedAt": "2026-12-17T20:46:11Z",
         "category": "health",
-        "summary": "Researchers have identified a new glucose transport pathway in skeletal muscles of mice, named mSGLT, that operates independently of insulin. This discovery may lead to alternative diabetes medications that regulate blood sugar levels without relying on insulin. The findings suggest potential new treatment options for diabetes, offering hope for improved management of the condition in the future.",
-        "wordCount": 57
-      },
-      {
-        "title": "Why Two Women Of The Same Weight May Face Different Risks",
-        "url": "https://www.onlymyhealth.com/why-two-women-of-the-same-weight-may-face-different-risks-12977852680",
-        "source": "Onlymyhealth",
-        "image": "https://images.onlymyhealth.com/only-my-health-english/images/2026/12/17/template/image/mian-(1)-1797503638008.webp",
-        "publishedAt": "2026-12-17T11:12:58Z",
-        "category": "health",
-        "summary": "Two women with identical BMI may experience different cancer risks, according to researchers. They propose that genetics could influence fat storage locations and patterns, contributing to these disparities. This insight may enhance understanding of individual risk factors and improve cancer risk assessment and prevention strategies in the future, highlighting the complexity of health outcomes related to body weight.",
-        "wordCount": 58
+        "summary": "A cold wave in Kashmir has led to 49 reported heart attacks in 48 hours across Srinagar hospitals, with SMHS recording 31 cases and SKIMS reporting 15-18. Patients include individuals as young as 32. Cardiologists caution that winter can increase heart attack cases by 25-50%. The Health Minister has urged vulnerable individuals to take necessary precautions.",
+        "wordCount": 56
       }
     ],
     "science": [
       {
-        "title": "NASA's IMAP Discovers New Structure At The Edge Of Solar System's Boundary Heliosphere 'Filament'",
-        "url": "https://in.mashable.com/science/117424/nasas-imap-discovers-new-structure-at-the-edge-of-solar-systems-boundary-heliosphere-filament",
-        "source": "Mashable India | Latest Tech News, Sports, Entertainment & Reviews",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/00-aa-ws-f-cover-horizontal-2026-12-09t200918647-1-1-1-1_kff3.jpg",
-        "publishedAt": "2026-12-17T10:04:00Z",
+        "title": "Milky Way’s Big Starburst Spotted 11 Billion Years Later",
+        "url": "https://www.sci.news/astronomy/milky-way-gaia-sausage-enceladus-merger-star-formation-15274.html",
+        "source": "Sci.News",
+        "image": "https://cdn.sci.news/images/2026/12/image_15274-Early-Milky-Way.jpg",
+        "publishedAt": "2026-12-18T00:29:34Z",
         "category": "science",
-        "summary": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has identified a new structure, a filament, at the heliosphere's boundary. This discovery enhances understanding of the solar system's edge. IMAP collects energetic neutral atoms to map the heliosphere, building on the previous IBEX mission. Its instruments operate across a broader energy range, significantly improving data collection capabilities.",
+        "summary": "Astronomers have found clear evidence of a significant starburst event in the Milky Way, triggered by a collision with the smaller galaxy Gaia-Sausage-Enceladus approximately 11 billion years ago. This event caused a brief but intense period of star formation at the core of our Galaxy, marking a pivotal moment in its early development and structure.",
         "wordCount": 55
       },
       {
-        "title": "NASA practiced hunting alien oceans. Earth supplied the sparkle.",
-        "url": "https://digg.com/science/jfn59gzq",
-        "source": "Digg",
-        "image": "https://digg.com/science/jfn59gzq/opengraph-image?d05e320490a96d63",
-        "publishedAt": "2026-12-17T08:43:15Z",
+        "title": "Galaxy with lowest heavy-element content found in Chile",
+        "url": "https://ua.news/en/dovkolo-svitu/u-chili-vipadkovo-viiavili-galaktiku-z-naimenshim-vmistom-vazhkikh-elementiv-sciencedaily",
+        "source": "UA.NEWS",
+        "image": "https://cdn-cabinet.ua.news/uploads/images/chile_vidkryly_galaktyku_z_naymenshym_vm_1797550708489.webp",
+        "publishedAt": "2026-12-17T23:48:07Z",
         "category": "science",
-        "summary": "NASA’s OSIRIS-APEX spacecraft detected sunlight glinting off Earth’s oceans in 2025, aiding preparations for future searches for extraterrestrial oceans. The findings, published on December 16, 2026, in Nature, provide valuable insights for identifying similar features around distant stars. This research enhances understanding of potential habitability in other planetary systems by mimicking the conditions observed on Earth.",
-        "wordCount": 56
+        "summary": "Astronomers in Chile discovered UMP-DLA-1, a galaxy with the lowest known concentration of heavy elements, dating back to when the Universe was 1.1 billion years old. The international team utilized the Gemini South telescope for this accidental finding. This galaxy is primarily composed of lighter elements, providing insights into the early stages of cosmic evolution and element formation.",
+        "wordCount": 58
       }
     ],
     "entertainment": [
       {
-        "title": "Mahesh Babu's son Gautam Ghattamaneni reviews Avengers Doomsday, can not believe he woke up at 6 AM for a ‘mid movie’",
-        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/mahesh-babu-son-gautam-ghattamaneni-letterboxd-avengers-doomsday-review-woke-up-at-6-am-for-a-mid-movie-101797507240338.html",
-        "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/Gautam_Doomsday_review_1797507491424_VFja_1797507508350_izkk_d7d3c8fc-4c3b-4efc-9776-ca991f29f8fe_FdFP.jpg",
-        "publishedAt": "2026-12-17T12:21:13Z",
+        "title": "Horoscope Today: December 18, 2026",
+        "url": "https://www.vogue.in/content/horoscope-today-december-18-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
+        "publishedAt": "2026-12-18T00:30:00Z",
         "category": "entertainment",
-        "summary": "Mahesh Babu's son, Gautam Ghattamaneni, reviewed Marvel's \"Avengers: Doomsday,\" directed by the Russo Brothers, expressing disbelief at waking up at 6 AM for a \"mid movie.\" The film has received lukewarm reviews following its premieres, and Gautam appeared unimpressed. Neeshita Nyayapati, a seasoned journalist with a Master's in Journalism, continues to engage with cinema as a passionate movie enthusiast.",
-        "wordCount": 59
-      },
-      {
-        "title": "'You Are Disturbing Me': Aamir Khan Snaps At Woman Asking For Selfie, Watch",
-        "url": "https://www.ndtv.com/entertainment/you-are-disturbing-me-aamir-khan-snaps-at-woman-asking-for-selfie-watch-12478224",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/2q78jsw6g_aamir-khan_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-17T12:07:40Z",
-        "category": "entertainment",
-        "summary": "Aamir Khan experienced an uncomfortable interaction with a fan at the airport when she requested a selfie. A video of the incident, in which Khan expressed irritation and stated, \"You are disturbing me,\" has gained significant attention on social media, leading to widespread sharing among users. The exchange highlights the challenges celebrities face with public interactions.",
-        "wordCount": 56
-      },
-      {
-        "title": "CHOR NIKAL KE BHAGA 2 has an unnecessarily complicated narrative",
-        "url": "https://www.bollywoodhungama.com/movie/chor-nikal-ke-bhaga-2/critic-review/chor-nikal-ke-bhaga-2-movie-review/chor-nikal-ke-bhaga-2-has-an-unnecessarily-complicated-narrative/",
-        "source": "Bollywood Hungama",
-        "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Movie-Review-CHOR-NIKAL-KE-BHAGA-2-2.jpeg",
-        "publishedAt": "2026-12-17T12:06:28Z",
-        "category": "entertainment",
-        "summary": "Chor Nikal Ke Bhaga 2, directed by Ajay Singh, features Yami Gautam Dhar and Sunny Kaushal. The film follows a former air hostess, Neha, who encounters new troubles after the first installment. Critics rated it 2.5 out of 5, noting its unnecessarily complicated narrative. The movie continues the story from its predecessor, exploring themes of conflict and survival.",
+        "summary": "On December 18, 2026, horoscopes suggest that unexpected events may challenge initial perceptions. Aries individuals are encouraged to take control of their lives and adapt to changing circumstances. The day emphasizes the importance of resilience and self-reflection, prompting individuals to reassess their situations and make necessary adjustments. Overall, the stars indicate a time for personal empowerment and growth.",
         "wordCount": 58
+      },
+      {
+        "title": "Aries Horoscope Today: December 18, 2026",
+        "url": "https://www.vogue.in/content/aries-horoscope-today-december-18-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/16:9/w_1280,c_limit/1-Aries_16;9.png",
+        "publishedAt": "2026-12-18T00:20:00Z",
+        "category": "entertainment",
+        "summary": "On December 18, 2026, Aries individuals are encouraged to reassess their current situations, as events may not align with initial expectations. This period presents an opportunity for Aries to take control of their lives, adapt to changes, and make necessary adjustments. It is a time for reflection and proactive decision-making to navigate unfolding circumstances effectively.",
+        "wordCount": 55
+      },
+      {
+        "title": "Gemini Horoscope Today: December 18, 2026",
+        "url": "https://www.vogue.in/content/gemini-horoscope-today-december-18-2026",
+        "source": "Vogue India",
+        "image": "https://assets.vogue.in/photos/6912e04cf280aa95e93d0629/16:9/w_1280,c_limit/3-Gemini_16;9.png",
+        "publishedAt": "2026-12-18T00:20:00Z",
+        "category": "entertainment",
+        "summary": "On December 18, 2026, Geminis are encouraged to reconnect with their inner voice, having previously drifted with external influences. This disconnection may have led to skepticism about positive developments in their lives. The horoscope suggests a need for self-reflection and awareness to regain confidence and clarity, allowing Geminis to embrace opportunities without doubt or hesitation.",
+        "wordCount": 55
       }
     ]
   }
