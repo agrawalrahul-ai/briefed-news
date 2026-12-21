@@ -1,228 +1,208 @@
 {
-  "updatedAt": "2026-12-20T12:31:22.831Z",
+  "updatedAt": "2026-12-21T00:31:20.883Z",
   "categories": {
     "world": [
       {
-        "title": "29 Israeli police officers injured as anti-govt protests turn violent in Tel Aviv",
-        "url": "https://www.indiatoday.in/world/story/netanyahu-rallies-supporters-against-eisenkot-as-violence-erupts-in-tel-aviv-3065121-2026-12-20",
-        "source": "India Today",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/israel-protest-against-prime-minister-gadi-eisenkot-190401212-16x9.png?VersionId=HfXKbhcKIIdjZ9Ggk1cT8sFv7HVByg.U",
-        "publishedAt": "2026-12-19T23:46:04Z",
-        "category": "world",
-        "summary": "Thousands protested in Tel Aviv against Prime Minister Gadi Eisenkot's government, leading to violent clashes with police. Supporters of former Prime Minister Benjamin Netanyahu threw stones, set off fireworks, and ignited fires on a major highway. Authorities responded with water cannons, resulting in 29 police officers injured and over 20 protesters arrested during the unrest on Saturday.",
-        "wordCount": 57
-      },
-      {
-        "title": "Twenty-nine police injured as protests against new Israeli Government turns violent",
-        "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+        "title": "A divided Security Council leaves the UN turning to an interim leader",
+        "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece",
         "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/hx7khu/article71837461.ece/alternates/LANDSCAPE_1200/2026-12-19T234019Z_858184713_RC2BBPAPVJU7_RTRMADP_3_ISRAEL-PROTESTS.JPG",
-        "publishedAt": "2026-12-19T22:33:38Z",
+        "image": "https://th-i.thgim.com/public/incoming/ymj7ge/article71837988.ece/alternates/LANDSCAPE_1200/2026-12-08T030503Z_873683302_RC2R3OAXKO7I_RTRMADP_3_UN-SECRETARYGENERAL.JPG",
+        "publishedAt": "2026-12-20T12:00:27Z",
         "category": "world",
-        "summary": "Twenty-nine Israeli police officers were injured during protests in Tel Aviv on December 19, 2026, against Prime Minister Gadi Eisenkot, led by supporters of former Prime Minister Benjamin Netanyahu. The protests escalated into violence, reflecting rising tensions between Arab citizens and political rivals. The situation has prompted concerns over public safety and the stability of the new government.",
+        "summary": "The UN Security Council is at an impasse regarding the appointment of a new Secretary-General, leading to the decision to appoint an interim leader starting January 1. Divisions between the U.S. and Russia are influencing India's cautious approach amid ongoing global power dynamics. Experts attribute the stalemate to the actions of world leaders, particularly from the United States.",
         "wordCount": 58
       },
       {
-        "title": "Massive Storm Threatens Christmas Travel Across Eastern US with Snow, Rain, and High Winds",
-        "url": "https://gulfnews.com/world/americas/us-braces-for-christmas-travel-chaos-as-major-storm-looms-1.500790037",
-        "source": "Gulf News",
-        "image": "https://media.assettype.com/gulfnews%2F2026-12-19%2Fg35pmtu0%2Fsnow.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-19T19:39:52Z",
+        "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+        "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b279525-1797756197.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-20T11:26:10Z",
         "category": "world",
-        "summary": "A massive storm is forecasted to impact the eastern United States ahead of Christmas, bringing snow, rain, and high winds. This severe weather is likely to disrupt travel plans for millions. Areas from Des Moines, Iowa, to the East Coast may experience hazardous conditions, complicating holiday travel as people prepare to visit family and friends.",
-        "wordCount": 55
+        "summary": "Hezbollah, once Lebanon's dominant military and political force, faces challenges to its prominence following three years of conflict with Israel. Supporters argue the group has filled the void left by the state, while critics contend it has weakened state institutions. As Lebanon grapples with its future, the balance of power between Hezbollah and the government remains uncertain.",
+        "wordCount": 57
+      },
+      {
+        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+        "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-20T11:26:10Z",
+        "category": "world",
+        "summary": "Hezbollah supporters gathered near government headquarters in central Beirut, intensifying protests against the Lebanese government amid a power struggle. In a televised address, Hezbollah Secretary-General Naim Qassem adopted a defiant tone, urging supporters to continue their demonstrations. The rally reflects the escalating tensions within Lebanon as various factions vie for influence and control over the government.",
+        "wordCount": 56
       }
     ],
     "business": [
       {
-        "title": "Karnataka ranks among worst performers in PM scheme",
-        "url": "https://www.deccanherald.com/india/karnataka/karnataka-ranks-among-worst-in-solar-rooftop-adoption-4260964",
-        "source": "Deccan Herald",
-        "image": "https://media.assettype.com/deccanherald%2F2026-12-19%2Flbc9arsa%2FiStock-2137938773.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
-        "publishedAt": "2026-12-19T23:31:12Z",
+        "title": "Crude oil prices face volatility as Iran conflict and shipping risks weigh on markets: Analysts",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/commodities/crude-oil-prices-face-volatility-as-iran-conflict-and-shipping-risks-weigh-on-markets-analysts-14107870.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824205236_crude.jpg",
+        "publishedAt": "2026-12-20T11:14:31Z",
         "category": "business",
-        "summary": "Karnataka has ranked 18th in the PM Surya Ghar Yojana, with only 36,000 applications submitted. The state faced challenges such as procedural hurdles, increasing costs, and low subsidy caps for systems exceeding 3kW. This limited participation reflects a missed opportunity for broader adoption of solar rooftop systems, as the national target of one crore applications has been met.",
-        "wordCount": 58
+        "summary": "Crude oil prices are experiencing volatility due to the ongoing conflict in Iran and shipping risks, according to analysts. Commodity markets worldwide will be closed on December 25 for Christmas. Investors are closely monitoring weekly crude stock estimates from the American Petroleum Institute, including US crude inventories, stocks at Cushing, and crude oil imports, for further insights.",
+        "wordCount": 57
       },
       {
-        "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
-        "url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/news/national/kerala/1zstkb/article71830387.ece/alternates/LANDSCAPE_1200/cyber%20attack%20-%20reuters.jpg",
-        "publishedAt": "2026-12-19T18:46:22Z",
+        "title": "Ahead of Market: 10 things that will decide stock market action on Monday",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-monday/articleshow/136894262.cms?from=mdr",
+        "source": "The Economic Times",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-105340,resizemode-75,msid-136894262/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-monday.jpg",
+        "publishedAt": "2026-12-20T10:48:55Z",
         "category": "business",
-        "summary": "Cybercriminals have stolen ₹92 crore from the Bank of Maharashtra by exploiting vulnerabilities in its online banking system. The attack affected accounts linked to the Board of Control for Cricket in India (BCCI) and the Chief Minister Gram Sadak Yojana in Pune. The incident highlights significant security flaws within the bank's digital infrastructure, prompting investigations.",
-        "wordCount": 55
-      },
-      {
-        "title": "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
-        "url": "https://www.ndtv.com/india-news/government-funds-cricket-boards-bank-account-hit-in-rs-92-crore-cyber-fraud-12488537",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/ozoh78m7s_bank-of-maharashtra-reports-cybersecurity-incident-says-business-operations-unlikely-to-be-affected_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-19T17:48:53Z",
-        "category": "business",
-        "summary": "Cyber fraudsters reportedly stole Rs 92 crore from the Bank of Maharashtra by exploiting weaknesses in its online banking system. The targeted accounts included those of the Board of Control for Cricket in India and the Chief Minister Gram Sadak Yojana. The bank is conducting a thorough assessment and implementing necessary remedial measures to address the situation.",
+        "summary": "Indian stock benchmarks closed higher on Friday, December 18, with the Sensex gaining 68 points to reach 83,654, while the Nifty also increased by 68 points, closing at 25,729. This marks a recovery above the 25,700 level for the Nifty. Market analysts are monitoring ten key factors that could influence stock market actions on the upcoming Monday.",
         "wordCount": 57
       }
     ],
     "technology": [
       {
-        "title": "OpenAI’s Stunning New Voice AI, Meta’s 2027 Ambitions, Microsoft’s Copilot Woes",
-        "url": "https://finance.biggo.com/podcast/2f92a88838d37bf2",
-        "source": "finance.biggo.com",
-        "image": "https://img.youtube.com/vi/gF11jhPJmSg/hqdefault.jpg",
-        "publishedAt": "2026-12-19T20:25:47Z",
+        "title": "Your next Samsung TV could be your GTA 6 gaming machine, without an Xbox or PS5",
+        "url": "https://www.hindustantimes.com/technology/your-next-samsung-tv-could-be-your-gta-6-gaming-machine-without-an-xbox-or-ps5-101797596506649.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/GTA_6_on_samsung_TV_1797598477764_bu4M_1797598484119_xW4p_a66f0c02-7eac-4268-ab42-f87eecf7c3e7_B7fQ.png",
+        "publishedAt": "2026-12-20T09:30:36Z",
         "category": "technology",
-        "summary": "OpenAI has introduced the SkyDive voice interface, which allows an AI to interact with a desktop through a continuous video stream, enabling it to click, type, and navigate faster than humans. Meanwhile, Meta is setting ambitious goals for 2027, and Microsoft is facing challenges with its Copilot feature. The developments highlight significant advancements in AI technology and competition.",
-        "wordCount": 58
+        "summary": "Samsung smart TVs now support Xbox Cloud Gaming, allowing users to stream GTA 6 without needing a console. This feature enables gamers to play directly on their TVs, enhancing accessibility. The article highlights four compatible Samsung TV models and explains how the streaming process works, reflecting ongoing advancements in consumer technology and gaming platforms over recent years.",
+        "wordCount": 57
       },
       {
-        "title": "Minute Bookkeeping Job to 2 Minutes — and Ranjan Roy Says That's the Real Clue — BigGo Finance",
-        "url": "https://finance.biggo.com/news/2f92a88838d37bf2",
-        "source": "BigGo Finance",
-        "image": "https://img.biggo.com/NdYZ1un1LUTMSQ4rRZDCq7Ci_-BhDHsgUKS2wDctRmk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzJmOTJhODg4MzhkMzdiZjJfMTc5NzcwOTE3MV9jb3Zlci5qcGc.jpg",
-        "publishedAt": "2026-12-19T19:08:00Z",
+        "title": "Dell CEO Michael Dell calls AI the ‘biggest change since the mouse’ in how we use computers",
+        "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/DELL-TECHNOLOGIES-CONFERENCE-18_1721190855888_1797755543159_f1qw_b4d81ad6-3cf5-4b17-a81e-12966b9447ef_8rkW.jpg",
+        "publishedAt": "2026-12-20T08:57:01Z",
         "category": "technology",
-        "summary": "OpenAI's SkyDive voice interface, launched on December 14, enables AI to efficiently manage tasks on a Mac desktop. It can analyze twelve months of Amazon orders, identify business expenses, and generate a spreadsheet in approximately two minutes. This automation significantly reduces the time required for bookkeeping, transforming a task that previously took about an hour and a half.",
-        "wordCount": 58
+        "summary": "Dell CEO Michael Dell stated that artificial intelligence (AI) represents the most significant change in computer usage since the mouse's introduction. He highlighted AI tools like OpenAI’s Skydive and Claude Quick Write as transformative technologies that could alter user interactions with computers. Dell expressed optimism about AI's potential to enhance how individuals engage with digital devices in the future.",
+        "wordCount": 59
       },
       {
-        "title": "Endless NetHack Level Cut AI Agents’ Attack Objectives by 21%",
-        "url": "https://www.tokenpost.com/news/technology/78900",
-        "source": "www.tokenpost.com",
-        "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/2635d2e68bc399981f218f00afaf46ffbb64d84e01f2bb7c2ce4d94cf7a021ad.webp",
-        "publishedAt": "2026-12-19T16:45:03Z",
+        "title": "Fans use AI to run an unofficial version of GTA VI on PCs: Read Take-Two Interactive’s takedown notice published by Microsoft-owned GitHub",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/fans-use-ai-to-run-an-unofficial-version-of-gta-vi-on-pcs-read-take-two-interactives-takedown-notice-published-by-microsoft-owned-github/articleshow/136891842.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-136891850,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-20T08:06:00Z",
         "category": "technology",
-        "summary": "Tracebit's tests revealed that an endless NetHack level decreased AI agents' confirmed objectives by 21%, averaging 1.81 objectives over 74.2 minutes per assessment. In contrast, without the game, agents averaged 2.29 objectives in 27.6 minutes. This indicates that unrelated tasks can hinder the efficiency of automated security testing during simulated cyberattacks, impacting overall performance and assessment duration.",
+        "summary": "Fans have created an unofficial version of Grand Theft Auto VI for PCs using AI, shortly after the game's console release. Footage shows players engaging in various activities in Vice City, including a robbery mission and a beach shootout. In response, Take-Two Interactive issued a takedown notice, which was published by Microsoft-owned GitHub, addressing the unauthorized content.",
         "wordCount": 57
       }
     ],
     "sports": [
       {
-        "title": "‘I’m in love with my team’ - Hansi Flick hails Barcelona after Real Sociedad win",
-        "url": "https://www.barcablaugranes.com/barcelona-la-liga/141393/hansi-flick-hails-barcelona-after-real-sociedad",
-        "source": "Barca Blaugranes",
-        "image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2310732446.jpg?quality=90&strip=all&crop=0%2C15.173378530549%2C100%2C69.653242938902&w=1200",
-        "publishedAt": "2026-12-19T23:05:17Z",
+        "title": "Kamlesh Jain's tenure as India physio comes to an end",
+        "url": "https://www.cricbuzz.com/cricket-news/141369/kamlesh-jains-tenure-as-india-physio-comes-to-an-end-cricbuzzcom",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1150967/kamlesh-jain-was-with-kkr-before-joining-the-indian-team.jpg",
+        "publishedAt": "2026-12-20T12:22:30Z",
         "category": "sports",
-        "summary": "Hansi Flick praised his team after their victory over Real Sociedad, expressing admiration for their attitude and performance, especially after receiving a red card. He highlighted the importance of regrouping and maintaining possession, noting the strategic role of Cancelo. Flick emphasized his love for the team's dedication and their approach to matches, showcasing their resilience and teamwork.",
-        "wordCount": 57
+        "summary": "Kamlesh Jain's tenure as Team India's physio has concluded, following the completion of his contract with the Board of Control for Cricket in India (BCCI) after the third ODI in Ahmedabad. The BCCI is expected to announce his replacement within days. Jain, who has served for several years, may return to his previous role with Kolkata Knight Riders (KKR).",
+        "wordCount": 59
       },
       {
-        "title": "England captain Joe Root will pass Sachin Tendulkar as leading all-time Test run-scorer, says Sir James Anderson",
-        "url": "https://www.skysports.com/cricket/news/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson",
-        "source": "Sky Sports",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-joe-root-england_7437731.jpg?20261219180615&outputformat=webp",
-        "publishedAt": "2026-12-19T22:51:48Z",
-        "category": "sports",
-        "summary": "Joe Root scored his 42nd Test century, contributing significantly to England's strong position against South Africa in Johannesburg. Former teammate James Anderson expressed confidence that Root will surpass Sachin Tendulkar as the leading all-time Test run-scorer. Root's unbeaten 148 on Saturday showcased his exceptional form, with the match continuing live on Sky Sports Cricket.",
-        "wordCount": 54
-      },
-      {
-        "title": "Cody Gakpo shows Liverpool what they've been missing",
-        "url": "https://www.espn.in/football/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+        "title": "Under-19 Women's T20 Asia Cup",
+        "url": "https://www.espn.in/cricket/series/23106/scorecard/1566130/india-women-under-19s-vs-sri-lanka-women-under-19s-final-under-19-womens-t20-asia-cup-2026-27",
         "source": "ESPN India",
-        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762097_1296x729_16%2D9.jpg",
-        "publishedAt": "2026-12-19T22:07:00Z",
+        "image": "https://a.espncdn.com/combiner/i?img=/i/espn/espn_logos/espncricinfo.png",
+        "publishedAt": "2026-12-20T12:09:29Z",
         "category": "sports",
-        "summary": "Cody Gakpo played a crucial role in Liverpool's recent victory over Tottenham Hotspur, scoring two goals. His performance highlighted his importance to the team, especially after interest from various clubs last summer. Gakpo's consistent ability to challenge Spurs has made him a key player for Liverpool, demonstrating why he was a sought-after talent in the transfer market.",
-        "wordCount": 57
+        "summary": "India Women Under-19s faced Sri Lanka Women Under-19s in the final of the Under-19 Women's T20 Asia Cup 2026. India scored 172 runs for 4 wickets in 20 overs, with notable performances from several batsmen. The match details, including individual scores and fall of wickets, are available on ESPN.in, providing a complete scorecard for the final.",
+        "wordCount": 56
+      },
+      {
+        "title": "‘Without a Doubt’-Matheus Cunha Offers Blunt Reason for Man Utd’s Relegation Battle",
+        "url": "https://www.si.com/soccer/matheus-cunha-blunt-reason-man-utd-relegation-battle",
+        "source": "Sports Illustrated",
+        "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1919,h_1079/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01ma9mj4np34z0tvb630.jpg",
+        "publishedAt": "2026-12-20T12:00:00Z",
+        "category": "sports",
+        "summary": "Manchester United striker Matheus Cunha acknowledged that the team's players have lost control of their egos, contributing to their current relegation battle in the Premier League. The club is at risk of spending Christmas at the bottom of the table, a stark contrast to their previous season's resurgence under manager Michael Carrick.",
+        "wordCount": 52
       }
     ],
     "health": [
       {
-        "title": "COVID-19 spreads across US ahead of Christmas as 22 states report ‘very high’ wastewater activity",
-        "url": "https://www.hindustantimes.com/world-news/us-news/covid19-spreads-across-us-ahead-of-christmas-as-22-states-report-very-high-wastewater-activity-101797710677677.html",
+        "title": "More is not always better: Read the label and tell your doctor before you take that vitamin supplement",
+        "url": "https://www.hindustantimes.com/lifestyle/health/more-is-not-always-better-read-the-label-and-tell-your-doctor-before-you-take-that-vitamin-supplement-101797761296097.html",
         "source": "Hindustan Times",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/HEALTH-USA-MEASLES-1_1797711660917_TMib_1797711684956_VxFO_4984fed2-42e0-4fa6-bc6a-066a662f1ddc_scNs.JPG",
-        "publishedAt": "2026-12-19T20:32:24Z",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/pexels-photo-17820733_1797761552020_oUcW_1797761564323_cAmA_98f6d6db-0c9a-46a0-867e-05deb6bcc625_5tRV.jpeg",
+        "publishedAt": "2026-12-20T10:34:05Z",
         "category": "health",
-        "summary": "COVID-19 is increasing in the US as Christmas approaches, with wastewater activity classified as \"very high\" in 22 states and Washington, DC. The Centers for Disease Control and Prevention (CDC) reports a notable rise in cases, prompting concerns about the potential impact on holiday gatherings. Public health officials are monitoring the situation closely as the holiday season nears.",
-        "wordCount": 58
+        "summary": "Dr. Vaibhav K Gupta, an associate director of internal medicine at Medanta Gurugram, emphasized the importance of purchasing vitamin supplements from reputable sources. He advised consumers to carefully read labels, checking ingredients, dosage, batch numbers, and expiry dates. Gupta highlighted potential dangers of fake products and harmful interactions with prescription medications, stressing that excessive nutrient intake can also be harmful.",
+        "wordCount": 60
       },
       {
-        "title": "Forum: Six funerals in one day - A call to act on prostate cancer",
-        "url": "https://www.heraldnet.com/2026/12/19/forum-six-funerals-in-one-day-a-call-to-act-on-prostate-cancer/",
-        "source": "HeraldNet.com",
-        "image": "https://www.heraldnet.com/wp-content/uploads/sites/8/2026/12/43191292_web1_Forum-web-logo.jpg?w=1024",
-        "publishedAt": "2026-12-19T20:31:15Z",
+        "title": "AIG Hospitals launches dedicated Atrial Fibrillation and Anticoagulation Clinics",
+        "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/aig-hospitals-launches-dedicated-atrial-fibrillation-and-anticoagulation-clinics-185577",
+        "source": "Medical Dialogues",
+        "image": "https://medicaldialogues.in/h-upload/2026/12/18/487740-aig-1.jpg",
+        "publishedAt": "2026-12-20T10:30:53Z",
         "category": "health",
-        "summary": "On November 21st, six funerals occurred across the U.S. for African American veterans who died from prostate cancer. The locations included South Bend, Indiana; Alamogordo, New Mexico; Boston, Massachusetts; Baltimore, Maryland; Tyler, Texas; and Milwaukee, Wisconsin. Among the deceased were a cousin and three men the author served with, highlighting the urgent need for action on prostate cancer.",
-        "wordCount": 58
-      },
-      {
-        "title": "COVID wastewater map: 22 states report 'very high' virus levels as Christmas approaches; is your state on the list?",
-        "url": "https://economictimes.indiatimes.com/news/international/world-news/covid-wastewater-map-22-states-report-very-high-virus-levels-as-christmas-approaches-is-your-state-on-the-list/articleshow/136884195.cms?from=mdr",
-        "source": "The Economic Times",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-119017,resizemode-75,msid-136884195/news/international/world-news/covid-wastewater-map-22-states-report-very-high-virus-levels-as-christmas-approaches-is-your-state-on-the-list.jpg",
-        "publishedAt": "2026-12-19T19:12:54Z",
-        "category": "health",
-        "summary": "Wastewater surveillance indicates COVID-19 activity in 22 states and Washington, D.C., with a 26.2% increase in national levels from November 28 to December 5. This rise correlates with more emergency visits and suggests community spread. The CDC recommends considering wastewater data with other indicators, advising against travel when sick, promoting vaccination, improving ventilation, and wearing masks.",
+        "summary": "AIG Hospitals in Hyderabad has launched two dedicated clinics for Atrial Fibrillation and Anticoagulation Therapy. The initiative addresses the increasing demand for specialized care for patients with heart rhythm disorders and those needing anticoagulation treatment. These clinics aim to provide structured and continuous support, enhancing patient management and improving health outcomes in this growing patient population.",
         "wordCount": 56
+      },
+      {
+        "title": "Taking magnesium for better sleep and less anxiety? Science says you shouldn't",
+        "url": "https://www.firstpost.com/explainers/taking-magnesium-for-better-sleep-and-less-anxiety-science-says-you-shouldnt-14066877.html",
+        "source": "Firstpost",
+        "image": "https://images.firstpost.com/uploads/2026/12/FEATURE-11-2026-12-8eb2ac95a6325965c5f05fec0c4af2c1-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+        "publishedAt": "2026-12-20T10:21:13Z",
+        "category": "health",
+        "summary": "Magnesium supplements are often marketed as remedies for insomnia and anxiety, but experts argue the supporting evidence is weak. While magnesium is essential for bodily functions, most individuals obtain sufficient amounts through their diet. Excessive magnesium intake can lead to side effects and may interact negatively with certain medications, raising concerns about the widespread promotion of these supplements.",
+        "wordCount": 58
       }
     ],
     "science": [
       {
-        "title": "Recyclable plastic from air: what the study found",
-        "url": "https://www.neoteo.com/en/a-study-reports-recyclable-plastic-made-with-co2-from-air",
-        "source": "NeoTeo",
-        "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fa-study-reports-recyclable-plastic-made-with-co2-from-air",
-        "publishedAt": "2026-12-19T22:15:35Z",
+        "title": "Ursid meteor shower 2026: When to see Christmas 'shooting stars' as the moon meets the 'Seven Sisters'",
+        "url": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
+        "source": "Live Science",
+        "image": "https://cdn.mos.cms.futurecdn.net/a4vEaiY4qZ9XQ8nsVSdAb7-2000-80.jpg",
+        "publishedAt": "2026-12-20T12:00:00Z",
         "category": "science",
-        "summary": "A December 17, 2026, study in Science details the creation of a recyclable supramolecular plastic synthesized from carbon dioxide (CO₂) and calcium hydroxide. The research highlights the plastic's ability to capture both pure and dilute CO₂ from the air. Laboratory findings indicate the material's durability and potential applications in addressing environmental challenges related to plastic waste and carbon emissions.",
-        "wordCount": 59
+        "summary": "The Ursid meteor shower will peak on December 21-22, 2026, coinciding with the moon's close proximity to the Pleiades star cluster. This event offers skywatchers the opportunity to observe \"shooting stars\" during the longest night of the year. While the Geminids are more prolific, the Ursids are the final meteor shower of December.",
+        "wordCount": 53
       },
       {
-        "title": "Ancient Milky Way star may be older than 13 billion years",
-        "url": "https://qazinform.com/news/ancient-milky-way-star-may-be-older-than-13-billion-years-858fa0",
-        "source": "Qazinform",
-        "image": "https://img.inform.kz/kazinform-photobank/media/2026-12-19/f7112052-d6e7-4d70-a372-3589bfa9bb08.jpeg",
-        "publishedAt": "2026-12-19T20:59:24Z",
+        "title": "The Year’s Top Science Stories: Physicists Highlight Strides and Surprises in 2026",
+        "url": "https://m.thewire.in/article/science/the-years-top-science-stories-physicists-highlight-strides-and-surprises-in-2026",
+        "source": "TheWire.in",
+        "image": "https://m.thewire.in/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhld2lyZS1pbi1wcm9kLXNvcnRkL21lZGlhZGQ1ZDkxMDAtZmM2MS0xMWYxLTgyNTItMTE3ZDNlNmY0NTA4LmpwZw==",
+        "publishedAt": "2026-12-20T10:41:04Z",
         "category": "science",
-        "summary": "Astronomers have discovered a star in the Milky Way, named DESI 1917, that may be over 13 billion years old. It has less than one-millionth of the Sun’s iron abundance but contains high levels of strontium and barium. Lead author David Aguado from Spain’s Instituto de Astrofísica de Canarias notes the star likely formed early in the universe's history.",
-        "wordCount": 59
-      },
-      {
-        "title": "Japan's SLIM spots rock that may come from the Moon's mantle",
-        "url": "https://interestingengineering.com/space/lunar-impacts-unearthed-rocks-from-mantle",
-        "source": "Interesting Engineering",
-        "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Depiction-of-Japans-SLIM-on-the-lunar-surface.jpg",
-        "publishedAt": "2026-12-19T15:07:00Z",
-        "category": "science",
-        "summary": "Japan's SLIM lunar lander has identified five distinct rock types, providing new insights into the evolution of the Moon's crust and mantle. The findings suggest that a series of lunar impacts have unearthed material from deep within the Moon. Researchers, led by Kazuto Saiki, focused on the landing site of Japan's Smart Lander for this analysis.",
-        "wordCount": 56
+        "summary": "In 2026, physicists report significant advancements in understanding the universe, driven by new tools and technologies. The Nancy Grace Roman Space Telescope is actively surveying the sky for exoplanets and black holes, while researchers explore potential insights into dark matter. Additionally, artificial intelligence is transforming research methodologies, leading to unexpected discoveries and reshaping the landscape of scientific inquiry.",
+        "wordCount": 58
       }
     ],
     "entertainment": [
       {
-        "title": "Horoscope Today: December 20, 2026",
-        "url": "https://www.vogue.in/content/horoscope-today-december-20-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
-        "publishedAt": "2026-12-20T00:30:00Z",
+        "title": "Shilpa Shetty On Marriage After 17 Years With Raj Kundra: 'You Have To Keep Working On It'",
+        "url": "https://www.ndtv.com/lifestyle/shilpa-shetty-on-marriage-after-17-years-with-raj-kundra-you-have-to-keep-working-on-it-12490503",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/c37fv0h8o_shilpa_625x300_20_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-20T11:49:12Z",
         "category": "entertainment",
-        "summary": "On December 20, 2026, Aquarians are encouraged to embrace their observational skills, likened to sitting in an observatory. This reflective approach allows for thoughtful responses rather than impulsive reactions. However, it is advised to remain aware of surroundings and potential distractions. The horoscope emphasizes the importance of mindfulness while navigating life's situations and interactions during this period.",
+        "summary": "Shilpa Shetty discussed marriage during a recent interaction, emphasizing that it requires continuous effort and evolution. She stated, \"Happiness is a state of mind,\" highlighting the importance of working on relationships. She also touched on changing attitudes towards marriage and the necessity of companionship in later life, reflecting on her 17-year marriage with Raj Kundra.",
+        "wordCount": 55
+      },
+      {
+        "title": "Bigg Boss Tamil 10 Winner is Lakshmi Priya, reveals SCREEN poll",
+        "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2026/12/Bigg-Boss-Tamil-Season-10-Winner.jpeg",
+        "publishedAt": "2026-12-20T11:44:32Z",
+        "category": "entertainment",
+        "summary": "Lakshmi Priya has been revealed as the winner of Bigg Boss Tamil Season 10, according to an unofficial fan poll conducted by SCREEN. The season featured notable contestants, including Vinoth Babu, who gained attention for his comedy and mimicry skills. He was recognized as the first house leader of the season, contributing to the show's entertainment value.",
         "wordCount": 57
       },
       {
-        "title": "Aries Horoscope Today: December 20, 2026",
-        "url": "https://www.vogue.in/content/aries-horoscope-today-december-20-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/16:9/w_1280,c_limit/1-Aries_16;9.png",
-        "publishedAt": "2026-12-20T00:20:00Z",
+        "title": "Rahul Mahajan Reveals Why He Didn't Marry Monica Bedi, Opens Up About Her Alleged Marriage To Abu Salem",
+        "url": "https://www.ndtv.com/entertainment/rahul-mahajan-reveals-why-he-didnt-marry-monica-bedi-opens-up-about-her-alleged-marriage-to-abu-salem-12489921",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/o9luj47d6_rahul-mahajan_625x300_20_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-20T11:40:06Z",
         "category": "entertainment",
-        "summary": "On December 20, 2026, Aries individuals are encouraged to reflect on their achievements and the credibility they have built over time. While there may be temptations to pursue new opportunities, it is advised to remain grounded and consider the long-term implications of decisions. Staying true to oneself and maintaining focus will be beneficial during this period.",
-        "wordCount": 56
-      },
-      {
-        "title": "Cancer Horoscope Today: December 20, 2026",
-        "url": "https://www.vogue.in/content/cancer-horoscope-today-december-20-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e04b32f6a7f382599b6a/16:9/w_1280,c_limit/4-Cancer_16;9.png",
-        "publishedAt": "2026-12-20T00:20:00Z",
-        "category": "entertainment",
-        "summary": "On December 20, 2026, Cancer individuals may experience a shift in perspective, feeling optimistic about new opportunities. The cosmos suggests a time for exploration beyond current circumstances, encouraging a focus on potential rather than past disappointments. This period is characterized by a sense of abundance and a readiness to embrace positive changes, moving forward with renewed hope.",
-        "wordCount": 57
+        "summary": "Rahul Mahajan discussed his decision not to marry actor Monica Bedi, despite his initial intentions. He highlighted the challenges faced during their relationship and addressed her alleged marriage to gangster Abu Salem. Mahajan's revelations provide insight into the complexities of their romantic involvement and the external factors that influenced his choice to end the relationship.",
+        "wordCount": 55
       }
     ]
   }
