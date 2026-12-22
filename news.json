@@ -1,217 +1,217 @@
 {
-  "updatedAt": "2026-12-21T12:31:22.622Z",
+  "updatedAt": "2026-12-22T00:31:29.967Z",
   "categories": {
     "world": [
       {
-        "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
-        "url": "https://edition.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-        "source": "CNN",
-        "image": "https://media.cnn.com/api/v1/images/stellar/prod/web-rain-and-snow-accum-euro-1219.png?c=16x9&q=w_800,c_fill",
-        "publishedAt": "2026-12-20T18:02:54Z",
+        "title": "US-Iran War Live Updates: Tehran dares US, says it can break naval blockade ‘whenever we decide’",
+        "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2026/12/hormuz.jpg",
+        "publishedAt": "2026-12-21T12:08:31Z",
         "category": "world",
-        "summary": "A storm is impacting millions of travelers this Christmas week, bringing severe weather across the United States. The Midwest may experience blizzard conditions, while the South could face severe thunderstorms and tornadoes. Additionally, much of the East Coast is expected to see heavy rainfall. This weather system poses significant challenges for those traveling during the holiday season.",
-        "wordCount": 57
+        "summary": "Iran has asserted its capability to break the US naval blockade at any time, amid ongoing tensions. The country faces significant challenges, including a gas shortage that has resulted in power cuts and school closures. Meanwhile, US Treasury Secretary Scott Bessent criticized Iranian leadership for prioritizing nuclear ambitions and proxy conflicts over domestic issues, impacting citizens' daily lives.",
+        "wordCount": 58
       },
       {
-        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-        "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+        "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+        "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power",
         "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630",
-        "publishedAt": "2026-12-20T16:56:51Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b26f6e9-1797715689.jpg?resize=1200%2C675",
+        "publishedAt": "2026-12-21T11:30:22Z",
         "category": "world",
-        "summary": "Since July, over 170 attacks on commercial shipping have occurred in the Black Sea and Sea of Azov. Romanian President Nicusor Dan has accused Russia of conducting drone strikes on three vessels. This increase in assaults on merchant ships is particularly concerning for NATO member states, with more than a dozen ships reported damaged amid escalating tensions in the region.",
-        "wordCount": 60
-      },
-      {
-        "title": "Russian Strikes Kill 4 In Ukraine, Kyiv Responds With 200 Drones And Missiles",
-        "url": "https://www.ndtv.com/world-news/russian-strikes-kill-4-in-ukraine-kyiv-responds-with-200-drones-and-missiles-12491295",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/9ksxclei9_kerch-bridge-afp_625x300_20_December_26.jpeg",
-        "publishedAt": "2026-12-20T15:58:27Z",
-        "category": "world",
-        "summary": "Russian shelling in Ukraine's Zaporizhzhia region resulted in four deaths and 65 injuries, including two children, according to the Ukrainian State Emergency Service. In response, Ukraine launched drone and missile strikes on Russia's Kerch Bridge, marking the second attack in three days. The ongoing conflict remains at a stalemate, with both sides continuing military operations.",
-        "wordCount": 55
+        "summary": "Violent protests in Israel persisted into Sunday night, with thousands rallying against the new government. Analysts suggest Prime Minister Netanyahu aims to exploit the unrest by vilifying the Arab alliance and targeting opposition leader Eisenkot. Some demonstrators attacked a bus driven by a Palestinian, while others set fire to a tree outside the home of Yair Golan.",
+        "wordCount": 57
       }
     ],
     "business": [
       {
-        "title": "Why Xi Jinping was reportedly frustrated by India’s stock market performance",
-        "url": "https://www.financialexpress.com/money/global-india-insights/why-xi-jinping-was-reportedly-frustrated-by-indias-stock-market-performance/4415314/",
-        "source": "The Financial Express",
-        "image": "https://images.financialexpressdigital.com/2026/12/xijii.jpg",
-        "publishedAt": "2026-12-21T00:00:00Z",
+        "title": "8th Pay Commission: Axis Bank Sees Fitment Factor Of 1.83, Payout Not Before Oct 2027",
+        "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
+        "source": "NDTV Profit",
+        "image": "https://c.ndtvimg.com/2025-12/fdc26c80_8th-Pay-Commission.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-21T12:20:51Z",
         "category": "business",
-        "summary": "Xi Jinping reportedly expressed frustration over India's stock market performance, which has outpaced China's despite slower GDP growth. Factors contributing to this include India's governance, rule of law, and market breadth. An article in the Wall Street Journal highlighted Xi's concerns, suggesting that his government's fear of governance may hinder China's economic competitiveness compared to India.",
+        "summary": "Axis Bank anticipates a fitment factor of 1.83 from the 8th Pay Commission, significantly lower than the 3.83 requested by employee unions. The bank projects that arrears will be distributed 40:60 across FY28 and FY29, with no allowances for house rent included. The estimated total arrears for central government employees and pensioners is Rs 1.7 lakh crore.",
+        "wordCount": 57
+      },
+      {
+        "title": "Indian CA Complains Of No Veg Meal On Rs 3 Lakh Flight, Users Point To Lufthansa Rule",
+        "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-complains-of-no-veg-meal-on-rs-3-lakh-flight-users-point-to-lufthansa-rule-12494579",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-09/4kv6749g_lufthansa-airlines_625x300_24_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-21T12:06:23Z",
+        "category": "business",
+        "summary": "An Indian passenger on a Lufthansa Business Class flight, costing nearly Rs 3 lakh, reported being without a vegetarian meal during the eight-hour journey. He purchased his ticket just 10 hours before departure, while Lufthansa's policy requires special meal requests to be made at least 24 hours in advance. The passenger expressed dissatisfaction over the situation.",
         "wordCount": 56
       },
       {
-        "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff",
-        "url": "https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833",
-        "source": "FXEmpire",
-        "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/09/gold-precious-metal-price-chart-18.jpg?width=1201",
-        "publishedAt": "2026-12-20T23:48:30Z",
+        "title": "Budget 2027: Pension Income Under Pressure? What Retirees Want From Finance Minister",
+        "url": "https://www.ndtvprofit.com/business/budget-2027-pension-income-under-pressure-what-retirees-want-from-the-finance-minister-12494195",
+        "source": "NDTV Profit",
+        "image": "https://c.ndtvimg.com/2026-12/z7tuwbabo_pension_625x300_21_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-21T12:04:09Z",
         "category": "business",
-        "summary": "Gold prices are under pressure due to a strong US dollar and elevated real yields, raising concerns about potential further declines. Support levels are being tested at $3,400. Additionally, a rebound in stock markets may diminish gold's appeal as a safe-haven asset. While the Fed's bill purchases could alleviate funding pressures, they do not indicate imminent interest rate cuts.",
-        "wordCount": 59
-      },
-      {
-        "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
-        "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_4ggjhdnrmv.jpg",
-        "publishedAt": "2026-12-20T22:00:00Z",
-        "category": "business",
-        "summary": "The ongoing conflict in Iran is prompting India to diversify its energy imports, reducing reliance on Middle Eastern suppliers. India, recognized for its robust refining sector, is expanding its refining capacity while seeking alternative sources for liquefied natural gas (LNG). This shift may lead to a lasting change in India's energy landscape as it adapts to geopolitical challenges.",
+        "summary": "Rising living costs are impacting India's pensioners, who are struggling to manage their monthly budgets. With retirement income remaining largely unchanged, increased spending on essentials like food, medicines, and healthcare is straining household finances. As the 2027 budget approaches, meeting the demands of retirees may pose significant cost implications for the government, highlighting the need for financial support.",
         "wordCount": 58
       }
     ],
     "technology": [
       {
-        "title": "Quordle hints and answers for Monday, December 21 (game #1792)",
-        "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-21-december-2026",
-        "source": "TechRadar",
-        "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-        "publishedAt": "2026-12-21T00:00:00Z",
-        "category": "technology",
-        "summary": "Quordle offers daily puzzles, with a new game released at midnight in each time zone. Players may find themselves playing either the current day's puzzle or the previous day's. The article provides hints and answers for the Quordle game on December 21, specifically game #1792, while also referencing past solutions for players seeking additional challenges.",
-        "wordCount": 55
-      },
-      {
-        "title": "Australian engineers develop super alloy twice as strong as steel; the unusual manufacturing breakthrough that could reshape aerospace and energy industries",
-        "url": "https://timesofindia.indiatimes.com/science/discovery/australian-engineers-develop-super-alloy-twice-as-strong-as-steel-the-unusual-manufacturing-breakthrough-that-could-reshape-aerospace-and-energy-industries/articleshow/136844591.cms",
+        "title": "Samsung Galaxy S27 series leaks and rumours: What we know so far about specs, design, price and launch timeline",
+        "url": "https://timesofindia.indiatimes.com/technology/mobiles-tabs/samsung-galaxy-s27-series-leaks-and-rumours-what-we-know-so-far-about-specs-design-price-and-launch-timeline/articleshow/136920987.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-136848762,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-20T23:30:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-136921075,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-21T11:45:00Z",
         "category": "technology",
-        "summary": "Australian engineers at Monash University have developed a super alloy that is twice as strong as steel. This breakthrough utilizes an innovative manufacturing process, challenging over a century of traditional metal production methods. The new alloy has the potential to significantly impact the aerospace and energy industries, offering enhanced strength and durability for various applications.",
-        "wordCount": 55
+        "summary": "Samsung is set to launch the Galaxy S27 series in early 2027, expanding its flagship lineup to four models. The series will include the standard Galaxy S27, Galaxy S27+, Galaxy S27 Pro with a 6.48-inch display, and the high-performance Galaxy S27 Ultra featuring a 5.1 GHz processor. Details on pricing and specific launch dates remain unconfirmed.",
+        "wordCount": 56
       },
       {
-        "title": "Google Launches Gemini Helium, Cheaper for Developers",
-        "url": "https://www.briefia.fr/en/article/google-launches-gemini-helium-cheaper-for-developers",
-        "source": "Brief IA",
-        "image": "https://uknohvstpdmdzjugegft.supabase.co/storage/v1/object/public/article-images/articles/google-lance-gemini-helium-moins-cher-pour-les-developpeurs.jpg",
-        "publishedAt": "2026-12-20T20:07:03Z",
+        "title": "iPhone 18 launch soon: Design changes, bigger battery, price and everything else leaked so far",
+        "url": "https://www.indiatoday.in/technology/news/story/iphone-18-launch-soon-design-changes-bigger-battery-price-and-everything-else-leaked-so-far-3065998-2026-12-21",
+        "source": "India Today",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/iphone-18-213048552-16x9_0.jpg?VersionId=.N.gBoIkZnCi25Y2V7BzHF0koWm8EaFE",
+        "publishedAt": "2026-12-21T11:33:43Z",
         "category": "technology",
-        "summary": "Google launched Gemini Helium, offering developers a 20% to 30% cost reduction on specific coding tasks, based on internal estimates. This new model is designed to enhance efficiency in programming and office tasks. The rollout of Gemini Helium is currently underway, following trials that compared its performance to the previous version, Gemini Hydrogen.",
-        "wordCount": 53
+        "summary": "Leaks indicate that Apple may launch the iPhone 18 and iPhone 18e by March 2027, featuring larger batteries, A20 chips, and updated camera designs. The iPhone 17 is currently priced at Rs 99,900 in India, suggesting that the iPhone 18 could be more expensive for Indian consumers. Official details from Apple are still pending.",
+        "wordCount": 54
+      },
+      {
+        "title": "Ideogram Doubles AI Image Generation Throughput with AMD",
+        "url": "https://www.amd.com/en/resources/case-studies/ideogram-doubles-aiimage-generation-throughput.html",
+        "source": "AMD",
+        "image": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/5872910-ideogram-case-study.jpg",
+        "publishedAt": "2026-12-21T11:28:36Z",
+        "category": "technology",
+        "summary": "Ideogram has doubled its AI image generation throughput using AMD Instinct™ MI350 Series GPUs, effectively halving its GPU requirements. This advancement is expected to reduce costs for customers while enhancing performance. The collaboration highlights the capabilities of AMD's technology in improving efficiency in AI applications, marking a significant step forward in the field of image generation.",
+        "wordCount": 56
       }
     ],
     "sports": [
       {
-        "title": "Pochettino: 20th a 'disaster' but Man United will survive",
-        "url": "https://www.espn.in/football/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-        "source": "ESPN India",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762442_1296x729_16%2D9.jpg",
-        "publishedAt": "2026-12-20T20:00:00Z",
+        "title": "Cricketer to join RLD, likely to contest UP Assembly polls",
+        "url": "https://www.deccanherald.com/elections/uttar-pradesh/mohammed-shami-likely-to-contest-uttar-pradesh-assembly-elections-to-join-rld-4262437",
+        "source": "Deccan Herald",
+        "image": "https://media.assettype.com/deccanherald%2F2026-12-21%2F3z1pch88%2Ffile85a9b0u7dwhexo4fle4.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+        "publishedAt": "2026-12-21T12:18:34Z",
         "category": "sports",
-        "summary": "Mauricio Pochettino described Manchester United's position in the Premier League relegation zone as a \"disaster.\" Despite this challenging situation, he expressed confidence that the team will avoid relegation by the end of the season. United has not faced relegation from the top division since 1973, highlighting the significance of their current struggles in the league standings.",
+        "summary": "Former test cricketer Mohammed Shami is expected to join the Rashtriya Lok Dal (RLD), an ally of the National Democratic Alliance (NDA), and contest the Uttar Pradesh Assembly elections. He plans to run for the Amroha seat in the polls scheduled for early next year. Shami's political move marks a significant transition from sports to politics.",
         "wordCount": 56
       },
       {
-        "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
-        "url": "https://www.cricinfo.com/series/international-league-t20-2026-27-1557442/abu-dhabi-knight-riders-vs-gulf-giants-final-1557476/match-report",
+        "title": "Nicholas Pooran named LSG captain for IPL 2027",
+        "url": "https://www.cricinfo.com/story/ipl-2027-nicholas-pooran-named-lucknow-super-giants-captain-1567915",
         "source": "Cricinfo",
-        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/427000/427002.6.jpg",
-        "publishedAt": "2026-12-20T18:48:07Z",
+        "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/400700/400787.6.jpg",
+        "publishedAt": "2026-12-21T12:15:42Z",
         "category": "sports",
-        "summary": "Abu Dhabi Knight Riders won their first ILT20 title by defeating Gulf Giants by 10 wickets in Dubai. Gulf Giants batted first, scoring 144 runs, with Gurbaz contributing 40 runs. In response, the Knight Riders achieved 145 runs without losing any wickets, with Fletcher scoring 71 not out and Allen adding 68 runs to secure the victory.",
+        "summary": "Nicholas Pooran has been appointed captain of Lucknow Super Giants (LSG) for the IPL 2027 season, succeeding Rishabh Pant, who was traded to Delhi Capitals. Pooran becomes the third full-time captain since the franchise's establishment in 2022, following KL Rahul and Pant. The announcement was made on December 21, 2026, by Cricinfo staff.",
+        "wordCount": 53
+      },
+      {
+        "title": "Nicholas Pooran named new LSG captain",
+        "url": "https://www.cricbuzz.com/cricket-news/141392/nicholas-pooran-named-lucknow-super-giants-captain",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1151410/nicholas-pooran-replaces-pant-as-captain-of-lsg.jpg",
+        "publishedAt": "2026-12-21T12:02:07Z",
+        "category": "sports",
+        "summary": "Nicholas Pooran has been named the new captain of Lucknow Super Giants for IPL 2027. The announcement was made by the franchise, owned by Sanjiv Goenka, on December 21. Pooran replaces Rishabh Pant, who was traded to Delhi Capitals after leading the team for the past two seasons. This marks a significant leadership change for the franchise.",
         "wordCount": 57
       }
     ],
     "health": [
       {
-        "title": "Bird carcasses found on Sengottai streets amid bird flu in Kerala",
-        "url": "https://www.dtnext.in/news/tamilnadu/bird-carcasses-found-on-sengottai-streets-amid-bird-flu-in-kerala",
-        "source": "DT Next",
-        "image": "https://media.assettype.com/dt-next%2F2026-12-20%2Fhoyk0qq2%2FBird.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-20T16:35:58Z",
+        "title": "Not everyone needs supplements: Doctors explain when vitamins are actually necessary",
+        "url": "https://www.hindustantimes.com/lifestyle/health/not-everyone-needs-supplements-doctors-explain-when-vitamins-are-actually-necessary-101797855224345.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/supplements_1797855420712_UrbC_1797855429068_Odh2_eb5fb805-eaa2-4ff5-8b53-1e60141aa8ad_IufX.jpg",
+        "publishedAt": "2026-12-21T12:26:27Z",
         "category": "health",
-        "summary": "Bird carcasses have been discovered on the streets of Sengottai, Kerala, amid reports of bird flu in the region. Residents suspect the birds may have contracted the infection after consuming waste from poultry farms. Numerous dead birds have been found along a stretch from the municipal Amma Unavagam on KC Road towards Melur, raising concerns among locals.",
+        "summary": "Most healthy individuals do not require daily vitamins or supplements, as they can obtain necessary nutrients through a balanced diet. However, specific groups may have distinct nutritional needs that warrant supplementation. Doctors emphasize the importance of assessing individual health conditions and dietary habits to determine if vitamins are necessary, rather than following a blanket recommendation for all.",
         "wordCount": 57
       },
       {
-        "title": "ADA moves metformin to third-line therapy in new diabetes guidelines",
-        "url": "https://www.thehindubusinessline.com/news/science/ada-moves-metformin-to-third-line-therapy-in-new-diabetes-guidelines/article71838350.ece",
-        "source": "BusinessLine",
-        "image": "https://bl-i.thgim.com/public/incoming/kiqclb/article71838922.ece/alternates/LANDSCAPE_1200/Keralam-unveilsGMFGT39HT.3.jpg.jpg",
-        "publishedAt": "2026-12-20T16:05:38Z",
+        "title": "Three Cases Reported, One Patient Dies",
+        "url": "https://www.brut.media/in/articles/health/health-medicine/china-reports-three-mers-cases-after-11-years-one-woman-dies-as-who-investigates",
+        "source": "Brut",
+        "image": "https://cdn.prod.website-files.com/6638f8a6eb6d568220f98b00/6b29119ed9cc940197d03ce6_6b291197ec7e4de38f6eec8e_WEB%2520THUMBNAIL-What%2520Is%2520The%2520MERS%2520Virus.jpeg",
+        "publishedAt": "2026-12-21T11:48:17Z",
         "category": "health",
-        "summary": "The American Diabetes Association (ADA) has updated its guidelines, recommending metformin as a third-line therapy for Type 2 diabetes. This change reflects concerns about affordable access in India and highlights the broader cardiovascular and renal benefits of SGLT2 and GLP-1 therapies. The shift marks a significant departure from the traditional practice of prescribing metformin as the first-line treatment.",
-        "wordCount": 58
+        "summary": "China has reported three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) in Xinjiang, with one patient confirmed dead. All patients are over 50 years old. This marks the first reported MERS infections in China since a previous outbreak. Authorities are monitoring the situation, focusing on symptoms and the risk of transmission among the affected population.",
+        "wordCount": 56
       },
       {
-        "title": "Early-Life Allergens and Childhood Asthma",
-        "url": "https://www.emjreviews.com/allergy-immunology/news/early-life-allergen-exposure-may-not-increase-childhood-asthma/",
-        "source": "EMJ",
-        "image": "https://www.emjreviews.com/wp-content/uploads/2026/12/allergy-3pm.jpg",
-        "publishedAt": "2026-12-20T15:03:25Z",
+        "title": "Diabetes in winter: Doctor explains 6 reasons your blood sugar may rise despite eating the same",
+        "url": "https://www.hindustantimes.com/lifestyle/health/diabetes-in-winter-doctor-explains-6-reasons-your-blood-sugar-may-rise-despite-eating-the-same-101797852093187.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/pexels-photo-6942006_1781078875263_1781078898784_042cfbc0-f8dd-45e9-a3bf-d706eacd0fdc_1797852819616_F9H8_c85bd336-8497-4dbb-b0d1-809db5c5d30c_4AyS.jpeg",
+        "publishedAt": "2026-12-21T11:38:54Z",
         "category": "health",
-        "summary": "A study on a high-risk urban birth cohort found that early-life exposure to common indoor allergens does not correlate with an increased risk of childhood asthma or wheezing. These findings challenge the prevailing belief that minimizing household allergen exposure in infancy will prevent asthma development. Researchers suggest reevaluating strategies aimed at reducing allergen exposure in early childhood.",
-        "wordCount": 57
+        "summary": "Winter can cause unexpected blood sugar spikes in diabetics, even with unchanged diets. A doctor outlines six reasons for these fluctuations, including hormonal changes, reduced physical activity, and dietary shifts. Understanding these factors is crucial for effective management of glucose levels during colder months. Proper strategies can help maintain stable blood sugar, ensuring better health outcomes for individuals with diabetes.",
+        "wordCount": 60
       }
     ],
     "science": [
       {
-        "title": "NASA’s Roman telescope captured 300 million stars in one of its first images",
-        "url": "https://www.earth.com/space/nasas-roman-telescope-captured-300-million-stars-in-less-than-a-day/",
-        "source": "Earth.com",
-        "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/20152702/Roman-telescope.jpg",
-        "publishedAt": "2026-12-20T20:27:46Z",
+        "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to step outside & how to improve your chances",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/northern-lights-forecast-want-to-spot-the-aurora-across-the-us-find-out-where-to-look-when-to-step-outside-how-to-improve-your-chances/articleshow/136921216.cms?from=mdr",
+        "source": "The Economic Times",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1420099,resizemode-75,msid-136921216/news/international/world-news/northern-lights-forecast-want-to-spot-the-aurora-across-the-us-find-out-where-to-look-when-to-step-outside-how-to-improve-your-chances.jpg",
+        "publishedAt": "2026-12-21T11:50:52Z",
         "category": "science",
-        "summary": "NASA's Roman Space Telescope captured images of 300 million stars at the center of the Milky Way in less than a day. Unlike the Hubble and Webb telescopes, which focus on individual objects, Roman specializes in surveying large areas of the sky while maintaining fine detail. Its initial images demonstrate its capabilities and potential for astronomical research.",
+        "summary": "NOAA predicts minor geomagnetic activity on December 21, 2026, affecting Northern Lights visibility. Alaska and Arctic areas have the best chances for sightings, while northern U.S. states may experience displays if activity increases. A forecast from December 20 mentioned specific states, but it pertained to Sunday night and does not guarantee visibility for tonight.",
+        "wordCount": 54
+      },
+      {
+        "title": "Endurance and preservation of microbial life based on Mars crustal material during space travel",
+        "url": "https://www.nature.com/articles/s43247-026-04294-1?error=cookies_not_supported&code=a0eabbfe-5a77-4ec8-8257-63d6564e8374",
+        "source": "Nature",
+        "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+        "publishedAt": "2026-12-21T08:42:46Z",
+        "category": "science",
+        "summary": "Research on microbial life in Mars-like conditions involved exposing a microbial strain to Martian crust material from meteorite NWA 7034 for nine months outside the International Space Station. Results indicated that microbial survival and preservation of organic molecules are enhanced when cells are embedded in minerals and sulfates, aiding the search for biosignatures in extreme Martian environments.",
         "wordCount": 57
       },
       {
-        "title": "3D Video Calling: A Science fiction dream moving closer to reality",
-        "url": "https://earlytimes.in/3d-video-calling-science-fiction-dream-moving-closer-reality/",
-        "source": "Early Times",
-        "image": "https://earlytimes.in/static/social-default.9def33de36.jpg",
-        "publishedAt": "2026-12-20T18:30:15Z",
+        "title": "World's Smallest Christmas Tree Is 50,000 Times Thinner Than Human Hair, Comes With a Microscopic Light Show",
+        "url": "https://www.thehansindia.com/offbeat/worlds-smallest-christmas-tree-is-50000-times-thinner-than-human-hair-comes-with-a-microscopic-light-show-1154088",
+        "source": "The Hans India",
+        "image": "https://assets.thehansindia.com/h-upload/2026/12/21/1737912-christmas.jpg",
+        "publishedAt": "2026-12-21T08:40:03Z",
         "category": "science",
-        "summary": "Researchers are advancing 3D video calling technology, allowing users to see others in three-dimensional form during video calls. This development aims to enhance communication by providing a more immersive experience, where users can perceive depth and physical presence. As technology progresses, the dream of realistic 3D interactions through mobile phones and computers is becoming increasingly feasible.",
-        "wordCount": 56
-      },
-      {
-        "title": "Scientists Find Fossil Of Cat-Sized Land-Hunting Crocodile In US",
-        "url": "https://www.ndtv.com/science/scientists-discover-fossil-of-cat-sized-prehistoric-crocodile-that-lived-100-million-years-ago-in-idaho-12490915",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/lho4zdekz_fossil-discovery_625x300_20_December_26.jpeg",
-        "publishedAt": "2026-12-20T15:09:11Z",
-        "category": "science",
-        "summary": "Scientists have uncovered a fossil of a cat-sized crocodilian ancestor in southeastern Idaho, dating back approximately 100 million years. The creature measured just over three feet long and primarily hunted on land. This discovery sheds light on the diversity of prehistoric reptiles and their adaptations, highlighting the evolutionary history of crocodilians in terrestrial environments.",
-        "wordCount": 54
+        "summary": "Scientists have developed the world's smallest Christmas tree, measuring 1.3 nanometres tall, which is 50,000 times thinner than human hair. Constructed from 56 atoms, this microscopic structure includes an animated light show. Due to its minuscule size, it cannot be seen without specialized equipment, showcasing advancements in nanotechnology and molecular design.",
+        "wordCount": 51
       }
     ],
     "entertainment": [
       {
-        "title": "Maatrubhumi Box Office Collection Day 17",
-        "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_17",
-        "source": "Sacnilk",
-        "image": "https://cdn.sacnilk.com/image/news/1000024385.jpg",
-        "publishedAt": "2026-12-20T19:57:48Z",
+        "title": "Shankar Mahadevan's Son Siddharth Gets Engaged To Girlfriend Aahana Khanna In Dreamy Ceremony",
+        "url": "https://www.ndtv.com/entertainment/shankar-mahadevans-son-siddharth-gets-engaged-to-girlfriend-aahana-khanna-in-dreamy-ceremony-12493194",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/mlv7h45pk_siddharth-mahadevan_625x300_21_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-21T12:27:56Z",
         "category": "entertainment",
-        "summary": "On Day 17, \"Maatrubhumi\" earned ₹0.11 crore, bringing its total net collection in India to ₹35.47 crore. The film's performance has been noted amid ongoing discussions about box office metrics in Bollywood, particularly following remarks by Salman Khan regarding corporate bookings. The film's day-wise collection, show details, and occupancy rates have also been analyzed.",
-        "wordCount": 54
+        "summary": "Siddharth Mahadevan, son of singer Shankar Mahadevan, has gotten engaged to his girlfriend Aahana Khanna in a ceremony attended by family and friends. The event was celebrated by various celebrities, including Armaan Malik, Disha Patani, Neeti Mohan, and Benny Dayal, who extended their congratulations to the couple. The Mahadevan family is celebrating this new chapter in Siddharth's life.",
+        "wordCount": 58
       },
       {
-        "title": "Scout OP and Love Gill’s unaired romantic video goes viral after his mother objects its screening at Bigg Boss 20 Grand Finale, watch here",
-        "url": "https://www.moneycontrol.com/entertainment/scout-op-and-love-gill-s-unaired-romantic-video-goes-viral-after-his-mother-objects-its-screening-at-bigg-boss-20-grand-finale-watch-here-article-14108012.html",
-        "source": "Moneycontrol.com",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261220194624_rw.jpg",
-        "publishedAt": "2026-12-20T19:47:22Z",
+        "title": "Sara Ali Khan Serves Seductive Glamour In Black",
+        "url": "https://www.gulte.com/photos/449197/sara-ali-khan-serves-seductive-glamour-in-black",
+        "source": "Gulte",
+        "image": "https://cdn.gulte.com/wp-content/uploads/2026/12/Sara-3-1.jpg",
+        "publishedAt": "2026-12-21T11:57:10Z",
         "category": "entertainment",
-        "summary": "Scout OP, also known as Tanmay Singh, and former contestant Love Gill's unaired romantic video gained attention after Scout's mother objected to its screening at the Bigg Boss 20 Grand Finale. The situation created unexpected drama during the event, leading to the video's viral status. The controversy surrounding the screening highlighted family dynamics and personal relationships within the show's context.",
-        "wordCount": 60
+        "summary": "Sara Ali Khan has gained attention following her recent appearance on Karan Johar's Koffee With Karan, where her candid conversation sparked significant social media buzz. Various moments from the interview have gone viral, showcasing her charm and personality. In addition, Sara has been seen embracing a glamorous style, further enhancing her presence in the entertainment spotlight.",
+        "wordCount": 56
       },
       {
-        "title": "Yung DSA Wins Bigg Boss 20; Qazi Touqeer and ScoutOP Complete Top Three",
-        "url": "https://openthemagazine.com/entertainment/yung-dsa-wins-bigg-boss-20-qazi-touqeer-finishes-as-runner-up-scoutop-third",
-        "source": "Open Magazine",
-        "image": "https://media.openthemagazine.com/openthemagazine/2026-12-20/2034d2zm/WhatsApp-Image-2026-12-21-at-12.22.33-AM.jpeg?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-20T18:53:32Z",
+        "title": "Tujhe Meri Kasam Actor Raja Bherwani Dies Of Cardiac Arrest At 55",
+        "url": "https://www.ndtv.com/entertainment/tujhe-meri-kasam-actor-raja-bherwani-dies-of-cardiac-arrest-at-55-12494410",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/d5zd8zwy2_raja-bherwani_625x300_21_December_26.png?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-21T11:40:37Z",
         "category": "entertainment",
-        "summary": "Yung DSA has been crowned the winner of Bigg Boss 20, concluding the latest season of the reality television show. Qazi Touqeer finished as the first runner-up, while ScoutOP secured the second runner-up position. This season underscores the increasing influence of online creators within India's prominent reality TV franchise, reflecting changing viewer preferences and engagement.",
+        "summary": "Actor Raja Bherwani, known for his roles in films like Tujhe Meri Kasam and Mumbai Mirror, has passed away at the age of 55 due to a cardiac arrest at his home in Mumbai. He began his acting career in the 1990s, featuring in movies such as Daanveer (1996) and Dil Kitna Nadan Hai (1997).",
         "wordCount": 55
       }
     ]
