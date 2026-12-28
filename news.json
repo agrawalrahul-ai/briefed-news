@@ -1,208 +1,228 @@
 {
-  "updatedAt": "2026-12-27T12:31:29.747Z",
+  "updatedAt": "2026-12-28T00:31:21.184Z",
   "categories": {
     "world": [
       {
-        "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-        "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/h3juxp/article71861177.ece/alternates/LANDSCAPE_1200/2026-12-26T233832Z_1960935907_RC2ZFPA4TVJM_RTRMADP_3_ISRAEL-PROTESTS.JPG",
-        "publishedAt": "2026-12-26T23:49:06Z",
+        "title": "US warns citizens in Bangladesh of IED use, urges caution ahead of Hasina’s planned return",
+        "url": "https://www.hindustantimes.com/world-news/us-warns-citizens-in-bangladesh-of-ieds-urges-caution-ahead-of-sheikh-hasina-planned-return-101798373256861.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/usembassyindhaka_1798373249163_giEB_1798373249336_VT99_f777b762-d3b6-4987-a7a7-395c870eb00c_dVPK.jpg",
+        "publishedAt": "2026-12-27T12:24:31Z",
         "category": "world",
-        "summary": "Thousands of Israelis participated in anti-government protests in Tel Aviv, resulting in clashes with police and the throwing of bottles. The new Prime Minister condemned \"dangerous incitement\" amid rising tensions and confirmed multiple arrests. The protests reflect ongoing discontent with the government, as leaders emphasize the need to address escalating violence and maintain public order during demonstrations.",
+        "summary": "The US embassy in Dhaka issued a security advisory warning American citizens about the potential use of Improvised Explosive Devices (IEDs) in Bangladesh. It urged them to exercise caution and avoid large gatherings due to increased tensions surrounding former Prime Minister Sheikh Hasina’s planned return. The advisory highlights concerns over cocktail explosives in various regions of the country.",
+        "wordCount": 58
+      },
+      {
+        "title": "Dog Missing For Nine Months Returns Home On Christmas Eve, Family Gets Emotional",
+        "url": "https://www.ndtv.com/world-news/dog-missing-for-nine-months-returns-home-on-christmas-eve-family-gets-emotional-12517937",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/vdm7u7naw_viral-video_625x300_27_December_26.jpeg",
+        "publishedAt": "2026-12-27T11:18:30Z",
+        "category": "world",
+        "summary": "A Louisiana family experienced a heartfelt reunion on Christmas Eve when their dog, Beaux, returned home after being missing for nine months. The animal shelter in Baton Rouge located Beaux and used his microchip to contact the family. Beaux had disappeared during a storm, and his return brought emotional joy to the family during the holiday season.",
         "wordCount": 57
       },
       {
-        "title": "Two Pakistanis based in Iran linked to Quds Force attacks on Jewish sites in India",
-        "url": "https://www.iranintl.com/en/202612269371",
-        "source": "Iran International",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/75945811a30c538e9517da9a81ff372386566833-1024x576.jpg?rect=0,19,1024,538&w=1200&h=630&q=66&fit=max&auto=format",
-        "publishedAt": "2026-12-26T23:01:03Z",
+        "title": "work continues ‘stronger than before’",
+        "url": "https://dailypioneer.com/world/iran-nuclear-chief-eslami-says-work-continues-stronger-than-before-no-cut-in-pace-or-scale",
+        "source": "The Pioneer",
+        "image": "https://media.assettype.com/dailypioneer%2F2026-12-27%2F5b9taw6q%2FIran-nuclear-chief-Eslami.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-27T11:16:04Z",
         "category": "world",
-        "summary": "Two Pakistani nationals in Iran's Qom allegedly planned attacks on Jewish sites in India in 2026, linked to the Islamic Revolutionary Guard Corps’ Quds Force, according to a Western intelligence source. Iran International reviewed approximately 30 documents related to one suspect's company and consulted a security source and a nuclear expert familiar with Iran's atomic program for further insights.",
-        "wordCount": 59
+        "summary": "Iran's Atomic Energy chief, Mohammad Eslami, announced that the country's nuclear work is ongoing \"stronger than before,\" with no reduction in pace or scale. He emphasized that Iran will maintain its nuclear activities and set terms for inspections by the International Atomic Energy Agency (IAEA). This statement was made during an interview with state media on Sunday.",
+        "wordCount": 57
       }
     ],
     "business": [
       {
-        "title": "loved luxury wheels lose some love to FTA allure; Prices slide up to 30%",
-        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/pre-loved-luxury-wheels-lose-some-love-to-fta-allure-price-slide-up-to-30/articleshow/137069753.cms?from=mdr",
+        "title": "IPO Buzz: Four public issues worth Rs 1,036 crore to open next week; 8 companies set for market debut",
+        "url": "https://www.moneycontrol.com/news/business/ipo/ipo-buzz-four-public-issues-worth-rs-1-036-crore-to-open-next-week-8-companies-set-for-market-debut-14111951.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/07/20260716083920_SBI-Funds-IPO-GM.png",
+        "publishedAt": "2026-12-27T12:16:04Z",
+        "category": "business",
+        "summary": "Four public issues totaling Rs 1,036 crore are set to open next week, with three IPOs from the mainboard segment and one from the SME segment. Despite recent market consolidation and corrections, IPO activity remains strong. Additionally, eight companies are preparing for market debut, indicating ongoing interest in public offerings in the financial landscape.",
+        "wordCount": 54
+      },
+      {
+        "title": "Japan's SMFG set to acquire India's Yes Bank in Rs 74,000 crore deal",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms?from=mdr",
         "source": "The Economic Times",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-167252,resizemode-75,msid-137069753/industry/auto/auto-news/pre-loved-luxury-wheels-lose-some-love-to-fta-allure-price-slide-up-to-30.jpg",
-        "publishedAt": "2026-12-27T00:00:00Z",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-116070,resizemode-75,msid-137081130/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal.jpg",
+        "publishedAt": "2026-12-27T12:00:32Z",
         "category": "business",
-        "summary": "India's used-car resale values have decreased as buyers expect tariff reductions from the EU agreement. Customers are postponing purchases in anticipation of lower prices for imported new vehicles following duty cuts. Dealers indicate that resale values have dropped by up to 30% across various models, including luxury brands such as Porsche, Mercedes-Benz, Aston Martin, and Defender vehicles.",
+        "summary": "Japan's SMFG plans to acquire a controlling stake in India's Yes Bank for approximately Rs 74,000 crore, valued at over 1.3 trillion yen. Currently holding 24.99 percent, SMBC aims to exceed 51 percent through this transaction, which requires regulatory approvals, including from the Reserve Bank of India. An open offer to minority shareholders will also be made.",
         "wordCount": 57
       },
       {
-        "title": "Instagram Head Explains Why Posts Get AI Labels Even Without Using AI",
-        "url": "https://www.ndtv.com/offbeat/instagram-ceo-explains-why-posts-get-ai-labels-even-without-using-ai-12515982",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/q90khsxua_ai-content-on-instagram_625x300_26_December_26.jpeg",
-        "publishedAt": "2026-12-26T15:54:05Z",
+        "title": "Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report",
+        "url": "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
+        "source": "Business Standard",
+        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/25/thumb/fitandfill/1200X628/1792941696-8172.jpg",
+        "publishedAt": "2026-12-27T11:56:17Z",
         "category": "business",
-        "summary": "Instagram's head, Adam Mosseri, announced that users will be informed if their posts will receive an \"AI content\" label during the upload process. This change aims to address confusion among creators, as some posts may be labeled as AI-generated even without intentional use of artificial intelligence. The update seeks to enhance transparency regarding content labeling on the platform.",
-        "wordCount": 58
-      },
-      {
-        "title": "Call Centres To Corporate Brains: How India Became Top Overseas Employer For US Companies",
-        "url": "https://www.ndtv.com/india-news/call-centres-to-corporate-brains-how-india-became-top-overseas-employer-for-us-companies-12515909",
-        "source": "NDTV",
-        "image": "https://c.ndtvimg.com/2026-12/ywy9oqr7x_datafy-cover_625x300_26_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-12-26T15:31:04Z",
-        "category": "business",
-        "summary": "India has emerged as a leading overseas employer for US companies, evolving from call centres to sectors like accounting, finance, and engineering. It holds approximately 28% of the global AI talent pool in Global Capability Centers, with over 250,000 AI professionals. In response, US President Donald Trump has initiated a review of the offshoring of white-collar jobs.",
-        "wordCount": 57
+        "summary": "Japan's Sumitomo Mitsui Financial Group (SMBC) plans to acquire a majority 51% stake in India's Yes Bank for over 1.3 trillion yen ($8 billion), including its existing investment. This move aims to strengthen SMBC's presence in the Indian banking sector. The acquisition reflects a significant increase in SMBC's investment in the private lender, according to reports.",
+        "wordCount": 56
       }
     ],
     "technology": [
       {
-        "title": "Quordle hints and answers for Sunday, December 27 (game #1798)",
-        "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-27-december-2026",
+        "title": "IPhone 20 May Get Major Design Upgrade With Thinner Body, Bigger Battery And New MagSafe",
+        "url": "https://in.mashable.com/tech/117696/iphone-20-may-get-major-design-upgrade-with-thinner-body-bigger-battery-and-new-magsafe",
+        "source": "Mashable India",
+        "image": "https://sm.mashable.com/mashable_in/seo/default/z3wq-2026-12-27t162705750_8ew1.jpg",
+        "publishedAt": "2026-12-27T11:24:38Z",
+        "category": "technology",
+        "summary": "Leaks indicate that the upcoming iPhone 20 may feature a thinner and lighter design compared to its predecessor, the iPhone 18, alongside a larger battery and a redesigned MagSafe. Additionally, the iPhone 20 Pro models could include quad-curved displays. These changes are anticipated as part of Apple's plans for its 20th-anniversary iPhone lineup.",
+        "wordCount": 53
+      },
+      {
+        "title": "If your New Year's Resolution was to get better music from your laptop, a new affordable headphone amp comes at the perfect time",
+        "url": "https://www.techradar.com/audio/dacs/if-your-new-years-resolution-was-to-get-better-music-from-your-laptop-a-new-affordable-headphone-amp-comes-at-the-perfect-time",
         "source": "TechRadar",
-        "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-        "publishedAt": "2026-12-27T00:00:00Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/xNMNPNu7g8oNjDuR7Y6kMd-1600-80.jpg",
+        "publishedAt": "2026-12-27T11:11:35Z",
         "category": "technology",
-        "summary": "Quordle, a popular Wordle alternative, continues to engage players with its challenging gameplay, now reaching over 1,500 games. For those seeking assistance, hints are available for today's game, December 27, game #1798. Additionally, past solutions can be accessed for reference. Players can find both clues and answers to enhance their Quordle experience.",
-        "wordCount": 52
-      },
-      {
-        "title": "Anacron backdoor hits Ubuntu 26.10: fix released",
-        "url": "https://africa.dailynewsegypt.com/anacron-backdoor-ubuntu/",
-        "source": "DNE Africa",
-        "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/anacron-backdoor-ubuntu.jpg",
-        "publishedAt": "2026-12-26T23:17:22Z",
-        "category": "technology",
-        "summary": "Ubuntu released a fix on December 25 for a backdoor vulnerability in version 26.10, identified by Google researchers. The Anacron backdoor allows local attackers to execute commands with root privileges. Anacron is responsible for running scheduled tasks on systems that may not always be powered on. Users are advised to update their systems to mitigate this security risk.",
-        "wordCount": 58
-      },
-      {
-        "title": "Brain Computer Interface (BCI) Technology Is Rapidly Advancing",
-        "url": "https://tech.yahoo.com/science/articles/brain-computer-interface-bci-technology-223037043.html",
-        "source": "Yahoo Tech",
-        "image": "https://s.yimg.com/lo/mysterio/api/de1f0245b15d1958fe2001989e0e48503022cf24cdd6f61388823ce7c568abbd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Ffd258b3ca28cad13d377f352d3cec028.jpg_up.jpg",
-        "publishedAt": "2026-12-26T22:30:37Z",
-        "category": "technology",
-        "summary": "Brain computer interface (BCI) technology is advancing quickly, showing promise for improving outcomes in various neurological conditions. Recent developments allow patients to control machines and computer systems using their thoughts. The U.S. Government Accountability Office highlights the potential applications of BCIs, which could transform treatment options and enhance the quality of life for individuals with neurological disorders.",
+        "summary": "FiiO has launched the Gigas 2 headphone amp, designed to enhance audio quality from laptops and other devices. This budget-friendly and portable amp features replaceable batteries and various connection options, making it suitable for users seeking improved sound. The Gigas 2 aims to meet the needs of those looking to upgrade their audio experience without significant investment.",
         "wordCount": 57
+      },
+      {
+        "title": "Apple iPhone 20: Why the 2027 model skips iPhone 19 for 20th anniversary",
+        "url": "https://www.indianewsnetwork.com/en/apple-iphone-20-why-2027-model-skips-iphone-19-20th-anniversary-20261227",
+        "source": "India News Network",
+        "image": "https://cdn.optcms.com/www.indianewsnetwork.com/assets/2026/202612/20261227-img-20261227-bb451001697dd92d-300.webp",
+        "publishedAt": "2026-12-27T09:26:57Z",
+        "category": "technology",
+        "summary": "Apple is anticipated to launch the iPhone 20 in 2027, bypassing the iPhone 19. This decision is reportedly made to commemorate the 20th anniversary of the original iPhone. The move reflects Apple's strategy to mark significant milestones in its product history. Details about the features and specifications of the iPhone 20 remain unconfirmed as the release date approaches.",
+        "wordCount": 58
       }
     ],
     "sports": [
       {
-        "title": "World Rapid Open: Sarana sole leader with perfect score",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
-        "source": "ChessBase",
-        "image": "https://en.chessbase.com/thumb/133895_l200",
-        "publishedAt": "2026-12-27T00:13:15Z",
+        "title": "Shoaib Akhtar Weighs In On IPL vs PSL Debate, Makes Bold Claim: '10 Times Bigger'",
+        "url": "https://www.news18.com/cricket/shoaib-akhtar-weighs-in-on-ipl-vs-psl-debate-makes-bold-claim-10-times-bigger-10485106.html",
+        "source": "News18",
+        "image": "https://images.news18.com/ibnlive/uploads/2026/11/shoaib-akhtar-afp-2026-11-67231d70daf2fbdf385e72f915da0e7d-1200x675.jpg",
+        "publishedAt": "2026-12-27T11:45:06Z",
         "category": "sports",
-        "summary": "Alexey Sarana leads the World Rapid Championship in Istanbul with a perfect score of 5/5 after defeating Arjun Erigaisi and Fabiano Caruana. Leon Livaic and Aldiyar Ansat trail by half a point. Defending champion Magnus Carlsen is among 13 players tied for fourth place with 4/5. A total of 228 players are competing in the tournament.",
+        "summary": "Shoaib Akhtar stated that the Pakistan Super League (PSL) has the potential to become ten times bigger, highlighting the ambitious plans of PCB chairman Mohsin Naqvi for the tournament. This assertion comes amid the growing rivalry between the PSL and the Indian Premier League (IPL). Akhtar's comments reflect optimism about the future of cricket in Pakistan.",
         "wordCount": 56
       },
       {
-        "title": "Man City's Enzo Maresca will consider dropping Donnarumma",
-        "url": "https://www.espn.in/football/story/_/id/50886794/gianluigi-donnarumma-man-city",
-        "source": "ESPN India",
-        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764443_1296x729_16%2D9.jpg",
-        "publishedAt": "2026-12-26T22:39:00Z",
+        "title": "Uday Saharan 196 Runs, 18 Sixes, Vijay Hazare Trophy Record",
+        "url": "https://www.rediff.com/cricket/report/uday-saharan-196-runs-18-sixes-vijay-hazare-trophy-record/20261227.htm",
+        "source": "Rediff.com",
+        "image": "https://im.rediff.com/1200-630/cricket/2026/dec/26saharan.jpg",
+        "publishedAt": "2026-12-27T11:38:46Z",
         "category": "sports",
-        "summary": "Enzo Maresca, Manchester City's manager, indicated he might drop goalkeeper Gianluigi Donnarumma following an error that allowed Newcastle United to equalize in City's 2-1 victory. The mistake occurred during the match on Boxing Day, where City initially led 1-0. Maresca's comments suggest a potential reassessment of Donnarumma's position in the team moving forward.",
-        "wordCount": 53
+        "summary": "Punjab captain Uday Saharan scored 196 runs off 107 balls against Goa in the Vijay Hazare Trophy, leading his team to 410/6. His innings included a record 18 sixes, breaking the tournament record. Saharan is currently the top run-scorer in the 2026-27 Vijay Hazare Trophy and was recently acquired by Lucknow Super Giants in the IPL 2027 auction.",
+        "wordCount": 58
       },
       {
-        "title": "Hansi Flick blocks January exit from Barcelona for Alejandro Balde",
-        "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141888/hansi-flick-blocks-january-exit-from-barcelona-for-alejandro-balde",
-        "source": "Barca Blaugranes",
-        "image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2310732446.jpg?quality=90&strip=all&crop=0%2C15.173378530549%2C100%2C69.653242938902&w=1200",
-        "publishedAt": "2026-12-26T18:52:18Z",
+        "title": "Barcelona defender demands guaranteed opportunities in order to stay amid Liverpool interest",
+        "url": "https://barcauniversal.com/barcelona-defender-demands-guaranteed-opportunities-in-order-to-stay-amid-liverpool-interest/",
+        "source": "Barca Universal",
+        "image": "https://barcauniversal.com/wp-content/uploads/2026/10/fc-barcelona-v-real-madrid-spanish-super-cup-1000x600.jpg",
+        "publishedAt": "2026-12-27T11:31:55Z",
         "category": "sports",
-        "summary": "Hansi Flick, the coach, has decided to block Alejandro Balde's potential exit from Barcelona in January. Flick aims to retain the defender, emphasizing the importance of maintaining squad stability during the season. This decision reflects the coach's strategy to keep key players available as the team navigates through the challenges of the ongoing football season.",
-        "wordCount": 55
+        "summary": "Barcelona's Alejandro Balde is facing uncertainty regarding his future amid interest from Liverpool. The defender has not secured a consistent starting position this season, prompting speculation about a potential departure in the January transfer window. Balde has reportedly requested guaranteed playing opportunities to remain with the club, highlighting the importance of the upcoming weeks for Barcelona's transfer strategy.",
+        "wordCount": 58
       }
     ],
     "health": [
       {
-        "title": "Meet Milagra, the California condor rescued as an egg in 2023 after her mother died of bird flu and her father incubated it alone; now three years old, she has returned to the wild after treatment for",
-        "url": "https://timesofindia.indiatimes.com/science/wildlife/meet-milagra-the-california-condor-rescued-as-an-egg-in-2023-after-her-mother-died-of-bird-flu-and-her-father-incubated-it-alone-now-three-years-old-she-has-returned-to-the-wild-after-treatment-for-lead-exposure/articleshow/137037213.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-137037263,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-26T23:27:00Z",
+        "title": "What Is Powassan Virus? Rare Tick-Borne Disease Kills 23-Year-Old Man In US",
+        "url": "https://www.ndtv.com/world-news/what-is-powassan-virus-rare-tick-borne-disease-kills-23-year-old-man-in-us-12518006",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/t24s9plcb_tick_625x300_27_December_26.jpeg",
+        "publishedAt": "2026-12-27T11:44:54Z",
         "category": "health",
-        "summary": "Milagra, a California condor, was rescued as an egg in 2023 after her mother died from bird flu. Raised by her father, she underwent treatment and has now returned to the wild at three years old. However, she faces renewed risks of lead poisoning as she adapts to her new life in her natural habitat.",
-        "wordCount": 55
+        "summary": "A 23-year-old man from Illinois, Chandler Reliford, died after contracting the Powassan virus from a tick bite over a year ago. This rare tick-borne disease can lead to severe neurological complications and spreads more rapidly than other tick-related illnesses. His death highlights the dangers of Powassan, which is often overlooked by the public and health officials.",
+        "wordCount": 56
       },
       {
-        "title": "More Than 100,000 Cancer Patients Face NHS Treatment Delays",
-        "url": "https://www.desiblitz.com/content/more-than-100000-cancer-patients-face-nhs-treatment-delays",
-        "source": "DESIblitz",
-        "image": "https://www.desiblitz.com/wp-content/uploads/2026/12/IMG_0491.jpeg",
-        "publishedAt": "2026-12-26T17:32:57Z",
+        "title": "Cuba approves homegrown Alzheimer’s drug",
+        "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
+        "publishedAt": "2026-12-27T10:18:03Z",
         "category": "health",
-        "summary": "More than 100,000 cancer patients in England experienced treatment delays, with 91% of NHS acute hospital trusts failing to meet the 62-day waiting-time target. An investigation revealed that the number of patients waiting for treatment has significantly increased over the past year, raising concerns about the impact on patient care and outcomes within the NHS cancer treatment system.",
+        "summary": "Cuba’s medicines regulator has approved NeuralCIM, a homegrown treatment for mild to moderate Alzheimer’s disease, developed by the Center of Molecular Immunology in Havana. This approval comes amid ongoing challenges faced by the Cuban health system due to a U.S. fuel blockade. The Cuban embassy in Washington, DC, praised the approval as a significant achievement for the nation.",
         "wordCount": 58
+      },
+      {
+        "title": "Researchers have traced how food science overtook biochemistry in alternative protein studies",
+        "url": "https://www.proteinproductiontechnology.com/post/alternative-protein-research-food-science-biochemistry-22122-papers",
+        "source": "Protein Production Technology International",
+        "image": "https://cdn.prod.website-files.com/65362b3955429237913f74cf/6b30dd9772c9b09d429ae997_fia-0026-0032-2.jpeg",
+        "publishedAt": "2026-12-27T09:46:37Z",
+        "category": "health",
+        "summary": "Researchers analyzed 22,122 papers from 1905 to examine the shift in alternative protein studies from biochemistry to food science. They found that definitions of alternative proteins vary significantly between geneticists and food scientists. This divergence has contributed to a notable change in scientific literature, with food science increasingly dominating the field around 2021, reflecting evolving research priorities.",
+        "wordCount": 57
       }
     ],
     "science": [
       {
-        "title": "January full moon 2027: When, where and how to see the Wolf Moon",
-        "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-        "source": "Space",
-        "image": "https://cdn.mos.cms.futurecdn.net/nv37wPcF2em9xQLE8ZAymT-2000-80.jpg",
-        "publishedAt": "2026-12-26T16:00:00Z",
+        "title": "NASA's Curiosity rover had gone five years without taking a selfie to limit wear on its robotic arm; engineers adapted its movements to capture 57 images ahead of a record 5,112 Martian days on the pl",
+        "url": "https://timesofindia.indiatimes.com/science/space/nasas-curiosity-rover-had-gone-five-years-without-taking-a-selfie-to-limit-wear-on-its-robotic-arm-engineers-adapted-its-movements-to-capture-57-images-ahead-of-a-record-5112-martian-days-on-the-planet/articleshow/137048805.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-137048811,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-27T05:31:00Z",
         "category": "science",
-        "summary": "The January full moon, known as the \"Wolf Moon,\" will occur on January 22, 2027, at 7:17 a.m. EST (1217 GMT). This phenomenon happens when the lunar disk is opposite the sun, illuminating its Earth-facing side. Observers can expect a fully lit moon, along with other celestial events taking place in the sky during this time.",
+        "summary": "NASA's Curiosity rover has marked five years without taking a selfie to reduce wear on its robotic arm. Engineers have now adapted its movements, enabling the rover to capture 57 images as it approaches a record 5,112 Martian days. This achievement highlights Curiosity's longevity and operational success, surpassing the previous record held by the Opportunity rover.",
         "wordCount": 56
       },
       {
-        "title": "No. 7 Story for 2026: Systems Biology Reveals Design Principles",
-        "url": "https://scienceandculture.com/2026/12/no-7-story-for-2026-systems-biology-reveals-design-principles/",
-        "source": "Science and Culture Today",
-        "image": "https://scienceandculture.com/wp-content/uploads/2026/11/002Asiangreenbee-eatersinKeoladeoNationalParkPhotob-scaled.jpg",
-        "publishedAt": "2026-12-26T15:10:49Z",
+        "title": "Google Earth Timelapse 2026: How to watch 40 years of Earth's changes from space?",
+        "url": "https://www.moneycontrol.com/science/google-earth-timelapse-2026-how-to-watch-40-years-of-earth-s-changes-from-space-article-14111792.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261227043512_Google-image.png",
+        "publishedAt": "2026-12-27T04:39:22Z",
         "category": "science",
-        "summary": "Systems biology has gained prominence, with over five university departments and numerous academic journals dedicated to the field. This growth underscores a significant conclusion about its impact and relevance in scientific research. The article is part of a countdown of the Top 10 stories from the past year, celebrating notable advancements and insights in science and culture.",
-        "wordCount": 57
+        "summary": "Google Earth Timelapse 2026 enables users to explore 40 years of Earth's geographical changes through satellite imagery. Highlights include the development of Dubai's artificial islands and the impact of climate change, such as melting glaciers in Alaska. This tool provides a visual representation of how landscapes have transformed over time, showcasing significant environmental and urban development shifts globally.",
+        "wordCount": 58
       },
       {
-        "title": "Claude spots likely Chinese nuclear test in 58-year-old Apollo 8 photo; Anthropic researcher Nitarshan Rajkumar says: This may be the only public photo of a…",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/claude-spots-likely-chinese-nuclear-test-in-58-year-old-apollo-8-photo-anthropic-researcher-nitarshan-rajkumar-says-this-may-be-the-only-public-photo-of-a/articleshow/137063007.cms",
+        "title": "A marine reptile that swam over what is now Switzerland and Italy 242 million years ago has a new face after scientists rebuilt its skull in 3D and found that fleshy lips probably covered its jaws",
+        "url": "https://timesofindia.indiatimes.com/science/archaeology/a-marine-reptile-that-swam-over-what-is-now-switzerland-and-italy-242-million-years-ago-has-a-new-face-after-scientists-rebuilt-its-skull-in-3d-and-found-that-fleshy-lips-probably-covered-its-jaws/articleshow/137054489.cms",
         "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-137063031,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-26T13:09:00Z",
+        "image": "https://static.toiimg.com/thumb/msid-137054632,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-27T01:31:00Z",
         "category": "science",
-        "summary": "A photo of Earth captured by the Apollo 8 crew on December 27, 1968, may reveal a Chinese nuclear test occurring shortly after detonation. The discovery was made by Anthropic's Claude, highlighting the image's significance nearly six decades later. Researcher Nitarshan Rajkumar noted this could be the only public photo documenting such an event.",
-        "wordCount": 54
+        "summary": "Scientists have reconstructed the skull of a marine reptile that lived 242 million years ago in what is now Switzerland and Italy. Using 3D modeling, they discovered that fleshy lips likely covered its jaws, providing new insights into its appearance. This research contributes to understanding the evolution of marine reptiles and their adaptations to ancient environments.",
+        "wordCount": 56
       }
     ],
     "entertainment": [
       {
-        "title": "Aquarius Horoscope Today: December 27, 2026",
-        "url": "https://www.vogue.in/content/aquarius-horoscope-today-december-27-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e055135022eaa114c0cd/16:9/w_1280,c_limit/13-Aquarius_16;9.png",
-        "publishedAt": "2026-12-27T00:20:00Z",
+        "title": "Akhil Akkineni Trolled For His Remark On Nivin Pauly's Bethlehem Kudumba Unit",
+        "url": "https://www.ndtv.com/entertainment/akhil-akkineni-trolled-for-his-remark-on-nivin-paulys-bethlehem-kudumba-unit-12517335",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-12/eoydh16l8_akhil-akkineni_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2026-12-27T11:47:04Z",
         "category": "entertainment",
-        "summary": "On December 27, 2026, Aquarians are advised to remain patient as they await results from their efforts. The current season emphasizes the importance of learning and growth rather than immediate outcomes. This period may feel exhausting, but it encourages individuals to focus on personal development and understanding that not everything aligns with their expected timeline.",
-        "wordCount": 55
+        "summary": "Akhil Akkineni has faced social media backlash for his comments regarding Nivin Pauly and Mamitha Baiju's film, Bethlehem Kudumba Unit. He implied that he might have declined the project if offered. Akhil referenced Allu Arjun's Pushpa as an example of a Telugu film achieving success beyond its regional audience while maintaining its cultural roots.",
+        "wordCount": 54
       },
       {
-        "title": "Leo Horoscope Today: December 27, 2026",
-        "url": "https://www.vogue.in/content/leo-horoscope-today-december-27-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e04db6cb334650d382b9/16:9/w_1280,c_limit/6-Leo_16;9.png",
-        "publishedAt": "2026-12-27T00:20:00Z",
+        "title": "King vs Pathaan vs Jawan Overseas Box Office: Shah Rukh Khan starrer King trails Pathaan by 20%, Jawan by 35% in first 3 days; comparative analysis revealed",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-vs-pathaan-vs-jawan-overseas-box-office-shah-rukh-khan-starrer-king-trails-pathaan-by-20-jawan-by-35-in-first-3-days-comparative-analysis-revealed/",
+        "source": "Bollywood Hungama",
+        "image": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/King-vs-Pathaan.jpeg",
+        "publishedAt": "2026-12-27T10:30:47Z",
         "category": "entertainment",
-        "summary": "On December 27, 2026, Leos are advised to reconsider their approach to challenging situations. The horoscope suggests that relentless effort may not yield the desired results. Instead of waiting for others to change or contemplating further attempts, it may be time to reassess priorities and focus on personal growth. Embracing change could lead to more positive outcomes.",
-        "wordCount": 57
+        "summary": "Shah Rukh Khan's latest film, King, has underperformed compared to his previous hits, Pathaan and Jawan, in overseas box office earnings. In the first three days, King trails Pathaan by 20% and Jawan by 35%. Despite Khan's strong international fan base, the comparative analysis indicates a significant difference in performance among his recent releases.",
+        "wordCount": 54
       },
       {
-        "title": "Scorpio Horoscope Today: December 27, 2026",
-        "url": "https://www.vogue.in/content/scorpio-horoscope-today-december-27-2026",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e052102d2f4db9b8e92b/16:9/w_1280,c_limit/9-Scorpio_16;9.png",
-        "publishedAt": "2026-12-27T00:20:00Z",
+        "title": "CBFC chairman Shashi Shekhar Vempati clarifies board members don't watch 99% films after criticism for clearing King's Durga sequence",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/cbfc-chairman-shashi-shekhar-vempati-clarifies-board-members-dont-watch-all-films-after-criticism-for-clearing-king-durga-sequence-shah-rukh-khan-101798364110227.html",
+        "source": "Hindustan Times",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/King_1798084325880__1798365802524_nPel_1798365802716_cfTC_bce8f450-12ff-44f7-a7c0-e5abe6483230_0ZkU.png",
+        "publishedAt": "2026-12-27T10:14:19Z",
         "category": "entertainment",
-        "summary": "On December 27, 2026, Scorpios are advised to embrace a new perspective, recognizing that not every situation requires confrontation or resolution. After a period of striving for control, the stars suggest stepping back and allowing circumstances to unfold naturally. This shift may lead to personal growth and a deeper understanding of what truly matters in life.",
-        "wordCount": 56
+        "summary": "CBFC chairman Shashi Shekhar Vempati addressed criticism regarding the board's approval of the film \"King's Durga\" by clarifying that board members do not watch 99% of films submitted for certification. He used social media to dispel misconceptions about the board's functioning and emphasized the need for transparency in the film certification process.",
+        "wordCount": 52
       }
     ]
   }
