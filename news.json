@@ -1,167 +1,187 @@
 {
-  "updatedAt": "2027-01-01T12:31:36.496Z",
+  "updatedAt": "2027-01-02T00:31:28.070Z",
   "categories": {
     "world": [
       {
-        "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-        "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+        "title": "Five states across America have declared emergency after increase in AI-driven cyber attacks: What these 'Disaster Declarations’ mean, services disrupted and emergency powers mean",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/five-states-across-america-have-declared-emergency-after-increase-in-ai-driven-cyber-attacks-what-these-disaster-declarations-mean-services-disrupted-and-emergency-powers-mean/articleshow/137224601.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-137224623,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2027-01-01T12:29:00Z",
+        "category": "world",
+        "summary": "Virginia has joined four other states—Maryland, Missouri, Kansas, and Wyoming—in declaring a state of emergency due to a rise in AI-driven cyberattacks. These declarations enable states to access emergency powers and resources to address the threats. The increased cyber activity has disrupted various services, prompting officials to take action to protect infrastructure and citizens.",
+        "wordCount": 54
+      },
+      {
+        "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+        "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language",
         "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261231__E3Q29MM__v1__HighRes__ChinaPolitics-1798756025.jpg?resize=1920%2C1440",
-        "publishedAt": "2026-12-31T23:48:45Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26345347130731-1798799447.jpg?resize=1920%2C1440",
+        "publishedAt": "2027-01-01T11:54:03Z",
         "category": "world",
-        "summary": "Chinese President Xi Jinping urged Taiwanese citizens to support the “reunification” of Taiwan with China during his New Year address. This appeal follows comments from U.S. President Donald Trump, who suggested Taiwan is part of China, raising concerns in Taipei regarding U.S. policy. Xi's remarks reflect ongoing tensions between China and Taiwan amid international diplomatic dynamics.",
+        "summary": "New language regulations in Xinjiang, China, have revoked the Uighur language's equal official status with Mandarin. This change, effective from Friday, has raised concerns among rights groups about the potential erasure of Uighur from public life. Critics argue that this move further marginalizes the Uighur community and undermines their cultural identity in the region.",
+        "wordCount": 54
+      },
+      {
+        "title": "UPSC CURRENT AFFAIRS – 1 JANUARY 2027",
+        "url": "https://www.insightsonindia.com/2027/01/01/upsc-current-affairs-1-january-2027/",
+        "source": "INSIGHTS IAS",
+        "image": "https://www.insightsonindia.com/wp-content/uploads/2015/09/cropped-cropped-FullSizeRender-6-32x32.jpg",
+        "publishedAt": "2027-01-01T11:49:18Z",
+        "category": "world",
+        "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed mandatory digital watermarking for online content to enhance safety in India, as outlined in its Consultation Paper released on December 24, 2026. Additionally, UPSC aspirants should study topics including the National Investigation Agency (NIA), Lakhpati Didi, Pradhan Mantri Matru Vandana Yojana (PMMVY), nuclear energy, and Rwanda.",
         "wordCount": 56
-      },
-      {
-        "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
-        "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_8yqxld9bfs.jpg",
-        "publishedAt": "2026-12-31T22:00:00Z",
-        "category": "world",
-        "summary": "U.S. auto industry leaders, alongside Canadian counterparts, are expressing concerns over President Donald Trump’s proposed 50% tariff increases. They warn that these tariffs could significantly disrupt manufacturing operations across North America. The potential impact raises alarms about the interconnected nature of the automotive supply chain, emphasizing the risks posed to both countries' economies and the industry as a whole.",
-        "wordCount": 59
-      },
-      {
-        "title": "Watch: Sheikh Hamdan shares spectacular Burj Khalifa fireworks video",
-        "url": "https://gulfnews.com/uae/dubai/watch-sheikh-hamdan-shares-spectacular-burj-khalifa-fireworks-video-1.500802074",
-        "source": "Gulf News",
-        "image": "https://media.assettype.com/gulfnews%2F2026-12-31%2Fda14hube%2FHa5TMDKboAABDJ.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-        "publishedAt": "2026-12-31T20:59:01Z",
-        "category": "world",
-        "summary": "Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum shared a video showcasing the Burj Khalifa fireworks as Dubai celebrated the arrival of 2027. The video highlights the city's spectacular New Year celebrations, accompanied by heartfelt greetings from the Crown Prince. Sheikh Hamdan holds multiple positions, including Deputy Prime Minister and Minister of Defence, emphasizing his leadership role in Dubai.",
-        "wordCount": 59
       }
     ],
     "business": [
       {
-        "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
-        "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/zfusli/article71877869.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG",
-        "publishedAt": "2027-01-01T00:30:00Z",
+        "title": "After petrol and ATF, govt cuts windfall tax on diesel exports to zero from January 1",
+        "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/after-petrol-and-atf-govt-cuts-windfall-tax-on-diesel-exports-to-zero-from-january-1-14115082.html",
+        "source": "Moneycontrol.com",
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261006022008_dyed-diesel-bloomberg.jpg",
+        "publishedAt": "2027-01-01T12:24:47Z",
         "category": "business",
-        "summary": "Starting January 1, 2027, the Reserve Bank of India (RBI) will implement new rules aimed at protecting bank customers. Key changes include partial payouts for low-value cyber fraud, stricter regulations on loan recovery, anti-mis-selling measures, and mandatory SMS/email alerts. Additionally, updates will be made to Kisan Credit Card (KCC) and Working Capital Management (WMA) guidelines.",
-        "wordCount": 55
-      },
-      {
-        "title": "India's GDP grew in double digits in FY22 and FY23, shows new back series",
-        "url": "https://www.business-standard.com/economy/news/new-gdp-series-puts-india-s-post-covid-growth-at-11-2-up-from-8-6-126123100756_1.html",
-        "source": "Business Standard",
-        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/31/thumb/fitandfill/1200X628/1798740742-4824.jpg",
-        "publishedAt": "2026-12-31T22:20:00Z",
-        "category": "business",
-        "summary": "India's average real GDP growth for FY22 and FY23 has been revised upwards under the 2022-23 base-year series, showing growth rates of 11.9% and 10.6%, respectively. These figures mark the only instances of double-digit growth since 1950-51. The Ministry of Statistics and Programme Implementation released these back series figures, highlighting significant economic performance during these fiscal years.",
+        "summary": "The government has eliminated the windfall tax on diesel exports, effective January 1. This decision follows two previous reductions in December. The diesel export duty had reached Rs 55.50 per litre in April 2026 due to the West Asia crisis. Currently, petrol and ATF levies are already set at zero, reflecting ongoing adjustments in the taxation policy.",
         "wordCount": 57
       },
       {
-        "title": "SpiceJet Shares Down 88% From QIP Price: Can Rs 5,500 Crore Save the Airline?",
-        "url": "https://insights.dsij.in/ta/dsijarticledetail/spicejet-shares-down-88-from-qip-price-can-rs-5500-crore-save-the-airline-61300",
-        "source": "Dalal Street Investment Journal",
-        "image": "https://site.dsij.in/Portals/0/EasyDNNNews/61300/eeddd29e-9b84-4a1c-9012-98fbf3ea756f-50kb.jpeg",
-        "publishedAt": "2026-12-31T20:35:37Z",
+        "title": "Mahindra Beacon Digital ORVMs Spied Up Close - 19 Inch Alloys",
+        "url": "https://www.rushlane.com/mahindra-beacon-digital-orvms-spied-up-close-19-inch-alloys-12564284.html",
+        "source": "RushLane",
+        "image": "https://www.rushlane.com/wp-content/uploads/2027/01/new-mahindra-beacon-electric-flagship-suv-spied-up-close-cover.jpg",
+        "publishedAt": "2027-01-01T12:14:07Z",
         "category": "business",
-        "summary": "SpiceJet is seeking Rs 5,500 crore to revive its operations after facing significant financial difficulties. The airline's market capitalization has plummeted to Rs 1,161 crore, an 88% drop from its previous qualified institutional placement price of Rs 3,000 crore raised over two years ago. The article explores the usage of earlier funds and potential implications for shareholders.",
+        "summary": "Latest spy shots of the Mahindra Beacon reveal detailed features, including Digital ORVMs, a concealed rear wiper, and specifications for wheel and tyre sizes. The upcoming flagship SUV is expected to make a significant impact on the Indian automotive market. Mahindra plans to officially launch the Beacon on January 11, 2027, generating considerable anticipation among car enthusiasts.",
+        "wordCount": 57
+      },
+      {
+        "title": "Hero MotoCorp December 2026 Sales: 19% YoY Growth, 5.45 Lakh Units",
+        "url": "https://bikeadvice.in/hero-motocorp-december-2026-sales-19-yoy-growth-5-45-lakh-units/",
+        "source": "BikeAdvice",
+        "image": "https://bikeadvice.in/wp-content/uploads/2026/10/Hero-Xoom-125-1.jpg",
+        "publishedAt": "2027-01-01T12:08:35Z",
+        "category": "business",
+        "summary": "Hero MotoCorp reported overall sales of over 5.45 lakh units in December 2026, marking a 19% year-on-year growth from 4.56 lakh units in December 2025. The domestic internal combustion engine (ICE) segment experienced an 18% increase, while Vida electric vehicle (EV) sales surged by 87% year-on-year. This performance highlights the company's expanding market presence in both segments.",
         "wordCount": 57
       }
     ],
     "technology": [
       {
-        "title": "January 2027 Video Game Releases: Full List & Highlights",
-        "url": "https://screenrant.com/january-2027-video-games-releases-schedule-lineup/",
-        "source": "ScreenRant",
-        "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/nintendo-direct-9-9-2026-58-14-screenshot.jpg?w=1600&h=900&fit=crop",
-        "publishedAt": "2027-01-01T00:00:00Z",
+        "title": "Google to remove Camera Coach AI feature from...",
+        "url": "https://www.varindia.com/news/google-to-remove-camera-coach-ai-feature-from-pixel-phones",
+        "source": "varindia",
+        "image": "https://newapi.varindia.com/storage/news/2027/01/9oLyFUOm0KnfUsULKHzVsxCPVplaB0j828wc4ITE.jpg",
+        "publishedAt": "2027-01-01T11:37:21Z",
         "category": "technology",
-        "summary": "January 2027 will feature a strong lineup of video game releases, setting the stage for an exciting year in gaming. Notable titles are anticipated, although some major games, including Fable, Tomb Raider: Legacy of Atlantis, and Persona 4 Revival, are scheduled for February. The January releases promise to keep players engaged as they await the upcoming blockbusters.",
+        "summary": "Google will discontinue the Camera Coach AI feature from its Pixel 10 and Pixel 11 smartphones on January 31, 2027. Introduced with the Pixel 10 in 2025, this feature utilized Google's Gemini models to enhance photography. Users of these devices will no longer have access to this functionality after the specified date, marking a significant change in the camera experience.",
+        "wordCount": 60
+      },
+      {
+        "title": "The Best Watches From the Past Month",
+        "url": "https://www.insidehook.com/watches/best-watches-december-2026",
+        "source": "InsideHook",
+        "image": "https://www.insidehook.com/wp-content/uploads/2026/12/farer-lineup-hero-1500x1000-1.png?resize=1200,800",
+        "publishedAt": "2027-01-01T11:26:00Z",
+        "category": "technology",
+        "summary": "The article highlights the best watches of 2026, showcasing a range of options from affordable to luxury. Key mentions include the Swatch X Audemars Piguet Royal Pop and Phillips’ significant increase in annual watch sales, reaching approximately $713 million. The piece also notes the ongoing popularity of F.P. Journe and Rolex, reflecting trends in the watch industry.",
         "wordCount": 57
       },
       {
-        "title": "Smart Glasses Use Sound Waves to Assess Facial Paralysis",
-        "url": "https://www.gadgetreview.com/smart-glasses-use-sound-waves-to-assess-facial-paralysis",
-        "source": "Gadget Review",
-        "image": "https://www.gadgetreview.com/wp-content/uploads/Smart-Glasses-Use-Sound-Waves-to-Assess-Facial-Paralysis.jpg",
-        "publishedAt": "2026-12-31T17:31:28Z",
+        "title": "I finally ditched Spotify for Qobuz after 16 years - because I hate AI music",
+        "url": "https://www.techradar.com/audio/spotify/i-finally-ditched-spotify-for-qobuz-after-16-years-because-i-hate-ai-music",
+        "source": "TechRadar",
+        "image": "https://cdn.mos.cms.futurecdn.net/ocoSiwDoMvJygsbYcA4Pxc-1208-80.jpg",
+        "publishedAt": "2027-01-01T11:00:00Z",
         "category": "technology",
-        "summary": "Cornell University has developed smart glasses called EMOTE that utilize inaudible sound waves to assess facial paralysis asymmetry without capturing images. This innovation addresses the challenges of consistent measurement in clinical practice and mitigates privacy concerns associated with camera-based tracking. Initial results indicate strong performance, particularly in evaluating mouth asymmetry, enhancing the potential for non-invasive assessments in medical settings.",
-        "wordCount": 59
-      },
-      {
-        "title": "New Year’s (Cycling) Resolutions: What’s In and What’s Out for 2027?",
-        "url": "https://bikepacking.com/news/new-years-cycling-resolutions-2027/",
-        "source": "BIKEPACKING.com",
-        "image": "https://bikepacking.com/wp-content/uploads/2026/12/2027-Cycling-Resolutions-Camera-Roll_5.jpg",
-        "publishedAt": "2026-12-31T17:15:52Z",
-        "category": "technology",
-        "summary": "In the final post of 2026, Lucas outlines his cycling resolutions for 2027, emphasizing the importance of accountability. He discusses trends in cycling, highlighting what practices and goals are considered “in” and “out” for the upcoming year. Lucas encourages readers to share their own resolutions, fostering a sense of community and commitment among cycling enthusiasts.",
-        "wordCount": 55
+        "summary": "After 16 years, a user decided to switch from Spotify to Qobuz, citing dissatisfaction with AI-generated music. The decision was influenced by Spotify Wrapped, which revealed a listening age of 71. This prompted a reflection on music preferences and the desire for a more authentic listening experience. The user expressed regret for not making the switch sooner.",
+        "wordCount": 57
       }
     ],
     "sports": [
       {
-        "title": "OFFICIAL: Endrick out four months with foot fracture",
-        "url": "https://www.managingmadrid.com/117179/official-endrick-out-four-months-with-foot-fracture",
-        "source": "Managing Madrid",
-        "image": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/12/gettyimages-2309932469.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "publishedAt": "2026-12-31T18:32:26Z",
+        "title": "Kohli-Rohit 'Don't Look Gambhir In The Eye' Anymore As India Dressing Room Rift Laid Bare",
+        "url": "https://www.news18.com/cricket/kohli-rohit-dont-look-gambhir-in-the-eye-anymore-as-india-dressing-room-rift-laid-bare-ws-l-10491924.html",
+        "source": "News18",
+        "image": "https://images.news18.com/ibnlive/uploads/2027/01/Kohli-Rohit-Rift-Gautam-Gambhir-2027-01-75de56fa0ebaa4ba22ea7be149b5089a-1200x675.png",
+        "publishedAt": "2027-01-01T12:25:22Z",
         "category": "sports",
-        "summary": "Real Madrid's young forward Endrick is set to be sidelined for four months due to a foot fracture. The injury will prevent him from participating in upcoming matches and training sessions. Fans are encouraged to remain respectful in discussions about the team and adhere to community guidelines, avoiding any form of trolling or negative behavior towards rivals.",
+        "summary": "A report has revealed a significant rift in the India men's cricket dressing room involving players Virat Kohli, Rohit Sharma, and Gautam Gambhir. Tensions have escalated, leading to a fractured environment where Kohli and Rohit reportedly avoid direct interactions with Gambhir. The situation highlights underlying issues within the team dynamics, raising concerns about unity and performance moving forward.",
+        "wordCount": 58
+      },
+      {
+        "title": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
+        "url": "https://www.cricbuzz.com/cricket-news/141492/sports-ministry-calls-ipl-franchises-for-meeting-in-new-delhi-on-january-13",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1201419/office-bearers-of-the-bcci-have-also-been-invited-for-the-meeting.jpg",
+        "publishedAt": "2027-01-01T12:15:27Z",
+        "category": "sports",
+        "summary": "The Union Ministry of Sports has scheduled a meeting with all IPL franchises in New Delhi on January 13. The invitation, issued on behalf of Sports Minister Mansukh L. Mandaviya, emphasizes the development of sports in India. Although no specific agenda has been provided to the teams, the meeting aims to address sports advancement in the country.",
         "wordCount": 57
       },
       {
-        "title": "'Unbelievable courage': Parthiv Patel lauds Vaibhav Sooryavanshi's fearless approach",
-        "url": "https://www.rediff.com/cricket/report/unbelievable-courage-parthiv-patel-lauds-vaibhav-sooryavanshis-fearless-approach/20261231.htm",
-        "source": "Rediff.com",
-        "image": "https://im.rediff.com/1200-630/cricket/2026/dec/31sooryavanshi1.jpg",
-        "publishedAt": "2026-12-31T16:36:35Z",
+        "title": "MLR vs SYS, 19th Match, Big Bash League 2026",
+        "url": "https://www.cricbuzz.com/player-match-performance/match/167567/player/6532/bowling",
+        "source": "Cricbuzz",
+        "image": "https://static.cricbuzz.com/a/img/v1/i1/c582022/i.jpg?d=high&p=det",
+        "publishedAt": "2027-01-01T11:55:59Z",
         "category": "sports",
-        "summary": "Former India wicketkeeper-batter Parthiv Patel has commended teenage cricketer Vaibhav Sooryavanshi for his impressive maturity and adaptability in facing world-class bowlers during the IPL and international matches. Patel highlighted Sooryavanshi's skill and ability to adjust to varying conditions, noting that such composure at a young age is remarkable and indicative of his potential in the sport.",
+        "summary": "In the 19th match of the Big Bash League 2026, Chris Jordan bowled Tom Rogers, securing a dramatic victory for the Sixers. The match, held at the 'G', featured a thrilling final over where Jordan successfully defended six runs. The game highlighted the Gades' missed opportunities, leading to a memorable finish in a closely contested encounter.",
         "wordCount": 56
-      },
-      {
-        "title": "'Unbelievable courage': Parthiv Patel lauds Vaibhav Sooryavanshi's fearless approach",
-        "url": "https://m.rediff.com/cricket/report/unbelievable-courage-parthiv-patel-lauds-vaibhav-sooryavanshis-fearless-approach/20261231.htm",
-        "source": "Rediff.com",
-        "image": "https://im.rediff.com/1200-630/cricket/2026/dec/31sooryavanshi1.jpg",
-        "publishedAt": "2026-12-31T16:36:35Z",
-        "category": "sports",
-        "summary": "Former India wicketkeeper-batter Parthiv Patel has commended teenage cricketer Vaibhav Sooryavanshi for his impressive performance against top bowlers in the IPL and international cricket. Patel highlighted Sooryavanshi's remarkable maturity, courage, and adaptability, stating that his ability to adjust to varying conditions at such a young age is exceptional. He emphasized that this level of skill is truly remarkable.",
-        "wordCount": 58
       }
     ],
     "health": [
       {
-        "title": "Database created to address gaps in tick-borne disease surveillance in India",
-        "url": "https://www.thehindu.com/sci-tech/health/database-created-to-address-gaps-in-tick-borne-disease-surveillance-in-india/article71862927.ece",
-        "source": "The Hindu",
-        "image": "https://th-i.thgim.com/public/incoming/htmp59/article71862936.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-27%20234529.png",
-        "publishedAt": "2027-01-01T00:30:00Z",
+        "title": "7 Health Numbers Worth Tracking In 2027: From Blood Pressure To Waist Size",
+        "url": "https://www.ndtv.com/health/living-healthy/7-health-numbers-worth-tracking-in-2027-from-blood-pressure-to-waist-size-12538713",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-11/1jmkrum_bengal-doctors-ians_625x300_07_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2027-01-01T12:17:01Z",
         "category": "health",
-        "summary": "Researchers at the Institute of Mathematical Sciences have created an open-access database, TickMapKB, to enhance tick-borne disease surveillance in India. The database maps 72 tick species and 53 pathogens across 647 locations, integrating data from 264 scientific studies. It links information on tick distribution, hosts, resistance, and molecular data, addressing significant gaps in current surveillance efforts.",
-        "wordCount": 56
-      },
-      {
-        "title": "Top Cancer News of 2026",
-        "url": "https://www.cancerhealth.com/article/top-cancer-news-2026",
-        "source": "Cancer Health",
-        "image": "https://cdn3.poz.com/173210_iStock-1488043800.jpg_9dc33a01-49a9-4012-bee3-832098f57fc8_x2.jpg",
-        "publishedAt": "2026-12-31T22:45:04Z",
-        "category": "health",
-        "summary": "In 2026, significant advancements in cancer treatment emerged, including a new drug for pancreatic cancer, a melanoma vaccine, and a debated blood test for cancer detection. The year marked progress in personalized oncology, with the FDA approving 16 novel cancer drugs despite internal challenges. These developments aim to enhance treatment efficacy and improve patient outcomes in cancer care.",
-        "wordCount": 58
-      },
-      {
-        "title": "How long will I live, doc? AI may one day tell you",
-        "url": "https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453",
-        "source": "The Conversation",
-        "image": "https://images.theconversation.com/files/776870/original/file-20261208-62-oqt0im.png?ixlib=rb-4.1.1&rect=0%2C118%2C1999%2C999&q=45&auto=format&w=1356&h=668&fit=crop",
-        "publishedAt": "2026-12-31T19:08:52Z",
-        "category": "health",
-        "summary": "Researchers are developing artificial intelligence capable of predicting life expectancy. While AI currently assesses health conditions, advancements may enable it to estimate when individuals might die. Although the concept may seem unsettling, teams are actively exploring this potential. The goal is to enhance understanding of health risks and improve patient care through predictive analytics in healthcare settings.",
+        "summary": "In 2027, individuals are encouraged to prioritize tracking seven essential health metrics rather than focusing on transient wellness trends. These metrics include blood pressure, waist size, and other evidence-based indicators. Understanding these fundamental health numbers is crucial for effective preventive medicine, allowing individuals to gain insights into their overall health and make informed decisions about their well-being.",
         "wordCount": 57
+      },
+      {
+        "title": "Psychobiotics for mental health: Foods to eat, myths to avoid and what science says",
+        "url": "https://indianexpress.com/article/lifestyle/health/psychobiotics-gut-brain-axis-gut-bacteria-mood-mental-health-11025063/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2026/12/curd.png",
+        "publishedAt": "2027-01-01T10:29:34Z",
+        "category": "health",
+        "summary": "Psychobiotics are probiotics that may influence mental health by affecting gut bacteria. Research suggests a connection between gut microflora and neurotransmitters like serotonin, GABA, and dopamine, which regulate mood, stress, and sleep. A gastroenterologist discusses the potential benefits of certain foods and the importance of understanding myths surrounding psychobiotics, emphasizing the scientific basis for their impact on mental well-being.",
+        "wordCount": 59
+      },
+      {
+        "title": "Can Children Have A Stroke In Winter? Warning Signs Every Parent Should Know",
+        "url": "https://www.ndtv.com/health/living-healthy/can-children-have-a-stroke-in-winter-warning-signs-every-parent-should-know-12538087",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2026-05/4ubul80c_children-who-struggle-with-coordination-are-not-always-careless-or-lazy_625x300_08_May_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2027-01-01T09:30:09Z",
+        "category": "health",
+        "summary": "Strokes can occur in children and newborns, although they are more prevalent in adults. Cold weather does not directly cause strokes in children, but it may influence blood pressure and lead to blood vessel constriction. Parents should be aware of warning signs of stroke in children, as early recognition is crucial for effective treatment and outcomes.",
+        "wordCount": 56
       }
     ],
     "science": [
+      {
+        "title": "How New Year is celebrated aboard ISS",
+        "url": "https://qazinform.com/news/how-new-year-is-celebrated-aboard-iss-5cc060",
+        "source": "Qazinform",
+        "image": "https://img.inform.kz/kazinform-photobank/media/2027-01-01/fac0c089-2741-4661-94f4-1b02633005d1.jpeg",
+        "publishedAt": "2027-01-01T05:41:54Z",
+        "category": "science",
+        "summary": "Crew members aboard the International Space Station celebrate New Year five to six times daily, exchanging gifts and enjoying festive dinners. They gather to decide on meals and often stay awake all night, honoring the tradition of welcoming the New Year as it arrives in the various countries represented by the international crew of cosmonauts and astronauts.",
+        "wordCount": 57
+      },
+      {
+        "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+        "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+        "source": "Universe Today",
+        "image": "https://www.universetoday.com/article_images/1_Voyager_artist_concept_3qXUetU.jpg_750_20270101_020556.jpg",
+        "publishedAt": "2027-01-01T02:09:00Z",
+        "category": "science",
+        "summary": "NASA's Voyager 1 spacecraft resumed transmitting science data after a 33-day blackout, continuing to provide valuable insights into Jupiter, Saturn, and their moons. Despite nearly 50 years in space, the spacecraft remains a vital tool for scientific research. Voyager 1 had stopped sending data on November 14, highlighting the challenges of aging technology in space exploration.",
+        "wordCount": 56
+      },
       {
         "title": "Satyendra Nath Bose: The Indian physicist behind a revolution in Quantum Mechanics",
         "url": "https://www.tribuneindia.com/news/exam-mentor/satyendra-nath-bose-the-indian-physicist-behind-a-revolution-in-quantum-mechanics/",
@@ -169,60 +189,40 @@
         "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTU4Y2ZkMDcwLTA1N2EtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
         "publishedAt": "2027-01-01T00:29:02Z",
         "category": "science",
-        "summary": "Satyendra Nath Bose, born in Calcutta in January 1894, was a prominent Indian physicist who contributed significantly to quantum mechanics. Educated at Presidency College, he collaborated with Meghnad Saha. In 1924, while teaching at the University of Dacca, he authored a pivotal four-page paper that laid the groundwork for Bose-Einstein statistics, revolutionizing the understanding of quantum particles.",
-        "wordCount": 57
-      },
-      {
-        "title": "Webb’s Cassiopeia A Dust and a Possible Shell Merger",
-        "url": "https://www.neoteo.com/en/webbs-cassiopeia-a-dust-points-to-a-possible-shell-merger",
-        "source": "NeoTeo",
-        "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fwebbs-cassiopeia-a-dust-points-to-a-possible-shell-merger",
-        "publishedAt": "2026-12-31T21:37:22Z",
-        "category": "science",
-        "summary": "Webb's MIRI spectra have identified distinct dust in Cassiopeia A, supporting the hypothesis of a carbon–oxygen shell merger in the star that created the remnant. This finding aligns with previous ejecta-line measurements and one-dimensional nucleosynthesis models. However, separate X-ray observations suggest that alternative models for the remnant's formation remain plausible and should not be discounted.",
+        "summary": "Satyendra Nath Bose, born in Calcutta in January 1894, was a prominent Indian physicist who significantly contributed to quantum mechanics. He studied at Presidency College and later taught at the University of Dacca. In 1924, he authored a pivotal four-page paper that led to the development of Bose-Einstein statistics, revolutionizing the understanding of quantum particles.",
         "wordCount": 55
-      },
-      {
-        "title": "The zombie fungus that inspired ‘The Last of Us’ keeps its victims on display long after death, as ants it killed in a Borneo rainforest were found still gripping leaves 10 months later, longer than o",
-        "url": "https://timesofindia.indiatimes.com/science/discovery/the-zombie-fungus-that-inspired-the-last-of-us-keeps-its-victims-on-display-long-after-death-as-ants-it-killed-in-a-borneo-rainforest-were-found-still-gripping-leaves-10-months-later-longer-than-other-infected-bugs/articleshow/137167975.cms",
-        "source": "The Times of India",
-        "image": "https://static.toiimg.com/thumb/msid-137168246,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-31T21:30:00Z",
-        "category": "science",
-        "summary": "Researchers in a Borneo rainforest studied a fungus that inspired the zombie infection in \"The Last of Us.\" They found that ants killed by the fungus remained gripping leaves for up to 10 months after death. This discovery highlights the fungus's ability to keep its victims on display, providing insights into its impact on infected insects and small arthropods.",
-        "wordCount": 59
       }
     ],
     "entertainment": [
       {
-        "title": "Monthly Horoscope: January 2027",
-        "url": "https://www.vogue.in/content/monthly-horoscope-january-2027",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6912e04ca620a6deaf26eb1c/16:9/w_1280,c_limit/5-Career_16;9.png",
-        "publishedAt": "2027-01-01T00:30:00Z",
+        "title": "Mahhi Vij Cries Inconsolably After Father's Death, Ex-Husband Jay Bhanushali Consoles Her",
+        "url": "https://www.ndtv.com/entertainment/mahhi-vij-cries-inconsolably-after-fathers-death-ex-husband-jay-bhanushali-consoles-her-12538681",
+        "source": "NDTV",
+        "image": "https://c.ndtvimg.com/2027-01/cbwvh29jt_mahhi-vij-jay-bhanushali_625x300_01_January_27.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "publishedAt": "2027-01-01T12:05:01Z",
         "category": "entertainment",
-        "summary": "In January 2027, Cancer individuals will experience a surge in sensuality and vitality, emphasizing the importance of their personal power. This month encourages them to reclaim their energy in subtle yet impactful ways. Past feelings of being the \"black sheep\" may resurface, prompting introspection and growth. Overall, the stars suggest a transformative period for those born under this sign.",
-        "wordCount": 59
-      },
-      {
-        "title": "Aries Monthly Horoscope: January 2027",
-        "url": "https://www.vogue.in/content/aries-monthly-horoscope-january-2027",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/69369d40536bb7db1633ae39/16:9/w_1280,c_limit/1-Aries_16;9.png",
-        "publishedAt": "2027-01-01T00:20:00Z",
-        "category": "entertainment",
-        "summary": "In January 2027, Aries individuals will experience significant cosmic activity influencing various aspects of their lives. This month encourages contemplation of upgrades related to finances, health, self-love, and inner dialogue. The stars suggest a gradual unfolding of opportunities, prompting Aries to focus on personal growth and improvements. Embracing these changes could lead to a more fulfilling life.",
+        "summary": "Actor Mahhi Vij's father, Vinod Vij, passed away on January 1, leading to her inconsolable grief. Mahhi, who announced her separation from ex-husband Jay Bhanushali in January 2026 after 14 years of marriage, received support from him during this difficult time. Reports indicate that Vinod Vij died on Friday morning, prompting an outpouring of emotion from Mahhi.",
         "wordCount": 57
       },
       {
-        "title": "Horoscope Today: January 1, 2027",
-        "url": "https://www.vogue.in/content/horoscope-today-january-1-2027",
-        "source": "Vogue India",
-        "image": "https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/16:9/w_1280,c_limit/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png",
-        "publishedAt": "2027-01-01T00:20:00Z",
+        "title": "Mahhi Vij's father passes away; actress breaks down as his mortal remains arrive at Mumbai home",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/mahhi-vijs-father-passes-away-actress-breaks-down-as-his-mortal-remains-arrive-at-mumbai-home/articleshow/137223916.cms",
+        "source": "The Times of India",
+        "image": "https://static.toiimg.com/thumb/msid-137224035,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2027-01-01T12:04:00Z",
         "category": "entertainment",
-        "summary": "On January 1, 2027, Capricorns are advised to embrace courage and a long-term perspective amidst feelings of distraction and uncertainty. The horoscope suggests that while navigating life's challenges may feel difficult, it is essential to focus on the future. Taking proactive steps can help alleviate feelings of being lost and guide Capricorns toward a more stable path.",
+        "summary": "Mahhi Vij is grieving the death of her father, Vinod Vij, who died on January 1 from a heart attack. Emotional footage of the actress has emerged on social media as she received her father's mortal remains at their home in Mumbai. The news has drawn condolences from fans and the entertainment community, highlighting her profound loss.",
         "wordCount": 57
+      },
+      {
+        "title": "Salman Khan’s New Year photo with Iulia Vantur sparks fresh romance rumours",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-new-year-photo-with-mystery-woman-sparks-fresh-romance-rumours-11029566/",
+        "source": "The Indian Express",
+        "image": "https://images.indianexpress.com/2027/01/Salman-Khan-with-Iulia-Vantur-1.jpeg",
+        "publishedAt": "2027-01-01T11:59:53Z",
+        "category": "entertainment",
+        "summary": "Salman Khan shared a New Year photo on Instagram with Iulia Vantur, reigniting speculation about their rumored relationship. The image features Salman hugging Iulia, who is wearing an orange outfit and sunglasses. Both appear comfortable together, leading to renewed interest in their connection. The post was shared without a caption, further fueling the romance rumors.",
+        "wordCount": 55
       }
     ]
   }
